@@ -1,7 +1,7 @@
 {
   "meta": {
     "mode": "preview",
-    "asOf": "2026-11-23",
+    "asOf": "2026-11-30",
     "lens": "all",
     "weightingNote": "absolute = non-self citing works; citesPerYear = each citing work weighted by 1/yearsSince(cited paper), floor 1 year.",
     "fineThemeNote": "Hand remap for preview: dust/air/lockdown→air-dust (Health); heat exposure + cooling/greening→heat; expansion megahits stay expansion.",
@@ -18,8 +18,8 @@
         "zh": "城市扩张与未来"
       },
       "color": "#00909a",
-      "absolute": 3010,
-      "citesPerYear": 413
+      "absolute": 3020,
+      "citesPerYear": 414.2
     },
     {
       "id": "heat",
@@ -28,8 +28,8 @@
         "zh": "高温"
       },
       "color": "#c74b16",
-      "absolute": 366,
-      "citesPerYear": 149.2
+      "absolute": 369,
+      "citesPerYear": 151.2
     },
     {
       "id": "air-dust",
@@ -48,8 +48,8 @@
         "zh": "标度、形态与方法"
       },
       "color": "#94700f",
-      "absolute": 286,
-      "citesPerYear": 28
+      "absolute": 288,
+      "citesPerYear": 28.6
     },
     {
       "id": "flood",
@@ -58,8 +58,8 @@
         "zh": "洪水与海岸"
       },
       "color": "#5b4b9a",
-      "absolute": 258,
-      "citesPerYear": 60.1
+      "absolute": 267,
+      "citesPerYear": 62.4
     }
   ],
   "right": [
@@ -72,8 +72,8 @@
         "Global and Planetary Change",
         "Land Use and Ecosystem Services"
       ],
-      "absolute": 1807,
-      "citesPerYear": 281.1,
+      "absolute": 1824,
+      "citesPerYear": 284.2,
       "members": []
     },
     {
@@ -83,28 +83,28 @@
       "path": [
         "Social sciences & policy"
       ],
-      "absolute": 345,
-      "citesPerYear": 52.3,
+      "absolute": 349,
+      "citesPerYear": 52.7,
       "members": [
         {
           "name": "Urban Studies",
-          "citesPerYear": 17.1,
-          "absolute": 111
+          "citesPerYear": 17.2,
+          "absolute": 112
         },
         {
           "name": "Economics and Econometrics",
-          "citesPerYear": 10,
-          "absolute": 72
+          "citesPerYear": 10.2,
+          "absolute": 73
         },
         {
           "name": "Sociology and Political Science",
-          "citesPerYear": 6.5,
-          "absolute": 39
+          "citesPerYear": 6.2,
+          "absolute": 37
         },
         {
           "name": "Geography, Planning and Development",
-          "citesPerYear": 3.5,
-          "absolute": 31
+          "citesPerYear": 3.6,
+          "absolute": 32
         },
         {
           "name": "Transportation",
@@ -113,8 +113,8 @@
         },
         {
           "name": "Political Science and International Relations",
-          "citesPerYear": 2.3,
-          "absolute": 14
+          "citesPerYear": 2.1,
+          "absolute": 13
         },
         {
           "name": "Management Science and Operations Research",
@@ -132,13 +132,18 @@
           "absolute": 5
         },
         {
+          "name": "Law",
+          "citesPerYear": 0.8,
+          "absolute": 4
+        },
+        {
           "name": "Finance",
           "citesPerYear": 0.8,
           "absolute": 4
         },
         {
           "name": "Education",
-          "citesPerYear": 0.7,
+          "citesPerYear": 0.6,
           "absolute": 5
         },
         {
@@ -165,11 +170,6 @@
           "name": "Tourism, Leisure and Hospitality Management",
           "citesPerYear": 0.4,
           "absolute": 3
-        },
-        {
-          "name": "Law",
-          "citesPerYear": 0.4,
-          "absolute": 1
         },
         {
           "name": "Library and Information Sciences",
@@ -212,6 +212,11 @@
           "absolute": 1
         },
         {
+          "name": "Accounting",
+          "citesPerYear": 0.1,
+          "absolute": 1
+        },
+        {
           "name": "History",
           "citesPerYear": 0.1,
           "absolute": 1
@@ -231,8 +236,8 @@
         "Environmental Science",
         "Environmental Engineering"
       ],
-      "absolute": 308,
-      "citesPerYear": 76.4,
+      "absolute": 314,
+      "citesPerYear": 78.2,
       "members": []
     },
     {
@@ -243,9 +248,118 @@
         "Environmental Science",
         "Global and Planetary Change"
       ],
-      "absolute": 253,
-      "citesPerYear": 50.7,
+      "absolute": 258,
+      "citesPerYear": 52,
       "members": []
+    },
+    {
+      "id": "dom:earth",
+      "name": "Earth & atmospheric sciences",
+      "level": "domain",
+      "path": [
+        "Earth & atmospheric sciences"
+      ],
+      "absolute": 186,
+      "citesPerYear": 25.6,
+      "members": [
+        {
+          "name": "Atmospheric Science",
+          "citesPerYear": 12.7,
+          "absolute": 110
+        },
+        {
+          "name": "Earth-Surface Processes",
+          "citesPerYear": 4.7,
+          "absolute": 34
+        },
+        {
+          "name": "Atomic and Molecular Physics, and Optics",
+          "citesPerYear": 2.8,
+          "absolute": 7
+        },
+        {
+          "name": "Geophysics",
+          "citesPerYear": 1.8,
+          "absolute": 14
+        },
+        {
+          "name": "Oceanography",
+          "citesPerYear": 1.7,
+          "absolute": 8
+        },
+        {
+          "name": "Geochemistry and Petrology",
+          "citesPerYear": 0.6,
+          "absolute": 3
+        },
+        {
+          "name": "Radiation",
+          "citesPerYear": 0.5,
+          "absolute": 4
+        },
+        {
+          "name": "Acoustics and Ultrasonics",
+          "citesPerYear": 0.3,
+          "absolute": 2
+        },
+        {
+          "name": "Geology",
+          "citesPerYear": 0.1,
+          "absolute": 1
+        },
+        {
+          "name": "Statistical and Nonlinear Physics",
+          "citesPerYear": 0.1,
+          "absolute": 1
+        },
+        {
+          "name": "Space and Planetary Science",
+          "citesPerYear": 0.1,
+          "absolute": 2
+        }
+      ]
+    },
+    {
+      "id": "dom:env-other",
+      "name": "Pollution, water & conservation",
+      "level": "domain",
+      "path": [
+        "Pollution, water & conservation"
+      ],
+      "absolute": 184,
+      "citesPerYear": 32.5,
+      "members": [
+        {
+          "name": "Water Science and Technology",
+          "citesPerYear": 8.1,
+          "absolute": 55
+        },
+        {
+          "name": "Environmental Chemistry",
+          "citesPerYear": 8,
+          "absolute": 28
+        },
+        {
+          "name": "Pollution",
+          "citesPerYear": 6.7,
+          "absolute": 39
+        },
+        {
+          "name": "Nature and Landscape Conservation",
+          "citesPerYear": 4.9,
+          "absolute": 33
+        },
+        {
+          "name": "Ecological Modeling",
+          "citesPerYear": 2.5,
+          "absolute": 18
+        },
+        {
+          "name": "Waste Management and Disposal",
+          "citesPerYear": 2.4,
+          "absolute": 11
+        }
+      ]
     },
     {
       "id": "dom:agbio",
@@ -254,23 +368,23 @@
       "path": [
         "Agriculture & biology"
       ],
-      "absolute": 181,
-      "citesPerYear": 25.4,
+      "absolute": 179,
+      "citesPerYear": 25,
       "members": [
         {
           "name": "Ecology, Evolution, Behavior and Systematics",
-          "citesPerYear": 8.6,
-          "absolute": 64
-        },
-        {
-          "name": "Soil Science",
-          "citesPerYear": 5,
-          "absolute": 33
+          "citesPerYear": 8.7,
+          "absolute": 65
         },
         {
           "name": "Plant Science",
           "citesPerYear": 4.6,
           "absolute": 35
+        },
+        {
+          "name": "Soil Science",
+          "citesPerYear": 4.4,
+          "absolute": 29
         },
         {
           "name": "Insect Science",
@@ -280,7 +394,7 @@
         {
           "name": "Forestry",
           "citesPerYear": 1.5,
-          "absolute": 10
+          "absolute": 11
         },
         {
           "name": "Agronomy and Crop Science",
@@ -305,120 +419,6 @@
       ]
     },
     {
-      "id": "dom:env-other",
-      "name": "Pollution, water & conservation",
-      "level": "domain",
-      "path": [
-        "Pollution, water & conservation"
-      ],
-      "absolute": 181,
-      "citesPerYear": 31.7,
-      "members": [
-        {
-          "name": "Water Science and Technology",
-          "citesPerYear": 8.3,
-          "absolute": 56
-        },
-        {
-          "name": "Environmental Chemistry",
-          "citesPerYear": 7.6,
-          "absolute": 27
-        },
-        {
-          "name": "Pollution",
-          "citesPerYear": 6.2,
-          "absolute": 37
-        },
-        {
-          "name": "Nature and Landscape Conservation",
-          "citesPerYear": 4.5,
-          "absolute": 30
-        },
-        {
-          "name": "Ecological Modeling",
-          "citesPerYear": 2.6,
-          "absolute": 19
-        },
-        {
-          "name": "Waste Management and Disposal",
-          "citesPerYear": 2.5,
-          "absolute": 12
-        }
-      ]
-    },
-    {
-      "id": "dom:earth",
-      "name": "Earth & atmospheric sciences",
-      "level": "domain",
-      "path": [
-        "Earth & atmospheric sciences"
-      ],
-      "absolute": 180,
-      "citesPerYear": 23,
-      "members": [
-        {
-          "name": "Atmospheric Science",
-          "citesPerYear": 12.6,
-          "absolute": 109
-        },
-        {
-          "name": "Earth-Surface Processes",
-          "citesPerYear": 4.8,
-          "absolute": 35
-        },
-        {
-          "name": "Oceanography",
-          "citesPerYear": 1.7,
-          "absolute": 8
-        },
-        {
-          "name": "Geophysics",
-          "citesPerYear": 1.7,
-          "absolute": 13
-        },
-        {
-          "name": "Geochemistry and Petrology",
-          "citesPerYear": 0.6,
-          "absolute": 3
-        },
-        {
-          "name": "Radiation",
-          "citesPerYear": 0.5,
-          "absolute": 4
-        },
-        {
-          "name": "Acoustics and Ultrasonics",
-          "citesPerYear": 0.3,
-          "absolute": 2
-        },
-        {
-          "name": "Condensed Matter Physics",
-          "citesPerYear": 0.1,
-          "absolute": 1
-        },
-        {
-          "name": "Geology",
-          "citesPerYear": 0.1,
-          "absolute": 1
-        },
-        {
-          "name": "Statistical and Nonlinear Physics",
-          "citesPerYear": 0.1,
-          "absolute": 1
-        },
-        {
-          "name": "Atomic and Molecular Physics, and Optics",
-          "citesPerYear": 0.1,
-          "absolute": 1
-        },
-        {
-          "name": "Space and Planetary Science",
-          "citesPerYear": 0.1,
-          "absolute": 2
-        }
-      ]
-    },
-    {
       "id": "subfields/2303",
       "name": "Ecology",
       "level": "subfield",
@@ -426,8 +426,8 @@
         "Environmental Science",
         "Ecology"
       ],
-      "absolute": 164,
-      "citesPerYear": 24.1,
+      "absolute": 166,
+      "citesPerYear": 24.4,
       "members": []
     },
     {
@@ -449,8 +449,8 @@
       "path": [
         "Engineering & built environment"
       ],
-      "absolute": 146,
-      "citesPerYear": 27.9,
+      "absolute": 135,
+      "citesPerYear": 24.5,
       "members": [
         {
           "name": "Building and Construction",
@@ -458,19 +458,19 @@
           "absolute": 35
         },
         {
-          "name": "Civil and Structural Engineering",
-          "citesPerYear": 5.2,
-          "absolute": 21
-        },
-        {
           "name": "Renewable Energy, Sustainability and the Environment",
           "citesPerYear": 3.6,
           "absolute": 23
         },
         {
+          "name": "Civil and Structural Engineering",
+          "citesPerYear": 2.6,
+          "absolute": 15
+        },
+        {
           "name": "Electrical and Electronic Engineering",
-          "citesPerYear": 1.9,
-          "absolute": 11
+          "citesPerYear": 1.5,
+          "absolute": 8
         },
         {
           "name": "Mechanical Engineering",
@@ -553,17 +553,7 @@
           "absolute": 2
         },
         {
-          "name": "Polymers and Plastics",
-          "citesPerYear": 0.1,
-          "absolute": 1
-        },
-        {
           "name": "Ocean Engineering",
-          "citesPerYear": 0.1,
-          "absolute": 1
-        },
-        {
-          "name": "Computational Mechanics",
           "citesPerYear": 0.1,
           "absolute": 1
         },
@@ -597,8 +587,8 @@
         "Environmental Science",
         "Health, Toxicology and Mutagenesis"
       ],
-      "absolute": 118,
-      "citesPerYear": 25.8,
+      "absolute": 120,
+      "citesPerYear": 26.9,
       "members": []
     },
     {
@@ -622,8 +612,8 @@
         "Environmental Science",
         "Management, Monitoring, Policy and Law"
       ],
-      "absolute": 88,
-      "citesPerYear": 12.7,
+      "absolute": 90,
+      "citesPerYear": 12.9,
       "members": []
     },
     {
@@ -633,18 +623,18 @@
       "path": [
         "Health & medicine"
       ],
-      "absolute": 60,
-      "citesPerYear": 10,
+      "absolute": 51,
+      "citesPerYear": 8.3,
       "members": [
         {
           "name": "Genetics",
-          "citesPerYear": 4.1,
-          "absolute": 29
+          "citesPerYear": 3.6,
+          "absolute": 26
         },
         {
           "name": "Public Health, Environmental and Occupational Health",
-          "citesPerYear": 2.8,
-          "absolute": 11
+          "citesPerYear": 2.2,
+          "absolute": 10
         },
         {
           "name": "Physiology (medical)",
@@ -652,19 +642,9 @@
           "absolute": 3
         },
         {
-          "name": "Molecular Biology",
-          "citesPerYear": 0.6,
-          "absolute": 4
-        },
-        {
           "name": "Parasitology",
           "citesPerYear": 0.5,
           "absolute": 4
-        },
-        {
-          "name": "Cancer Research",
-          "citesPerYear": 0.3,
-          "absolute": 2
         },
         {
           "name": "Infectious Diseases",
@@ -672,7 +652,12 @@
           "absolute": 2
         },
         {
-          "name": "Health Informatics",
+          "name": "Molecular Biology",
+          "citesPerYear": 0.1,
+          "absolute": 1
+        },
+        {
+          "name": "Nutrition and Dietetics",
           "citesPerYear": 0.1,
           "absolute": 1
         },
@@ -705,8 +690,8 @@
       "path": [
         "Computer science & remote sensing"
       ],
-      "absolute": 39,
-      "citesPerYear": 3.4,
+      "absolute": 38,
+      "citesPerYear": 3.3,
       "members": [
         {
           "name": "Artificial Intelligence",
@@ -724,11 +709,6 @@
           "absolute": 5
         },
         {
-          "name": "Computer Networks and Communications",
-          "citesPerYear": 0.3,
-          "absolute": 3
-        },
-        {
           "name": "Computer Graphics and Computer-Aided Design",
           "citesPerYear": 0.3,
           "absolute": 3
@@ -742,6 +722,11 @@
           "name": "Signal Processing",
           "citesPerYear": 0.1,
           "absolute": 1
+        },
+        {
+          "name": "Computer Networks and Communications",
+          "citesPerYear": 0.1,
+          "absolute": 2
         },
         {
           "name": "Hardware and Architecture",
@@ -766,8 +751,8 @@
     {
       "left": "expansion",
       "right": "subfields/2305",
-      "absolute": 160,
-      "citesPerYear": 21.5,
+      "absolute": 162,
+      "citesPerYear": 21.8,
       "keywords": [
         {
           "name": "urban heat island",
@@ -775,7 +760,7 @@
         },
         {
           "name": "urbanization",
-          "count": 21
+          "count": 23
         },
         {
           "name": "urban microclimate",
@@ -794,8 +779,8 @@
     {
       "left": "expansion",
       "right": "sf:Global and Planetary Change",
-      "absolute": 119,
-      "citesPerYear": 16.6,
+      "absolute": 121,
+      "citesPerYear": 16.9,
       "keywords": [
         {
           "name": "urbanization",
@@ -807,14 +792,14 @@
         },
         {
           "name": "climate change impacts",
-          "count": 10
-        },
-        {
-          "name": "climate change adaptation",
           "count": 9
         },
         {
           "name": "heavy rainfall",
+          "count": 8
+        },
+        {
+          "name": "urban heat island",
           "count": 8
         }
       ]
@@ -822,47 +807,47 @@
     {
       "left": "expansion",
       "right": "T10226",
-      "absolute": 1538,
-      "citesPerYear": 212,
+      "absolute": 1554,
+      "citesPerYear": 214.2,
       "keywords": [
         {
-          "name": "urban expansion",
-          "count": 340
+          "name": "urbanization",
+          "count": 342
         },
         {
-          "name": "urbanization",
-          "count": 337
+          "name": "urban expansion",
+          "count": 341
         },
         {
           "name": "land use change",
-          "count": 204
+          "count": 206
         },
         {
           "name": "land use and land cover change",
-          "count": 161
+          "count": 160
         },
         {
           "name": "urban heat island",
-          "count": 134
+          "count": 137
         }
       ]
     },
     {
       "left": "expansion",
       "right": "subfields/2308",
-      "absolute": 78,
-      "citesPerYear": 10.5,
+      "absolute": 80,
+      "citesPerYear": 10.8,
       "keywords": [
         {
           "name": "urban trees",
           "count": 10
         },
         {
-          "name": "urban green space",
-          "count": 9
+          "name": "urban forests",
+          "count": 8
         },
         {
-          "name": "urban forests",
+          "name": "urban green space",
           "count": 8
         },
         {
@@ -883,7 +868,7 @@
       "keywords": [
         {
           "name": "heat exposure",
-          "count": 11
+          "count": 10
         },
         {
           "name": "urban heat island",
@@ -891,7 +876,7 @@
         },
         {
           "name": "heat-related mortality",
-          "count": 8
+          "count": 9
         },
         {
           "name": "climate change",
@@ -911,7 +896,7 @@
       "keywords": [
         {
           "name": "nighttime lights",
-          "count": 45
+          "count": 46
         },
         {
           "name": "urbanization",
@@ -934,27 +919,27 @@
     {
       "left": "expansion",
       "right": "subfields/2303",
-      "absolute": 146,
-      "citesPerYear": 19.6,
+      "absolute": 148,
+      "citesPerYear": 19.8,
       "keywords": [
         {
           "name": "urbanization",
-          "count": 36
+          "count": 35
         },
         {
           "name": "urban birds",
-          "count": 23
+          "count": 22
         },
         {
           "name": "bird diversity",
-          "count": 13
+          "count": 14
         },
         {
           "name": "urban biodiversity",
-          "count": 10
+          "count": 11
         },
         {
-          "name": "urban-rural gradient",
+          "name": "urban green space",
           "count": 8
         }
       ]
@@ -974,8 +959,8 @@
     {
       "left": "heat",
       "right": "T10226",
-      "absolute": 132,
-      "citesPerYear": 56.4,
+      "absolute": 133,
+      "citesPerYear": 57,
       "keywords": [
         {
           "name": "urban heat island",
@@ -1002,12 +987,12 @@
     {
       "left": "heat",
       "right": "subfields/2305",
-      "absolute": 123,
-      "citesPerYear": 50.2,
+      "absolute": 125,
+      "citesPerYear": 51.3,
       "keywords": [
         {
           "name": "urban heat island",
-          "count": 42
+          "count": 45
         },
         {
           "name": "urbanization",
@@ -1019,11 +1004,11 @@
         },
         {
           "name": "land surface temperature",
-          "count": 13
+          "count": 14
         },
         {
           "name": "urban green space",
-          "count": 11
+          "count": 12
         }
       ]
     },
@@ -1058,8 +1043,8 @@
     {
       "left": "heat",
       "right": "subfields/2307",
-      "absolute": 27,
-      "citesPerYear": 12.7,
+      "absolute": 29,
+      "citesPerYear": 13.7,
       "keywords": [
         {
           "name": "heat stress",
@@ -1070,16 +1055,16 @@
           "count": 7
         },
         {
+          "name": "climate change",
+          "count": 4
+        },
+        {
           "name": "older adults",
           "count": 4
         },
         {
           "name": "heat exposure",
           "count": 4
-        },
-        {
-          "name": "climate change",
-          "count": 3
         }
       ]
     },
@@ -1198,12 +1183,12 @@
     {
       "left": "flood",
       "right": "sf:Global and Planetary Change",
-      "absolute": 59,
-      "citesPerYear": 19,
+      "absolute": 61,
+      "citesPerYear": 19.9,
       "keywords": [
         {
           "name": "methane emissions",
-          "count": 13
+          "count": 14
         },
         {
           "name": "urbanization",
@@ -1215,7 +1200,7 @@
         },
         {
           "name": "CO2 emissions",
-          "count": 9
+          "count": 10
         },
         {
           "name": "greenhouse gas emissions",
@@ -1281,6 +1266,34 @@
     },
     {
       "left": "methods",
+      "right": "T10226",
+      "absolute": 98,
+      "citesPerYear": 7.4,
+      "keywords": [
+        {
+          "name": "land allocation",
+          "count": 23
+        },
+        {
+          "name": "multi-objective optimization",
+          "count": 19
+        },
+        {
+          "name": "land use optimization",
+          "count": 15
+        },
+        {
+          "name": "land use planning",
+          "count": 14
+        },
+        {
+          "name": "ant colony optimization",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "left": "methods",
       "right": "subfields/2303",
       "absolute": 1,
       "citesPerYear": 1,
@@ -1336,34 +1349,6 @@
       ]
     },
     {
-      "left": "methods",
-      "right": "T10226",
-      "absolute": 98,
-      "citesPerYear": 6.9,
-      "keywords": [
-        {
-          "name": "land allocation",
-          "count": 24
-        },
-        {
-          "name": "multi-objective optimization",
-          "count": 20
-        },
-        {
-          "name": "land use optimization",
-          "count": 15
-        },
-        {
-          "name": "land use planning",
-          "count": 14
-        },
-        {
-          "name": "cellular automata",
-          "count": 13
-        }
-      ]
-    },
-    {
       "left": "air-dust",
       "right": "subfields/2307",
       "absolute": 42,
@@ -1375,7 +1360,7 @@
         },
         {
           "name": "particulate matter",
-          "count": 11
+          "count": 12
         },
         {
           "name": "air pollution",
@@ -1386,16 +1371,16 @@
           "count": 7
         },
         {
-          "name": "polycyclic aromatic hydrocarbons",
-          "count": 4
+          "name": "vehicle emissions",
+          "count": 6
         }
       ]
     },
     {
       "left": "air-dust",
       "right": "sf:Global and Planetary Change",
-      "absolute": 43,
-      "citesPerYear": 5,
+      "absolute": 44,
+      "citesPerYear": 5.2,
       "keywords": [
         {
           "name": "aerosol optical depth",
@@ -1442,7 +1427,7 @@
           "count": 2
         },
         {
-          "name": "PM10",
+          "name": "spatiotemporal variation",
           "count": 2
         }
       ]
@@ -1541,12 +1526,20 @@
     {
       "left": "flood",
       "right": "subfields/2305",
-      "absolute": 11,
-      "citesPerYear": 2.2,
+      "absolute": 13,
+      "citesPerYear": 2.7,
       "keywords": [
         {
           "name": "local climate zones",
           "count": 3
+        },
+        {
+          "name": "artificial neural networks",
+          "count": 2
+        },
+        {
+          "name": "precipitation",
+          "count": 2
         },
         {
           "name": "combined sewer overflows",
@@ -1555,14 +1548,6 @@
         {
           "name": "compound extreme events",
           "count": 2
-        },
-        {
-          "name": "snowfall estimation",
-          "count": 1
-        },
-        {
-          "name": "artificial neural networks",
-          "count": 1
         }
       ]
     },
@@ -1637,15 +1622,15 @@
           "count": 2
         },
         {
-          "name": "coastal wetland degradation",
-          "count": 2
-        },
-        {
           "name": "Spartina alterniflora",
           "count": 2
         },
         {
-          "name": "tidal channels",
+          "name": "migratory birds",
+          "count": 2
+        },
+        {
+          "name": "coastal wetland degradation",
           "count": 2
         }
       ]
@@ -1689,19 +1674,19 @@
           "count": 1
         },
         {
-          "name": "environmental behavior",
+          "name": "endocrine disruptors",
           "count": 1
         },
         {
-          "name": "ecological risk",
+          "name": "urban rivers",
           "count": 1
         },
         {
-          "name": "river sediments",
+          "name": "Pearl River Basin",
           "count": 1
         },
         {
-          "name": "source attribution",
+          "name": "sediment-water partitioning",
           "count": 1
         }
       ]
@@ -1737,8 +1722,8 @@
     {
       "left": "expansion",
       "right": "dom:social",
-      "absolute": 287,
-      "citesPerYear": 38.8,
+      "absolute": 290,
+      "citesPerYear": 39.2,
       "keywords": [
         {
           "name": "urbanization",
@@ -1746,7 +1731,7 @@
         },
         {
           "name": "urban expansion",
-          "count": 27
+          "count": 26
         },
         {
           "name": "urban green space",
@@ -1778,14 +1763,14 @@
         },
         {
           "name": "Shared Socioeconomic Pathways",
-          "count": 7
+          "count": 6
         },
         {
           "name": "land use change",
           "count": 6
         },
         {
-          "name": "climate change",
+          "name": "habitat suitability",
           "count": 6
         }
       ]
@@ -1793,27 +1778,27 @@
     {
       "left": "expansion",
       "right": "dom:agbio",
-      "absolute": 167,
-      "citesPerYear": 22.6,
+      "absolute": 164,
+      "citesPerYear": 22.2,
       "keywords": [
         {
           "name": "urbanization",
-          "count": 52
+          "count": 50
         },
         {
           "name": "urban-rural gradient",
-          "count": 11
-        },
-        {
-          "name": "urban green space",
-          "count": 9
+          "count": 12
         },
         {
           "name": "amphibians",
-          "count": 8
+          "count": 9
         },
         {
           "name": "urban biodiversity",
+          "count": 8
+        },
+        {
+          "name": "urban green space",
           "count": 8
         }
       ]
@@ -1821,8 +1806,8 @@
     {
       "left": "expansion",
       "right": "dom:eng",
-      "absolute": 82,
-      "citesPerYear": 11.1,
+      "absolute": 76,
+      "citesPerYear": 10.3,
       "keywords": [
         {
           "name": "rooftop solar",
@@ -1841,7 +1826,7 @@
           "count": 4
         },
         {
-          "name": "urban agriculture",
+          "name": "decarbonization",
           "count": 3
         }
       ]
@@ -1849,8 +1834,8 @@
     {
       "left": "expansion",
       "right": "dom:health",
-      "absolute": 53,
-      "citesPerYear": 7.4,
+      "absolute": 45,
+      "citesPerYear": 6.3,
       "keywords": [
         {
           "name": "urbanization",
@@ -1917,16 +1902,16 @@
           "count": 3
         },
         {
+          "name": "urban heat island",
+          "count": 3
+        },
+        {
           "name": "tropical cyclones",
           "count": 3
         },
         {
           "name": "RCP scenarios",
           "count": 3
-        },
-        {
-          "name": "ground deformation",
-          "count": 2
         }
       ]
     },
@@ -1961,8 +1946,8 @@
     {
       "left": "heat",
       "right": "dom:eng",
-      "absolute": 17,
-      "citesPerYear": 7.7,
+      "absolute": 12,
+      "citesPerYear": 5.2,
       "keywords": [
         {
           "name": "passive cooling",
@@ -1973,15 +1958,15 @@
           "count": 2
         },
         {
-          "name": "radiative cooling",
-          "count": 2
-        },
-        {
           "name": "urban heat island",
           "count": 2
         },
         {
           "name": "extreme weather events",
+          "count": 2
+        },
+        {
+          "name": "building energy consumption",
           "count": 2
         }
       ]
@@ -2016,56 +2001,56 @@
     },
     {
       "left": "heat",
-      "right": "dom:cs",
-      "absolute": 2,
-      "citesPerYear": 0.3,
+      "right": "dom:health",
+      "absolute": 4,
+      "citesPerYear": 1.8,
       "keywords": [
         {
-          "name": "RFID adoption",
+          "name": "arbovirus transmission",
+          "count": 2
+        },
+        {
+          "name": "heat stress",
           "count": 1
         },
         {
-          "name": "warehouse management",
+          "name": "professional football",
           "count": 1
         },
         {
-          "name": "barriers to adoption",
+          "name": "wet bulb globe temperature",
           "count": 1
         },
         {
-          "name": "return on investment",
-          "count": 1
-        },
-        {
-          "name": "standardization",
+          "name": "climate change impacts",
           "count": 1
         }
       ]
     },
     {
       "left": "heat",
-      "right": "dom:health",
-      "absolute": 5,
-      "citesPerYear": 2.4,
+      "right": "dom:cs",
+      "absolute": 1,
+      "citesPerYear": 0.2,
       "keywords": [
         {
-          "name": "climate change",
-          "count": 2
+          "name": "fog computing",
+          "count": 1
         },
         {
-          "name": "arbovirus transmission",
-          "count": 2
+          "name": "unmanned aerial vehicles",
+          "count": 1
         },
         {
-          "name": "dengue",
-          "count": 2
+          "name": "Hyperledger Fabric",
+          "count": 1
         },
         {
-          "name": "chikungunya",
-          "count": 2
+          "name": "smart contracts",
+          "count": 1
         },
         {
-          "name": "heat stress",
+          "name": "metaheuristic algorithms",
           "count": 1
         }
       ]
@@ -2076,10 +2061,6 @@
       "absolute": 4,
       "citesPerYear": 1.1,
       "keywords": [
-        {
-          "name": "tree height estimation",
-          "count": 2
-        },
         {
           "name": "street trees",
           "count": 1
@@ -2094,6 +2075,10 @@
         },
         {
           "name": "DBSCAN",
+          "count": 1
+        },
+        {
+          "name": "tree height estimation",
           "count": 1
         }
       ]
@@ -2157,12 +2142,12 @@
     {
       "left": "flood",
       "right": "dom:env-other",
-      "absolute": 37,
-      "citesPerYear": 12,
+      "absolute": 40,
+      "citesPerYear": 12.8,
       "keywords": [
         {
           "name": "nitrous oxide emissions",
-          "count": 7
+          "count": 8
         },
         {
           "name": "urban rivers",
@@ -2170,10 +2155,10 @@
         },
         {
           "name": "CO2 emissions",
-          "count": 6
+          "count": 5
         },
         {
-          "name": "methane emissions",
+          "name": "greenhouse gas emissions",
           "count": 5
         },
         {
@@ -2185,12 +2170,12 @@
     {
       "left": "methods",
       "right": "dom:social",
-      "absolute": 32,
-      "citesPerYear": 5.4,
+      "absolute": 33,
+      "citesPerYear": 5.5,
       "keywords": [
         {
           "name": "multi-objective optimization",
-          "count": 5
+          "count": 7
         },
         {
           "name": "genetic algorithm",
@@ -2201,19 +2186,19 @@
           "count": 4
         },
         {
-          "name": "urban planning",
+          "name": "urban land use planning",
           "count": 3
         },
         {
-          "name": "land use and transportation integration",
-          "count": 2
+          "name": "urban planning",
+          "count": 3
         }
       ]
     },
     {
       "left": "methods",
       "right": "dom:agbio",
-      "absolute": 3,
+      "absolute": 4,
       "citesPerYear": 0.3,
       "keywords": [
         {
@@ -2338,14 +2323,14 @@
         },
         {
           "name": "PM2.5",
-          "count": 7
+          "count": 8
         },
         {
           "name": "health risk assessment",
           "count": 5
         },
         {
-          "name": "source apportionment",
+          "name": "PM10",
           "count": 4
         }
       ]
@@ -2353,12 +2338,12 @@
     {
       "left": "air-dust",
       "right": "dom:earth",
-      "absolute": 80,
-      "citesPerYear": 9.7,
+      "absolute": 79,
+      "citesPerYear": 9.6,
       "keywords": [
         {
           "name": "PM2.5",
-          "count": 25
+          "count": 26
         },
         {
           "name": "PM10",
@@ -2370,11 +2355,11 @@
         },
         {
           "name": "source apportionment",
-          "count": 9
+          "count": 8
         },
         {
-          "name": "particulate matter",
-          "count": 7
+          "name": "road dust",
+          "count": 6
         }
       ]
     },
@@ -2493,8 +2478,8 @@
     {
       "left": "flood",
       "right": "dom:earth",
-      "absolute": 55,
-      "citesPerYear": 6.6,
+      "absolute": 57,
+      "citesPerYear": 6.8,
       "keywords": [
         {
           "name": "snow depth",
@@ -2510,7 +2495,7 @@
         },
         {
           "name": "snow depth estimation",
-          "count": 10
+          "count": 11
         },
         {
           "name": "Tibetan Plateau",
@@ -2521,27 +2506,27 @@
     {
       "left": "heat",
       "right": "dom:earth",
-      "absolute": 2,
-      "citesPerYear": 0.7,
+      "absolute": 7,
+      "citesPerYear": 3.2,
       "keywords": [
         {
-          "name": "high-resolution Earth observation",
+          "name": "passive radiative cooling",
+          "count": 2
+        },
+        {
+          "name": "personal thermal management",
+          "count": 2
+        },
+        {
+          "name": "sweating",
           "count": 1
         },
         {
-          "name": "atmospheric dynamics",
+          "name": "atmospheric window emissivity",
           "count": 1
         },
         {
-          "name": "temperature variability",
-          "count": 1
-        },
-        {
-          "name": "dew point",
-          "count": 1
-        },
-        {
-          "name": "wind",
+          "name": "silicon nitride particles",
           "count": 1
         }
       ]
@@ -2605,23 +2590,23 @@
   ],
   "stats": {
     "absolute": {
-      "leftTotal": 4142,
+      "leftTotal": 4166,
       "shares": {
-        "expansion": 72.7,
-        "heat": 8.8,
-        "air-dust": 5.4,
+        "expansion": 72.5,
+        "heat": 8.9,
+        "air-dust": 5.3,
         "methods": 6.9,
-        "flood": 6.2
+        "flood": 6.4
       }
     },
     "citesPerYear": {
-      "leftTotal": 679.2,
+      "leftTotal": 685.3,
       "shares": {
-        "expansion": 60.8,
-        "heat": 22,
+        "expansion": 60.4,
+        "heat": 22.1,
         "air-dust": 4.2,
-        "methods": 4.1,
-        "flood": 8.8
+        "methods": 4.2,
+        "flood": 9.1
       }
     }
   }
