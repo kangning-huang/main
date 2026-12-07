@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { pairedAlternates, resolveLocale, type LocaleView } from "@/lib/locale-paths";
 import { NEWS, formatNewsDate } from "@/lib/news";
 import T from "@/components/T";
 
@@ -9,9 +10,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: "News",
   description: DESCRIPTION,
-  alternates: {
-    canonical: canonicalUrl("/news"),
-  },
+  alternates: pairedAlternates("/news"),
   openGraph: withOpenGraphDefaults({
     type: "website",
     title: pageTitle("News"),
@@ -28,14 +27,31 @@ export const metadata: Metadata = {
   }),
 };
 
+const EN_VIEW: LocaleView = {
+  path: "/news",
+  schemaTitle: "News",
+  breadcrumbName: "News",
+  inLanguage: "en-US",
+  description: DESCRIPTION,
+};
+
 export default function NewsPage() {
+  return <NewsScreen />;
+}
+
+export function NewsScreen(view?: Partial<LocaleView>) {
+  const locale = resolveLocale(view, EN_VIEW);
   const pageSchema = webPageSchema({
-    path: "/news",
-    title: "News",
-    description: DESCRIPTION,
+    path: locale.path,
+    title: locale.schemaTitle,
+    description: locale.description,
+    inLanguage: locale.inLanguage,
   });
 
-  const breadcrumbs = breadcrumbSchema([{ name: "News", path: "/news" }]);
+  const breadcrumbs = breadcrumbSchema(
+    [{ name: locale.breadcrumbName, path: locale.path }],
+    locale.inLanguage.startsWith("zh") ? "首页" : "Home",
+  );
 
   return (
     <>

@@ -94,6 +94,48 @@ const ENTRIES: Entry[] = [
     sources: ["src/app/zh/blog/page.tsx", "src/lib/zh-blog.ts", "content/blog/zh"],
   },
   {
+    path: "/zh/research",
+    changeFrequency: "monthly",
+    priority: 0.85,
+    sources: ["src/app/research/page.tsx", "src/app/zh/research/page.tsx"],
+  },
+  {
+    path: "/zh/reach",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    sources: ["src/app/reach/page.tsx", "src/app/zh/reach/page.tsx"],
+  },
+  {
+    path: "/zh/publications",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    sources: ["src/app/publications/page.tsx", "src/app/zh/publications/page.tsx"],
+  },
+  {
+    path: "/zh/lab",
+    changeFrequency: "monthly",
+    priority: 0.75,
+    sources: ["src/app/lab/page.tsx", "src/app/zh/lab/page.tsx"],
+  },
+  {
+    path: "/zh/teaching",
+    changeFrequency: "monthly",
+    priority: 0.7,
+    sources: ["src/app/teaching/page.tsx", "src/app/zh/teaching/page.tsx"],
+  },
+  {
+    path: "/zh/news",
+    changeFrequency: "weekly",
+    priority: 0.7,
+    sources: ["src/app/news/page.tsx", "src/app/zh/news/page.tsx"],
+  },
+  {
+    path: "/zh/projects",
+    changeFrequency: "monthly",
+    priority: 0.8,
+    sources: ["src/app/projects/page.tsx", "src/app/zh/projects/page.tsx"],
+  },
+  {
     path: "/urban-expansion",
     changeFrequency: "yearly",
     priority: 0.8,

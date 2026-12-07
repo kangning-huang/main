@@ -21,7 +21,7 @@ ABT这个公式是由Randy Olson在2015发表的书《Houston, we have a narrati
 
 And - But - Therefore
 
-![](/blog/abt-story-formula/fig-01.jpg)
+![三格箭头：拼图写着 AND，警示牌写着 BUT，对勾写着 THEREFORE。](/blog/abt-story-formula/fig-01.jpg)
 
 直译过来是“并且……但是……所以”，但我觉得这样的翻译丢失了它的内涵。如果不直译，而是用自己的理解来表达出来，我会翻译成：
 

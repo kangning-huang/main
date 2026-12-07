@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { pairedAlternates, resolveLocale, type LocaleView } from "@/lib/locale-paths";
 import { COURSES } from "@/lib/teaching";
 import T from "@/components/T";
 import CourseCard from "@/components/teaching/CourseCard";
@@ -14,9 +15,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: "Teaching",
   description: DESCRIPTION,
-  alternates: {
-    canonical: canonicalUrl("/teaching"),
-  },
+  alternates: pairedAlternates("/teaching"),
   openGraph: withOpenGraphDefaults({
     type: "website",
     title: pageTitle("Teaching"),
@@ -33,14 +32,31 @@ export const metadata: Metadata = {
   }),
 };
 
+const EN_VIEW: LocaleView = {
+  path: "/teaching",
+  schemaTitle: "Teaching",
+  breadcrumbName: "Teaching",
+  inLanguage: "en-US",
+  description: DESCRIPTION,
+};
+
 export default function TeachingPage() {
+  return <TeachingScreen />;
+}
+
+export function TeachingScreen(view?: Partial<LocaleView>) {
+  const locale = resolveLocale(view, EN_VIEW);
   const pageSchema = webPageSchema({
-    path: "/teaching",
-    title: "Teaching",
-    description: DESCRIPTION,
+    path: locale.path,
+    title: locale.schemaTitle,
+    description: locale.description,
+    inLanguage: locale.inLanguage,
   });
 
-  const breadcrumbs = breadcrumbSchema([{ name: "Teaching", path: "/teaching" }]);
+  const breadcrumbs = breadcrumbSchema(
+    [{ name: locale.breadcrumbName, path: locale.path }],
+    locale.inLanguage.startsWith("zh") ? "首页" : "Home",
+  );
 
   return (
     <>

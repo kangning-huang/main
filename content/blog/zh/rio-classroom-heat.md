@@ -21,7 +21,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/qRGOHRqqxUNHR8HfOe2wBQ"
 
 那份问卷和 Gabriel 的讲述，让我看见了里约教室里的三个下午。
 
-![](/blog/rio-classroom-heat/fig-01.jpg)
+![教室里不少学生趴在课桌上，老师站在黑板旁，黑板上有被划掉的算式，窗下装着窗式和立式空调。](/blog/rio-classroom-heat/fig-01.jpg)
 
 ---
 

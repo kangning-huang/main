@@ -3,6 +3,7 @@ import Link from "next/link";
 import { LINKS } from "@/lib/constants";
 import { fetchBlogPosts } from "@/lib/blog";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { pairedAlternates } from "@/lib/locale-paths";
 import T from "@/components/T";
 import BlogSubscribe from "@/components/BlogSubscribe";
 
@@ -10,9 +11,7 @@ export const metadata: Metadata = {
   title: "Blog",
   description:
     "Writing on cities, climate, autonomous vehicles, and more by Kangning (Ken) Huang.",
-  alternates: {
-    canonical: canonicalUrl("/blog"),
-  },
+  alternates: pairedAlternates("/blog"),
   openGraph: withOpenGraphDefaults({
     type: "website",
     title: pageTitle("Blog"),

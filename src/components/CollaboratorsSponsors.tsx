@@ -1,18 +1,23 @@
+"use client";
+
 import T from "@/components/T";
+import { useLanguage } from "@/lib/language-context";
 import { COLLABORATORS, SPONSORS } from "@/lib/partners";
 
 function OrgLogo({
   src,
   wide,
+  alt,
 }: {
   src: string;
   wide?: boolean;
+  alt: string;
 }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={src}
-      alt=""
+      alt={alt}
       width={wide ? 96 : 40}
       height={wide ? 24 : 40}
       loading="lazy"
@@ -22,7 +27,12 @@ function OrgLogo({
   );
 }
 
+function orgAlt(en: string, zh: string | undefined, language: "en" | "zh") {
+  return language === "zh" ? (zh ?? en) : en;
+}
+
 export default function CollaboratorsSponsors() {
+  const { language } = useLanguage();
   return (
     <section
       className="border-t border-rule-faint py-16 md:py-20"
@@ -48,7 +58,11 @@ export default function CollaboratorsSponsors() {
                       : "flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-paper-warm p-1.5"
                   }
                 >
-                  <OrgLogo src={c.logo} wide={c.wideLogo} />
+                  <OrgLogo
+                    src={c.logo}
+                    wide={c.wideLogo}
+                    alt={orgAlt(c.org, c.orgZh, language)}
+                  />
                 </span>
                 <span className="min-w-0">
                   <span className="block text-[15px] font-medium leading-snug text-ink transition-colors group-hover:text-ember">
@@ -86,7 +100,11 @@ export default function CollaboratorsSponsors() {
                       : "flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-paper-warm p-1.5"
                   }
                 >
-                  <OrgLogo src={s.logo} wide={s.wideLogo} />
+                  <OrgLogo
+                    src={s.logo}
+                    wide={s.wideLogo}
+                    alt={orgAlt(s.name, s.nameZh, language)}
+                  />
                 </span>
                 <span className="min-w-0 text-[15px] font-medium leading-snug text-ink transition-colors group-hover:text-ember">
                   <T en={s.name} zh={s.nameZh ?? s.name} />

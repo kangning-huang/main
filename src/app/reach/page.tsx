@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { pairedAlternates, resolveLocale, type LocaleView } from "@/lib/locale-paths";
 import T from "@/components/T";
 import { isSample } from "@/lib/influence";
 import { ReachLensProvider, ReachLensChip } from "@/components/reach/ReachLens";
@@ -18,7 +19,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: "Reach",
   description: DESCRIPTION,
-  alternates: { canonical: canonicalUrl("/reach") },
+  alternates: pairedAlternates("/reach"),
   openGraph: withOpenGraphDefaults({
     type: "website",
     title: pageTitle("Reach"),
@@ -36,11 +37,24 @@ const LATER = [
   { id: "growth", en: "Growth", zh: "引用增长", Component: Growth },
 ];
 
+const EN_VIEW: LocaleView = {
+  path: "/reach",
+  schemaTitle: "Reach",
+  breadcrumbName: "Reach",
+  inLanguage: "en-US",
+  description: DESCRIPTION,
+};
+
 export default function ReachPage() {
+  return <ReachScreen />;
+}
+
+export function ReachScreen(view?: Partial<LocaleView>) {
+  const locale = resolveLocale(view, EN_VIEW);
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ path: "/reach", title: "Reach", description: DESCRIPTION })) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: "Reach", path: "/reach" }])) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema({ path: locale.path, title: locale.schemaTitle, description: locale.description, inLanguage: locale.inLanguage })) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema([{ name: locale.breadcrumbName, path: locale.path }], locale.inLanguage.startsWith("zh") ? "首页" : "Home")) }} />
 
       {isSample && (
         <div role="alert" className="border-b border-ember bg-ember-light px-6 py-3 text-center text-sm font-medium text-ember-dark">

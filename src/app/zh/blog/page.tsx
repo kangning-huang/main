@@ -13,14 +13,17 @@ import { formatZhDate, getZhBlogPosts, zhBlogPath } from "@/lib/zh-blog";
 
 const TITLE = "博客";
 const DESCRIPTION =
-  "我在这里分享城市与气候研究中的问题和发现。大部分文章最初发表于微信公众号「反直觉手记」。";
+  "我在这里分享城市与气候研究中的问题和发现。大部分文章最初发表于微信公众号「反直觉手记」，随后整理到这个页面。文章按发表时间排列，点开就能读完全文。";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: {
     canonical: canonicalUrl(zhBlogPath()),
-    languages: { "zh-Hans": canonicalUrl(zhBlogPath()) },
+    languages: {
+      en: canonicalUrl("/blog"),
+      "zh-Hans": canonicalUrl(zhBlogPath()),
+    },
   },
   openGraph: withOpenGraphDefaults({
     type: "website",

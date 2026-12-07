@@ -23,7 +23,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/f9okFikfs-GYFQ9fUWuvog"
 
 真凶是我们冲进河里的养分。氮和磷本是稀罕东西——它们是构成生命的原料，自然水里没多少。但现代农业靠化肥种地，把大量氮磷投进农田，再经由「庄稼→饭桌→人体→污水」一路进了河。对河里的藻类来说，这等于天降一场吃不完的自助餐，于是疯长。藻来得快、去得也快，死后沉底，水底的细菌分解这堆尸体时把氧气耗光，水底就此缺氧。在这种厌氧环境里，微生物开始大量制造两种气体：甲烷和氧化亚氮，民间叫沼气和笑气。它们的增温能力，一个是二氧化碳的几十倍，一个接近三百倍。
 
-![](/blog/shanghai-huangpu-river/fig-01.png)
+![六格流程图从污水排入过量氮磷开始，接着藻类暴发、死藻沉底、细菌分解耗尽氧气，直到缺氧的水底放出甲烷和氧化亚氮。](/blog/shanghai-huangpu-river/fig-01.png)
 
 （也正因为如此，后面算总量时我们会用一个叫「二氧化碳当量」的单位——把甲烷、氧化亚氮这些气体，按各自的增温能力，统一折算成「要多少二氧化碳才能造成同样的变暖效果」。一份甲烷，得顶几十份二氧化碳来记。）
 
@@ -37,7 +37,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/f9okFikfs-GYFQ9fUWuvog"
 
 两倍还不够直观，再换个参照系：一座城市的「直接排放」，也就是工厂、汽车、供暖锅炉这些看得见的烟，摊到每平方米每天大约是 47 克。城市河流的 36 克，已经逼近了这个量级。那条静静流淌的河，单位面积的排放强度，正在追平整座城市烧煤烧油的直接排放。
 
-![](/blog/shanghai-huangpu-river/fig-02.png)
+![柱状图比较每平方米每天的排放：城郊河 18、城市河 36、城市直接排放 47（克二氧化碳当量），箭头写着逼近城市直接排放。](/blog/shanghai-huangpu-river/fig-02.png)
 
 更反直觉的是它的体量杠杆。城市河流的水面加起来，还不到全球所有河流水面的 1%（0.8%）。就这么一条窄窄的水线，却贡献了全球河流甲烷排放的近四成。全球加起来，城市河流每年向大气释放约 7800 万吨二氧化碳当量。换算一下：一个人坐经济舱从上海往返纽约一趟大约排 2 吨，7800 万吨就是近 4000 万人同时飞这一趟。一个中等国家的全部工业排放，差不多就是这个量级。
 
@@ -63,7 +63,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/f9okFikfs-GYFQ9fUWuvog"
 
 上海把黄浦江治清，最直接受益的当然是上海人。但减下来的那部分甲烷和氧化亚氮，不会停在黄浦江上空，它本该添进全球变暖的总量，现在被拦下了。
 
-![](/blog/shanghai-huangpu-river/fig-03.png)
+![干裂的土地上，几个人提着容器往远处走，四周庄稼枯了，天上挂着一轮烈日。](/blog/shanghai-huangpu-river/fig-03.png)
 
 而全球变暖最狠的代价，往往落在离排放最远、最无力自保的人身上。2024 年夏天，麦加朝觐撞上 50℃ 以上的极端高温，1300 多人没能活着走完朝圣路。同一年，四十年来最强的厄尔尼诺旱灾烧干了非洲南部的庄稼，赞比亚、津巴布韦、马拉维接连宣布国家灾难，六千多万人受灾。再往前一年，亚马逊大旱把内格罗河抽到一百多年来的最低水位，成片的淡水豚在被晒热的湖里死去，上百个村庄连船都开不出去。
 
@@ -71,7 +71,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/f9okFikfs-GYFQ9fUWuvog"
 
 下次路过那条修好的滨江绿地，别只觉得是城市给自己人的福利。你脚下这段水，正替整座城市，向全人类还一笔气候的账。
 
-![](/blog/shanghai-huangpu-river/fig-04.png)
+![世界地图上布满圆点，圆越大表示城市面积越大，颜色从浅黄到深紫表示温室气体排放从低到高，东亚、南亚、欧洲和北美东部的点比较密。](/blog/shanghai-huangpu-river/fig-04.png)
 
 ---
 
@@ -84,7 +84,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/f9okFikfs-GYFQ9fUWuvog"
 > Xu, W., Wang, G., Liu, S., Wang, J., McDowell, W. H., Huang, K., Raymond, P. A., Yang, Z., & Xia, X. (2024). Globally elevated greenhouse gas emissions from polluted urban rivers. *Nature Sustainability*, 7(7), 938–948.DOI: 10.1038/s41893-024-01358-y
 > 原文：https://www.nature.com/articles/s41893-024-01358-y
 
-![](/blog/shanghai-huangpu-river/fig-05.jpg)
+![《自然 · 可持续》论文首页的截图，标题讲受污染的城市河流在全球排放了偏高的温室气体，作者中有 Kangning Huang。](/blog/shanghai-huangpu-river/fig-05.jpg)
 
 治理成本数据：
 

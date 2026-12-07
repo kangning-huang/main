@@ -33,7 +33,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/aDqkE_HCzZ_kaZtIlw3ktg"
 
 当然，共享也意味着拥挤。早高峰的地铁里被挤成沙丁鱼的感觉，就是"共享"的代价。但反过来想，正是因为你和千万人共享了这条地铁线，你才不需要自己修一条路从家开到公司——那个成本是你承担不起的。
 
-![](/blog/population-doubling-resources/fig-01.jpg)
+![左边山坡上几户房子靠弯弯曲曲的土路连着，右边是夜里的高楼和层层立交，车灯拉成一条条光。](/blog/population-doubling-resources/fig-01.jpg)
 
 # 创造
 
@@ -55,7 +55,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/aDqkE_HCzZ_kaZtIlw3ktg"
 
 当然，城市的大小不是好坏的问题，而是不同的权衡。大城市用密度换来了更高的效率和更多的可能性，小城市用空间换来了另一种生活节奏。理解了"共享"和"创造"的逻辑，你就能更清楚地知道，自己在做这个选择的时候，到底在取舍什么。
 
-![](/blog/population-doubling-resources/fig-02.jpg)
+![一边三个人在灯下对着笔记本电脑发愁，另一边一大群人围在一起交谈，彼此之间连着发光的线。](/blog/population-doubling-resources/fig-02.jpg)
 
 # 城市也是生命体
 

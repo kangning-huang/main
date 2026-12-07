@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { SITE } from "@/lib/constants";
 import { CURRENT_MEMBERS, ALUMNI, POSTDOCS } from "@/lib/advisees";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { pairedAlternates, resolveLocale, type LocaleView } from "@/lib/locale-paths";
 import T from "@/components/T";
 
 const DESCRIPTION =
@@ -27,9 +28,7 @@ const OUTCOMES: { en: string; zh: string }[] = [
 export const metadata: Metadata = {
   title: "Lab",
   description: DESCRIPTION,
-  alternates: {
-    canonical: canonicalUrl("/lab"),
-  },
+  alternates: pairedAlternates("/lab"),
   openGraph: withOpenGraphDefaults({
     type: "website",
     title: pageTitle("Lab"),
@@ -55,14 +54,31 @@ function initials(name: string): string {
     .toUpperCase();
 }
 
+const EN_VIEW: LocaleView = {
+  path: "/lab",
+  schemaTitle: "Lab",
+  breadcrumbName: "Lab",
+  inLanguage: "en-US",
+  description: DESCRIPTION,
+};
+
 export default function LabPage() {
+  return <LabScreen />;
+}
+
+export function LabScreen(view?: Partial<LocaleView>) {
+  const locale = resolveLocale(view, EN_VIEW);
   const pageSchema = webPageSchema({
-    path: "/lab",
-    title: "Lab",
-    description: DESCRIPTION,
+    path: locale.path,
+    title: locale.schemaTitle,
+    description: locale.description,
+    inLanguage: locale.inLanguage,
   });
 
-  const breadcrumbs = breadcrumbSchema([{ name: "Lab", path: "/lab" }]);
+  const breadcrumbs = breadcrumbSchema(
+    [{ name: locale.breadcrumbName, path: locale.path }],
+    locale.inLanguage.startsWith("zh") ? "首页" : "Home",
+  );
 
   const mailto = `mailto:${SITE.email}?subject=${encodeURIComponent(`${APPLY_SUBJECT} `)}`;
 

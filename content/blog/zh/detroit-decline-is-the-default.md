@@ -9,7 +9,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/vAtzYJorRxzr2lSbUG5Pmg"
 
 1950 年，底特律是美国第五大城市，185 万人。到 2020 年人口普查时，它只剩下 64 万人。近几年人口略有回升，但和巅峰相比，它仍然像一座被抽空的城市。没有战争，没有瘟疫，70 年里没有一次单一的大灾难。底特律的衰落看起来是自发完成的，但其实不是。
 
-![](/blog/detroit-decline-is-the-default/fig-01.jpg)
+![横幅写着 Detroit · 1950 → 现在：左边大街上车和人挤在一起，右边是空街、荒草和破砖楼。](/blog/detroit-decline-is-the-default/fig-01.jpg)
 
 学术界曾经觉得一个城市不应该发生这样的剧变。
 

@@ -21,7 +21,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/Y4t79cSBhhu0uV3D4bD86A"
 
 好，到这里都还只是一个冷知识。真正让人挠头的问题在下一层。
 
-![](/blog/why-plants-are-green/fig-01.jpg)
+![河岸长满绿树，树和蓝天倒映在水面上，近处漂着一片片浮叶。](/blog/why-plants-are-green/fig-01.jpg)
 
 # 能量最高的光，植物偏偏不吃
 
@@ -53,7 +53,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/Y4t79cSBhhu0uV3D4bD86A"
 
 这是进化的路径依赖。不是最优解，是唯一可行解。
 
-![](/blog/why-plants-are-green/fig-02.jpg)
+![从水下往上看，靠近水面飘着一层紫红色，下面岩石上长着绿色的藻，阳光从水面透下来。](/blog/why-plants-are-green/fig-02.jpg)
 
 # 捡剩饭的反而赢了
 
@@ -77,7 +77,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/Y4t79cSBhhu0uV3D4bD86A"
 
 当年的王者没能上岸。当年捡剩饭的，铺满了整个陆地。而在陆地植物自己制造的阴影里，又有一批新的"捡剩饭者"出现了。
 
-![](/blog/why-plants-are-green/fig-03.jpg)
+![林子上层是深绿的大叶子，下层灌丛是紫红色，一道光从枝叶缝里照到地面的小路上。](/blog/why-plants-are-green/fig-03.jpg)
 
 # ARM、丰田、微信支付：类似的剧本
 

@@ -3,6 +3,7 @@ import Image from "next/image";
 import { PROJECTS, PROJECT_TAG_ZH } from "@/lib/constants";
 import type { Metadata } from "next";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { pairedAlternates, resolveLocale, type LocaleView } from "@/lib/locale-paths";
 import T from "@/components/T";
 
 const PROJECTS_ZH: Record<string, { title: string; description: string }> = {
@@ -37,9 +38,7 @@ export const metadata: Metadata = {
   title: "Projects",
   description:
     "Tools and maps from Kangning (Ken) Huang's papers: maps and explorers tied to specific results.",
-  alternates: {
-    canonical: canonicalUrl("/projects"),
-  },
+  alternates: pairedAlternates("/projects"),
   openGraph: withOpenGraphDefaults({
     type: "website",
     title: pageTitle("Projects"),
@@ -57,15 +56,34 @@ export const metadata: Metadata = {
   }),
 };
 
+const PROJECTS_DESCRIPTION =
+  "Tools and maps from Kangning (Ken) Huang's papers: maps and explorers tied to specific results.";
+
+const EN_VIEW: LocaleView = {
+  path: "/projects",
+  schemaTitle: "Projects",
+  breadcrumbName: "Projects",
+  inLanguage: "en-US",
+  description: PROJECTS_DESCRIPTION,
+};
+
 export default function ProjectsPage() {
+  return <ProjectsScreen />;
+}
+
+export function ProjectsScreen(view?: Partial<LocaleView>) {
+  const locale = resolveLocale(view, EN_VIEW);
   const pageSchema = webPageSchema({
-    path: "/projects",
-    title: "Projects",
-    description:
-      "Tools and maps from Kangning (Ken) Huang's papers: maps and explorers tied to specific results.",
+    path: locale.path,
+    title: locale.schemaTitle,
+    description: locale.description,
+    inLanguage: locale.inLanguage,
   });
 
-  const breadcrumbs = breadcrumbSchema([{ name: "Projects", path: "/projects" }]);
+  const breadcrumbs = breadcrumbSchema(
+    [{ name: locale.breadcrumbName, path: locale.path }],
+    locale.inLanguage.startsWith("zh") ? "首页" : "Home",
+  );
 
   return (
     <>

@@ -5,6 +5,9 @@
  * trailing-slash URLs resolve and point crawlers at the clean canonical.
  *
  * Real HTTP 301s still need Cloudflare Redirect Rules (docs/ops/cloudflare-seo.md).
+ * Checked 7 Dec 2026: GitHub Pages serves these stubs as HTTP 200. A static
+ * export cannot set the status code. Cloudflare Redirect Rules are still
+ * required for a real 301.
  */
 import { mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";

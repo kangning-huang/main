@@ -6,12 +6,12 @@ import LangHrefLink from "./LangHrefLink";
 
 const SITE_LINKS: { en: string; zh: string; href: string; zhHref?: string }[] = [
   { en: "Atlas", zh: "地图集", href: "/atlas" },
-  { en: "Research", zh: "研究", href: "/research" },
-  { en: "Publications", zh: "论文", href: "/publications" },
-  { en: "Reach", zh: "学术影响", href: "/reach" },
-  { en: "Lab", zh: "实验室", href: "/lab" },
-  { en: "Teaching", zh: "教学", href: "/teaching" },
-  { en: "News", zh: "动态", href: "/news" },
+  { en: "Research", zh: "研究", href: "/research", zhHref: "/zh/research" },
+  { en: "Publications", zh: "论文", href: "/publications", zhHref: "/zh/publications" },
+  { en: "Reach", zh: "学术影响", href: "/reach", zhHref: "/zh/reach" },
+  { en: "Lab", zh: "实验室", href: "/lab", zhHref: "/zh/lab" },
+  { en: "Teaching", zh: "教学", href: "/teaching", zhHref: "/zh/teaching" },
+  { en: "News", zh: "动态", href: "/news", zhHref: "/zh/news" },
   { en: "Blog", zh: "博客", href: "/blog", zhHref: "/zh/blog" },
   { en: "Tinkering", zh: "小项目", href: "/tinkering" },
 ];

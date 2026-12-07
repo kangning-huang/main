@@ -13,7 +13,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/EynQ0mgMJ_z3pH1MdWPOZA"
 
 这两栋房子面对的洪水风险，一样吗？
 
-![](/blog/flood-depth-vs-building-height/fig-01.jpg)
+![左标注矮房、水快到屋檐；右标注高楼、水刚过脚踝，车还在积水里。](/blog/flood-depth-vs-building-height/fig-01.jpg)
 
 如果只看水深地图，答案是一样的。一米就是一米，两栋房子所在的位置会被涂成同一种颜色。但是，如果你站在街上抬头看一看，就会发现不太一样：一米深的水，已经淹到了平房三分之一的高度，而对十层的楼房来说，只淹到了三十分之一。同样是一米水，对这两栋房子的影响完全不同。
 
