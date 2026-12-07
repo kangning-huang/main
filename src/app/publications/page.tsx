@@ -4,15 +4,14 @@ import { fetchPublications, getScholarData, isPublished, isInPress, isUnderRevie
 import CitationChart from "@/components/CitationChart";
 import PublicationList from "@/components/PublicationList";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, scholarlyArticleListSchema, breadcrumbSchema, highlightVideoSchemas } from "@/lib/seo";
+import { pairedAlternates, resolveLocale, type LocaleView } from "@/lib/locale-paths";
 import T from "@/components/T";
 
 export const metadata: Metadata = {
   title: "Publications",
   description:
     "Papers on urban expansion, heat, flood risk, urban scaling, and remote sensing, with live Google Scholar citation counts.",
-  alternates: {
-    canonical: canonicalUrl("/publications"),
-  },
+  alternates: pairedAlternates("/publications"),
   openGraph: withOpenGraphDefaults({
     type: "website",
     title: pageTitle("Publications"),
@@ -30,14 +29,28 @@ export const metadata: Metadata = {
   }),
 };
 
-export default async function PublicationsPage() {
+const EN_VIEW: LocaleView = {
+  path: "/publications",
+  schemaTitle: "Publications",
+  breadcrumbName: "Publications",
+  inLanguage: "en-US",
+  description:
+    "Full list of publications by Kangning (Ken) Huang, updated with citation metrics from Google Scholar.",
+};
+
+export default function PublicationsPage() {
+  return <PublicationsScreen />;
+}
+
+export async function PublicationsScreen(view?: Partial<LocaleView>) {
+  const locale = resolveLocale(view, EN_VIEW);
   const publications = await fetchPublications();
   const scholarData = getScholarData();
   const pageSchema = webPageSchema({
-    path: "/publications",
-    title: "Publications",
-    description:
-      "Full list of publications by Kangning (Ken) Huang, updated with citation metrics from Google Scholar.",
+    path: locale.path,
+    title: locale.schemaTitle,
+    description: locale.description,
+    inLanguage: locale.inLanguage,
   });
 
   const published = publications.filter(isPublished);
@@ -45,7 +58,10 @@ export default async function PublicationsPage() {
   const underReview = publications.filter(isUnderReview);
   const headlineCount = published.length + inPress.length;
 
-  const breadcrumbs = breadcrumbSchema([{ name: "Publications", path: "/publications" }]);
+  const breadcrumbs = breadcrumbSchema(
+    [{ name: locale.breadcrumbName, path: locale.path }],
+    locale.inLanguage.startsWith("zh") ? "首页" : "Home",
+  );
   const videoSchemas = highlightVideoSchemas(publications);
 
   return (

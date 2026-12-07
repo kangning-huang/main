@@ -15,7 +15,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/H9mmIwc0LWDt7z6ZgsFULw"
 
 我们发现，空调让夜间街道升温 2 到 2.5°C，白天也有 0.5°C 以上。
 
-![](/blog/ac-cooks-neighbors/fig-01.jpg)
+![夜里一人看显示器，标题是重庆模拟，沿河的三维街区从冷色变到暖色。](/blog/ac-cooks-neighbors/fig-01.jpg)
 
 ## 散不掉的热
 
@@ -31,7 +31,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/H9mmIwc0LWDt7z6ZgsFULw"
 
 装了空调的家庭，室内可以比室外低 18°C。没装空调的人，只能开窗、吹风扇。开窗，迎进来的是被空调加过热的空气。还有些人连待在室内的机会都没有。
 
-![](/blog/ac-cooks-neighbors/fig-02.jpg)
+![夜里，蓝衣外卖员扶着头盔站在电动车旁，身后楼墙挂满空调外机，几处冒着白气。](/blog/ac-cooks-neighbors/fig-02.jpg)
 
 拿到模拟结果的那个夏日夜晚，我坐网约车回家。车停在楼下，一开门，闷热潮湿的空气像锤子一样砸过来。我刚从凉快的车里出来，身体还残存着一丝凉意。这时，一个外卖小哥在小区门口停下电动车，头上滴着汗，蓝色工作服湿透了。他拎起又大又沉的山姆送货袋，一路小跑进小区，大概在担心超时被罚。
 
@@ -51,7 +51,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/H9mmIwc0LWDt7z6ZgsFULw"
 
 那有没有折中的方案呢？我们试着模拟了另一个情景：全城空调都从 24°C 调到 26°C。
 
-![](/blog/ac-cooks-neighbors/fig-03.jpg)
+![手持遥控器，屏幕显示 26°C，墙上的空调对着窗外的住宅楼送风。](/blog/ac-cooks-neighbors/fig-03.jpg)
 
 高密度社区夜间街道的气温，可以降下来大约 1°C。你家里少凉快 2°C，街上就能降温 1°C。
 

@@ -37,7 +37,13 @@ Suggested dynamic redirects (preserve query string):
 
 Exclude asset paths if needed (`/_next/`, `/videos/`, `/atlas/` data files).
 
-Goal after deploy:
+Checked 7 Dec 2026 against the live site: `/blog/` (and the other section
+shells) still return **HTTP 200** with this stub. GitHub Pages serves
+`path/index.html` as 200; the static export cannot emit a 301. Cloudflare
+Redirect Rules are still required. Do not remove the stubs until those rules
+are in place, or the trailing-slash URLs 404.
+
+Goal after the Cloudflare rule is on:
 
 - `https://kangning-huang.com/research/` → **301** → `/research`
 - `https://kangning-huang.com/research.html` → **301** → `/research`

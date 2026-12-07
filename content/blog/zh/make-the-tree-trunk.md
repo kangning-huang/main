@@ -27,7 +27,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/Mn3HELPJj-RPhZRAsrv9Yg"
 
 答案是十年到几十年。快的树种十年能撑起六到四十平方米的树冠，慢的、或者土壤差的，二十年还不够（Torquato 等，2024）。而且这期间，种下去的树有大约三分之一会在十年内死掉，需要被挖出来，重新种（Roman & Scatena，2011）。
 
-![](/blog/make-the-tree-trunk/fig-01.jpg)
+![从高处看一条宽马路，两侧和隔离带的行道树树冠还小，盖不住路面，近处人行道停着一排自行车和电动车。](/blog/make-the-tree-trunk/fig-01.jpg)
 
 为什么这么慢？因为一棵树在长高的那些年里，它的营养绝大部分不是花在叶子上，而是花在树干上。
 
@@ -55,7 +55,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/Mn3HELPJj-RPhZRAsrv9Yg"
 
 这就是整个策略的关键，也是我们那篇论文想要分析的关键：我们不再等一棵树花三十年、自己长出又能举叶子又能扛风的木头柱子。我们用钢，或者用木材，先把那根"树干"造好：一个跨在人行道上方的支架。然后让藤蔓爬上去。植物这一边，只剩一件事要做：长叶子。
 
-![](/blog/make-the-tree-trunk/fig-02.png)
+![商业街上方，黑色支架撑起一条连绵的绿色藤蔓棚，棚下停着车、走着人。](/blog/make-the-tree-trunk/fig-02.png)
 
 只长叶子，不用长柱子，能快多少？
 
@@ -77,7 +77,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/Mn3HELPJj-RPhZRAsrv9Yg"
 
 还有一个藤蔓反而占优的细节：藤蔓是活的、在蒸腾的，它的叶片温度接近气温；而一块同样能挡光的遮阳布，自己会被晒得发烫，再往下烤人。所以同样挡光，活的藤蔓比死的遮阳布还要再凉几度。也就是说，藤蔓给的不只是遮阴，还是凉的遮阴。
 
-![](/blog/make-the-tree-trunk/fig-03.png)
+![三格图从左到右是越长越高的树、缠上大树并铺满树冠的藤蔓，以及人走在爬满叶子的廊架下，阳光被叶子挡住。](/blog/make-the-tree-trunk/fig-03.png)
 
 ---
 
@@ -115,7 +115,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/Mn3HELPJj-RPhZRAsrv9Yg"
 
 我一直在想，如果有一天广州那条街的老榕真的撑不住了，上海武康路的梧桐也开始在热浪里脱叶，我们除了眼睁睁看着，还能做点什么。
 
-![](/blog/make-the-tree-trunk/fig-04.jpg)
+![街边大树的树冠连成荫，斑驳的树干立在人行道上，罩住旁边的白墙楼房和路面。](/blog/make-the-tree-trunk/fig-04.jpg)
 
 现在我有了半个更具体的答案。也许在某些树已经回不去的街上，我们可以先架起一根人造的"树干"，让藤蔓在一个夏天里爬满它，先把那几度凉，还给走在底下的人。气候再变，我们就换上更耐得住的藤。
 

@@ -49,7 +49,7 @@ AI 执行复杂任务时，进度不可预测。你不知道它什么时候会�
 
 这些数据描述的，正是你和 AI "高效协作"的每一天。
 
-![](/blog/ralph-loop-human-efficiency/fig-01.jpg)
+![一个人捂着头坐在电脑前，脑袋裂成碎块；屏幕报错写着上下文过载、需要人来处理，旁边标着切换要损失两成、重新集中注意要二十三分钟。](/blog/ralph-loop-human-efficiency/fig-01.jpg)
 
 ---
 
@@ -71,7 +71,7 @@ AI 不会停下来等你。你也不需要停下来等 AI。
 
 我要说的不是"远离 AI"。我要说的是：对话式规划 ≠ 监督式执行。前者帮助你思考，后者消耗你的认知。Ralph Loop 让你保留前者，甩掉后者。
 
-![](/blog/ralph-loop-human-efficiency/fig-02.png)
+![Ralph Loop 被画成两半：左边人在白板前规划，右边一排机器人在机房里自动执行，任务清单从左边送过去，出错的会被记下来并先放一边。](/blog/ralph-loop-human-efficiency/fig-02.png)
 
 ---
 
@@ -131,7 +131,7 @@ Ralph Loop 的核心思想是：让人类和 AI 各自发挥优势，避开劣�
 
 为什么要让人类大脑去干"监督 AI 执行"这种它不擅长的事？那是浪费你最宝贵的认知资源。
 
-![](/blog/ralph-loop-human-efficiency/fig-03.png)
+![左边人脑做着深度思考，工作记忆只有三四格，邮件和提醒被挡在外面；右边机器人和服务器接过重复切换、报错和细节，再把整理好的结果送回来。](/blog/ralph-loop-human-efficiency/fig-03.png)
 
 ---
 

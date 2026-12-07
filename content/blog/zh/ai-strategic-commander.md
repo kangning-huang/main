@@ -21,7 +21,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/bH9O-Y7N2blskfxsVStTiQ"
 
 动作游戏的关卡是设计好的，你只需要顺着路走下去。但真实的项目呢？你面前是一片迷雾，你甚至不知道该往哪个方向走。
 
-![](/blog/ai-strategic-commander/fig-01.png)
+![左边是游戏手柄和像素剑，右边折起的地图上有定位点和旋涡，四周有背着包的小人在走。](/blog/ai-strategic-commander/fig-01.png)
 
 你玩过星际争霸或者红警吗？那是即时战略游戏。游戏开始的时候，整个地图都被"战争迷雾"笼罩着。你看不到敌人在哪，不知道资源在哪，不清楚哪条路能通。
 
@@ -43,7 +43,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/bH9O-Y7N2blskfxsVStTiQ"
 
 核心思想很简单：把规划和执行彻底分开，让人类专注战略思考，让AI负责具体探索。道理都懂，但很多朋友看完之后打了退堂鼓。打开教程一看，满屏幕都是命令行、配置文件、环境变量。算了，改天再说吧。
 
-![](/blog/ai-strategic-commander/fig-02.jpg)
+![黑色窗口里用像素字写着 Claude Code，旁边是黄色清单图标和白色大字 Tasks。](/blog/ai-strategic-commander/fig-02.jpg)
 
 好消息是，Anthropic官方下场了。Claude Code现在内置了一套叫做Tasks的机制，核心理念和Ralph Loop一模一样，但你不需要写一行脚本。
 
@@ -77,7 +77,7 @@ Claude Code Tasks的思路也是一样的，只不过更优雅。它引入了一
 
 这样一来，整个项目就变成了一棵树。
 
-![](/blog/ai-strategic-commander/fig-03.jpg)
+![左边五个圆点排成直线，字是计划、开发、审阅、创新、发布；右边从一个橙点分出四个颜色不同的圆点。](/blog/ai-strategic-commander/fig-03.jpg)
 
 树的第一层是"调研需求"，下面分出三个分支：用户访谈、竞品分析、数据分析。树的第二层是"设计方案"，但这一层要等第一层完成了才能开始，而且第二层的分支可能取决于第一层的结果——如果竞品分析发现了一个很好的参考，第二层的分支可能就会围绕那个参考来展开。
 
@@ -119,7 +119,7 @@ Claude Code Tasks有一个特别关键的功能：任务之间可以设置依赖
 
 这些意外的发现，往往比你原本计划的路线更有价值。
 
-![](/blog/ai-strategic-commander/fig-04.jpg)
+![云雾包着地图，橙色和蓝色小人沿虚线分头走，图上有水晶、小旗、问号和三角标记。](/blog/ai-strategic-commander/fig-04.jpg)
 
 # 今天就可以试
 

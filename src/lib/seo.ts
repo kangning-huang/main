@@ -182,6 +182,28 @@ export function faqSchema() {
   };
 }
 
+/**
+ * Schema.org dateTime. A calendar day stays that day, at midnight in
+ * Asia/Shanghai (UTC+8). Date-only strings are what Search Console flags.
+ */
+export function schemaDateTime(value: string): string {
+  const trimmed = value.trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(trimmed)) return `${trimmed}T00:00:00+08:00`;
+  if (/[zZ]$/.test(trimmed) || /[+-]\d{2}:\d{2}$/.test(trimmed)) return trimmed;
+  if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$/.test(trimmed)) return `${trimmed}+08:00`;
+  return trimmed;
+}
+
+function profileDateModified(): string {
+  const day = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Shanghai",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(new Date());
+  return schemaDateTime(day);
+}
+
 export function profilePageSchema() {
   return {
     "@context": "https://schema.org",
@@ -189,8 +211,8 @@ export function profilePageSchema() {
     "@id": `${canonicalUrl("/")}#profilepage`,
     url: canonicalUrl("/"),
     name: "Kangning (Ken) Huang — Academic Portfolio",
-    dateCreated: "2024-01-01",
-    dateModified: new Date().toISOString().split("T")[0],
+    dateCreated: schemaDateTime("2024-01-01"),
+    dateModified: profileDateModified(),
     mainEntity: {
       "@id": `${canonicalUrl("/")}#person`,
     },
@@ -214,7 +236,7 @@ export function websiteSchema() {
   };
 }
 
-export function breadcrumbSchema(items: { name: string; path: string }[]) {
+export function breadcrumbSchema(items: { name: string; path: string }[], homeName = "Home") {
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -222,7 +244,7 @@ export function breadcrumbSchema(items: { name: string; path: string }[]) {
       {
         "@type": "ListItem",
         position: 1,
-        name: "Home",
+        name: homeName,
         item: canonicalUrl("/"),
       },
       ...items.map((item, i) => ({
@@ -420,7 +442,9 @@ export function highlightVideoSchemas(pubs: Publication[]) {
         },
       };
       if (pub.highlightVideoPoster) video.thumbnailUrl = absoluteUrl(pub.highlightVideoPoster);
-      if (pub.highlightVideoUploadDate) video.uploadDate = pub.highlightVideoUploadDate;
+      if (pub.highlightVideoUploadDate) {
+        video.uploadDate = schemaDateTime(pub.highlightVideoUploadDate);
+      }
       if (pub.highlightVideoDuration) video.duration = pub.highlightVideoDuration;
       return video;
     });

@@ -16,7 +16,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/35n5_5jTKD6iJrNDhhooAQ"
 
 要理解为什么有人会认真考虑这种听起来疯狂的方案，我们得先搞清楚一件事：二氧化碳到底是怎么给地球保暖的？
 
-![](/blog/give-up-blue-sky/fig-01.jpg)
+![左边暴雨淹没街道，有人涉水、有人划船；右边土地裂开，枯树下站着几头牛。](/blog/give-up-blue-sky/fig-01.jpg)
 
 毛衣、棉被，和一条看不见的毯子
 
@@ -68,7 +68,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/35n5_5jTKD6iJrNDhhooAQ"
 
 问题在于我们要舍弃什么。
 
-![](/blog/give-up-blue-sky/fig-02.jpg)
+![同一处山谷并排：左边天空深蓝，右边天空变成灰白，山、松林和河还在。](/blog/give-up-blue-sky/fig-02.jpg)
 
 蓝天是怎么来的，又是怎么没的
 
@@ -122,7 +122,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/35n5_5jTKD6iJrNDhhooAQ"
 
 但你知道不一样。黑白电视是我们主动放弃的，因为有了更好的东西。蓝天是我们被迫放弃的，因为我们把地球搞砸了，然后只能舍弃一些宝贵的东西。
 
-![](/blog/give-up-blue-sky/fig-03.jpg)
+![拼图：雨中背影、灰天下的银杏和举起的手机、江边大人和孩子看橙红落日、男子提垃圾袋望夜空、画室里的人站在窗前。](/blog/give-up-blue-sky/fig-03.jpg)
 
 选择与不选择
 

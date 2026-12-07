@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { publicationSlug } from "@/lib/constants";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, breadcrumbSchema } from "@/lib/seo";
+import { pairedAlternates, resolveLocale, type LocaleView } from "@/lib/locale-paths";
 import T from "@/components/T";
 
 const DESCRIPTION =
@@ -466,9 +467,7 @@ const THEMES: Theme[] = [
 export const metadata: Metadata = {
   title: "Research",
   description: DESCRIPTION,
-  alternates: {
-    canonical: canonicalUrl("/research"),
-  },
+  alternates: pairedAlternates("/research"),
   openGraph: withOpenGraphDefaults({
     type: "website",
     title: pageTitle("Research"),
@@ -489,14 +488,31 @@ const isExternal = (href: string) => href.startsWith("http");
 const externalProps = (href: string) =>
   isExternal(href) ? { target: "_blank", rel: "noopener noreferrer" } : {};
 
+const EN_VIEW: LocaleView = {
+  path: "/research",
+  schemaTitle: "Research",
+  breadcrumbName: "Research",
+  inLanguage: "en-US",
+  description: DESCRIPTION,
+};
+
 export default function ResearchPage() {
+  return <ResearchScreen />;
+}
+
+export function ResearchScreen(view?: Partial<LocaleView>) {
+  const locale = resolveLocale(view, EN_VIEW);
   const pageSchema = webPageSchema({
-    path: "/research",
-    title: "Research",
-    description: DESCRIPTION,
+    path: locale.path,
+    title: locale.schemaTitle,
+    description: locale.description,
+    inLanguage: locale.inLanguage,
   });
 
-  const breadcrumbs = breadcrumbSchema([{ name: "Research", path: "/research" }]);
+  const breadcrumbs = breadcrumbSchema(
+    [{ name: locale.breadcrumbName, path: locale.path }],
+    locale.inLanguage.startsWith("zh") ? "首页" : "Home",
+  );
 
   return (
     <>

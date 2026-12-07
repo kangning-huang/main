@@ -35,7 +35,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/EpmVnpADyEimMN3Rs1cWSQ"
 
 这是密度带来的“被动节能”。不靠谁的环保意识，不需要额外的奖惩，只要你住在一个足够密的城市里，节能就自动发生了。
 
-![](/blog/big-cities-are-greener/fig-01.jpg)
+![左边是挤满人的地铁，有人拉着吊环；右边一人独自开车，窗外是草坪和带尖顶的大房子。](/blog/big-cities-are-greener/fig-01.jpg)
 
 ## 但是，有人会说……
 
@@ -57,7 +57,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/EpmVnpADyEimMN3Rs1cWSQ"
 
 没有人的目标是“让所有人都变穷来降碳排”。我们想要的是让更多的人过上好日子，同时尽量少消耗资源。而大城市恰好就是在做这件事。上一篇文章里说过，大城市靠“共享”来省资源，靠“创造”来提高生活水平。**大城市不是让你过苦日子来省碳的地方，而是让你过一样的日子、花一样的钱，但排更少的碳的地方。**
 
-![](/blog/big-cities-are-greener/fig-02.jpg)
+![左边高层公寓夜里俯瞰密集灯火；右边宽客厅对着草坪、车道和停着的车。](/blog/big-cities-are-greener/fig-02.jpg)
 
 ## 这跟你有什么关系？
 

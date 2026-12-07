@@ -45,7 +45,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/aIr3Z5yfVYVa5GTP8ZqZMA"
 
 像两个并排走路的人，永远隔着一段固定的距离。
 
-![](/blog/village-demolition-cooling-displace/fig-01.png)
+![温度随时间上升的图上，红线和蓝线在干预前平行，干预后蓝线掉下去，和它本来会继续走的虚线拉开的那段被标成效果。](/blog/village-demolition-cooling-displace/fig-01.png)
 
 然后某一年，其中一个城中村被拆了。
 
@@ -61,7 +61,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/aIr3Z5yfVYVa5GTP8ZqZMA"
 
 所有样本平均下来，拆迁让地块降温大概 1.5 度。1.5 度看起来不多，但这正是巴黎协议里各国拼了命想给整个地球守住的那条线。同样是 1.5 度，拆迁在一块地上就做到了。
 
-![](/blog/village-demolition-cooling-displace/fig-02.png)
+![航拍上叠着信息图：城中村拆迁后平均降温 1.5℃；城市差异里北京 −3.0℃、广州 −1.2℃、上海 −1.1℃。样本是 77 个被拆城中村和 584 个对照。](/blog/village-demolition-cooling-displace/fig-02.png)
 
 三座城市之间差得并不均匀：**北京降了 3 度，广州 1.2 度，上海 1.1 度。越干的城市，拆迁降温越强。**干燥空气里，新种下的绿地能真正通过蒸发降温；湿润空气里水汽已经接近饱和，种再多树蒸发也达不到那么好的降温效果。
 

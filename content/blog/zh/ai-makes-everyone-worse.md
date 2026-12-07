@@ -25,7 +25,7 @@ wechatUrl: "https://mp.weixin.qq.com/s/toWRn5VqoQFQ0-mkB4UMcg"
 
 不是因为蠢，恰恰是因为"聪明"。
 
-![](/blog/ai-makes-everyone-worse/fig-01.jpg)
+![男子抱着纸箱站在工位旁，箱里有相框、杯子和植物；屏幕上是代码和一个大脑图标，窗外下雨。](/blog/ai-makes-everyone-worse/fig-01.jpg)
 
 # 我裁员省的钱，是从你的客户口袋里掏的
 
