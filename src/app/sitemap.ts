@@ -1,6 +1,7 @@
 import { execSync } from "node:child_process";
 import type { MetadataRoute } from "next";
 import { canonicalPageUrl } from "@/lib/seo";
+import { PRESENTATIONS, presentationPath } from "@/lib/presentations";
 import { getZhBlogPosts, zhBlogPath } from "@/lib/zh-blog";
 
 export const dynamic = "force-static";
@@ -147,6 +148,12 @@ const ENTRIES: Entry[] = [
     priority: 0.5,
     sources: ["src/app/tinkering/page.tsx", "src/lib/constants.ts"],
   },
+  {
+    path: "/presentations",
+    changeFrequency: "monthly",
+    priority: 0.6,
+    sources: ["src/app/presentations/page.tsx", "src/lib/presentations.ts"],
+  },
 ];
 
 function gitLastModified(sources: string[]): Date {
@@ -170,7 +177,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     sources: [`content/blog/zh/${post.slug}.md`],
   }));
 
-  return [...ENTRIES, ...zhPosts].map((entry) => ({
+  const decks = PRESENTATIONS.map((talk) => ({
+    path: presentationPath(talk.slug),
+    changeFrequency: "yearly" as Freq,
+    priority: 0.5,
+    sources: [`public/presentations/${talk.slug}.html`],
+  }));
+
+  return [...ENTRIES, ...decks, ...zhPosts].map((entry) => ({
     url: canonicalPageUrl(entry.path),
     lastModified: gitLastModified(entry.sources),
     changeFrequency: entry.changeFrequency,
