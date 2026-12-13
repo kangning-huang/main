@@ -1,5 +1,5 @@
 {
-  "totalCitations": 5228,
+  "totalCitations": 5267,
   "hIndex": 22,
   "i10Index": 29,
   "citedByYears": {
@@ -10,32 +10,32 @@
     "2018": 46,
     "2019": 55,
     "2020": 175,
-    "2021": 478,
-    "2022": 650,
+    "2021": 482,
+    "2022": 648,
     "2023": 743,
-    "2024": 822,
-    "2025": 985,
-    "2026": 1050
+    "2024": 824,
+    "2025": 987,
+    "2026": 1079
   },
   "publications": [
     {
       "title": "Global projections of future urban land expansion under shared socioeconomic pathways",
-      "citationCount": 1168,
+      "citationCount": 1174,
       "year": 2020
     },
     {
       "title": "High-spatiotemporal-resolution mapping of global urban change from 1985 to 2015",
-      "citationCount": 985,
+      "citationCount": 997,
       "year": 2020
     },
     {
       "title": "Research gaps in knowledge of the impact of urban growth on biodiversity",
-      "citationCount": 808,
+      "citationCount": 814,
       "year": 2020
     },
     {
       "title": "Projecting global urban land expansion and heat island intensification through 2050",
-      "citationCount": 561,
+      "citationCount": 565,
       "year": 2019
     },
     {
@@ -45,12 +45,12 @@
     },
     {
       "title": "Fugitive road dust PM2. 5 emissions and their potential health impacts",
-      "citationCount": 171,
+      "citationCount": 170,
       "year": 2019
     },
     {
       "title": "Globally elevated greenhouse gas emissions from polluted urban rivers",
-      "citationCount": 131,
+      "citationCount": 132,
       "year": 2024
     },
     {
@@ -70,12 +70,12 @@
     },
     {
       "title": "Dual impact of global urban overheating on mortality",
-      "citationCount": 110,
+      "citationCount": 111,
       "year": 2025
     },
     {
       "title": "High‐resolution gridded population projections for China under the shared socioeconomic pathways",
-      "citationCount": 87,
+      "citationCount": 90,
       "year": 2020
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "title": "Enhancing climate-driven urban tree cooling with targeted nonclimatic interventions",
-      "citationCount": 72,
+      "citationCount": 75,
       "year": 2025
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "title": "Research gaps in knowledge of the impact of urban growth on biodiversity. Nat Sustain 3: 16–24",
-      "citationCount": 49,
+      "citationCount": 50,
       "year": 2020
     },
     {
@@ -129,14 +129,14 @@
       "year": 2021
     },
     {
+      "title": "Declining urban density attenuates rising population exposure to surface heat extremes",
+      "citationCount": 21,
+      "year": 2025
+    },
+    {
       "title": "Urban forests facing climate risks: ECOLOGY",
       "citationCount": 21,
       "year": 2022
-    },
-    {
-      "title": "Declining urban density attenuates rising population exposure to surface heat extremes",
-      "citationCount": 19,
-      "year": 2025
     },
     {
       "title": "The implementation and application of geographical simulation and optimization systems (GeoSOS)",
@@ -160,7 +160,7 @@
     },
     {
       "title": "Planning for rhythmized urban parks: Temporal park classification and modes of action",
-      "citationCount": 10,
+      "citationCount": 11,
       "year": 2026
     },
     {
@@ -309,38 +309,38 @@
       "year": 2012
     }
   ],
-  "lastUpdated": "2026-12-06T06:19:47.297Z",
+  "lastUpdated": "2026-12-13T12:07:30.995Z",
   "reachScholarPrototype": {
     "$comment": "Scholar-backed Reach citing prototype embedded for GH Actions (workflow only commits this JSON). citedBy values are Google Scholar counts via SerpAPI — never invented. Deep grey-lit sweep via --prototype page budgets.",
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-13",
     "source": "Google Scholar (SerpAPI)",
     "encoding": "citing-work-scholar-cited-by",
     "prototype": true,
     "meta": {
       "schema": "field-shelf/scholar-v0",
-      "asOf": "2026-12-06",
+      "asOf": "2026-12-13",
       "source": "Google Scholar (SerpAPI)",
       "encoding": "citing-work-scholar-cited-by",
       "prototype": true,
       "mode": "prototype-deep-grey-lit",
-      "squareCount": 736,
-      "greyLitSquares": 36,
+      "squareCount": 740,
+      "greyLitSquares": 35,
       "pagesByPaper": [
         {
           "short": "Nat Sustain 2020 · global urban change 1985–2015",
-          "scholarCitationCount": 985,
+          "scholarCitationCount": 997,
           "pagesFetched": 26,
           "maxPages": 30,
-          "citingFetched": 403,
+          "citingFetched": 406,
           "citingGreyLit": 20,
           "stoppedReason": "deep-complete"
         },
         {
           "short": "ERL 2019 · urban expansion to 2050",
-          "scholarCitationCount": 561,
+          "scholarCitationCount": 565,
           "pagesFetched": 22,
           "maxPages": 30,
-          "citingFetched": 279,
+          "citingFetched": 280,
           "citingGreyLit": 13,
           "stoppedReason": "deep-complete"
         },
@@ -350,24 +350,24 @@
           "pagesFetched": 12,
           "maxPages": 12,
           "citingFetched": 72,
-          "citingGreyLit": 3,
+          "citingGreyLit": 2,
           "stoppedReason": "max-pages"
         }
       ],
       "fetchStatus": "ok",
-      "startedAt": "2026-12-06T06:19:50.277Z",
-      "finishedAt": "2026-12-06T06:24:08.943Z",
+      "startedAt": "2026-12-13T12:07:34.497Z",
+      "finishedAt": "2026-12-13T12:11:45.383Z",
       "papers": 3,
       "fetchStats": [
         {
           "doi": "10.1038/s41893-020-0521-x",
           "short": "Nat Sustain 2020 · global urban change 1985–2015",
           "citesId": "5780519463719279942",
-          "scholarCitationCount": 985,
+          "scholarCitationCount": 997,
           "maxPages": 30,
           "pagesFetched": 26,
           "stoppedReason": "deep-complete",
-          "fetched": 403,
+          "fetched": 406,
           "greyLit": 20,
           "sliceLog": [
             {
@@ -427,14 +427,14 @@
             {
               "label": "grey:\"working paper\" OR \"technical report\" OR \"policy brief\":p0",
               "got": 20,
-              "added": 16,
+              "added": 15,
               "greyAdded": 0,
-              "total": 139
+              "total": 138
             },
             {
               "label": "grey:\"working paper\" OR \"technical report\" OR \"policy brief\":p1",
               "got": 20,
-              "added": 15,
+              "added": 16,
               "greyAdded": 1,
               "total": 154
             },
@@ -504,58 +504,58 @@
             {
               "label": "year:2023:p1",
               "got": 20,
-              "added": 17,
+              "added": 18,
               "greyAdded": 0,
-              "total": 299
+              "total": 300
             },
             {
               "label": "year:2024:p0",
               "got": 20,
               "added": 12,
               "greyAdded": 0,
-              "total": 311
+              "total": 312
             },
             {
               "label": "year:2024:p1",
               "got": 20,
               "added": 17,
               "greyAdded": 1,
-              "total": 328
+              "total": 329
             },
             {
               "label": "year:2025:p0",
               "got": 20,
               "added": 17,
               "greyAdded": 0,
-              "total": 345
+              "total": 346
             },
             {
               "label": "year:2025:p1",
               "got": 20,
               "added": 18,
               "greyAdded": 1,
-              "total": 363
+              "total": 364
             },
             {
               "label": "year:2026:p0",
               "got": 20,
               "added": 17,
               "greyAdded": 0,
-              "total": 380
+              "total": 381
             },
             {
               "label": "year:2026:p1",
               "got": 20,
               "added": 19,
               "greyAdded": 4,
-              "total": 399
+              "total": 400
             },
             {
               "label": "year:2027:p0",
-              "got": 5,
-              "added": 4,
+              "got": 7,
+              "added": 6,
               "greyAdded": 0,
-              "total": 403
+              "total": 406
             }
           ]
         },
@@ -563,11 +563,11 @@
           "doi": "10.1088/1748-9326/ab4b71",
           "short": "ERL 2019 · urban expansion to 2050",
           "citesId": "14363677741339472861",
-          "scholarCitationCount": 561,
+          "scholarCitationCount": 565,
           "maxPages": 30,
           "pagesFetched": 22,
           "stoppedReason": "deep-complete",
-          "fetched": 279,
+          "fetched": 280,
           "greyLit": 13,
           "sliceLog": [
             {
@@ -594,135 +594,135 @@
             {
               "label": "grey:AR6 OR AR5:p1",
               "got": 20,
-              "added": 18,
+              "added": 19,
               "greyAdded": 2,
-              "total": 66
+              "total": 67
             },
             {
               "label": "grey:UNEP OR \"World Bank\" OR FAO OR UNDP OR WMO:p0",
               "got": 20,
               "added": 16,
               "greyAdded": 1,
-              "total": 82
+              "total": 83
             },
             {
               "label": "grey:UNEP OR \"World Bank\" OR FAO OR UNDP OR WMO:p1",
               "got": 20,
               "added": 10,
               "greyAdded": 0,
-              "total": 92
+              "total": 93
             },
             {
               "label": "grey:thesis OR dissertation:p0",
               "got": 20,
               "added": 16,
               "greyAdded": 3,
-              "total": 108
+              "total": 109
             },
             {
               "label": "grey:thesis OR dissertation:p1",
               "got": 20,
               "added": 19,
               "greyAdded": 1,
-              "total": 127
+              "total": 128
             },
             {
               "label": "grey:\"working paper\" OR \"technical report\" OR \"policy brief\":p0",
               "got": 20,
               "added": 12,
               "greyAdded": 1,
-              "total": 139
+              "total": 140
             },
             {
               "label": "grey:\"working paper\" OR \"technical report\" OR \"policy brief\":p1",
               "got": 20,
               "added": 11,
               "greyAdded": 0,
-              "total": 150
+              "total": 151
             },
             {
               "label": "grey:报告 OR 学位论文 OR 白皮书:p0",
               "got": 2,
               "added": 1,
               "greyAdded": 0,
-              "total": 151
+              "total": 152
             },
             {
               "label": "grey:CNKI OR SSRN:p0",
               "got": 20,
               "added": 11,
               "greyAdded": 1,
-              "total": 162
+              "total": 163
             },
             {
               "label": "grey:CNKI OR SSRN:p1",
               "got": 11,
               "added": 8,
               "greyAdded": 0,
-              "total": 170
+              "total": 171
             },
             {
               "label": "year:2019:p0",
               "got": 2,
               "added": 0,
               "greyAdded": 0,
-              "total": 170
+              "total": 171
             },
             {
               "label": "year:2020:p0",
               "got": 18,
               "added": 15,
               "greyAdded": 0,
-              "total": 185
+              "total": 186
             },
             {
               "label": "year:2021:p0",
               "got": 20,
               "added": 14,
               "greyAdded": 0,
-              "total": 199
+              "total": 200
             },
             {
               "label": "year:2022:p0",
               "got": 20,
               "added": 16,
               "greyAdded": 0,
-              "total": 215
+              "total": 216
             },
             {
               "label": "year:2023:p0",
               "got": 20,
               "added": 15,
               "greyAdded": 0,
-              "total": 230
+              "total": 231
             },
             {
               "label": "year:2024:p0",
               "got": 20,
               "added": 17,
               "greyAdded": 0,
-              "total": 247
+              "total": 248
             },
             {
               "label": "year:2025:p0",
               "got": 20,
               "added": 16,
               "greyAdded": 0,
-              "total": 263
+              "total": 264
             },
             {
               "label": "year:2026:p0",
               "got": 20,
               "added": 15,
               "greyAdded": 0,
-              "total": 278
+              "total": 279
             },
             {
               "label": "year:2027:p0",
               "got": 3,
               "added": 1,
               "greyAdded": 0,
-              "total": 279
+              "total": 280
             }
           ]
         },
@@ -735,13 +735,13 @@
           "pagesFetched": 12,
           "stoppedReason": "max-pages",
           "fetched": 72,
-          "greyLit": 3,
+          "greyLit": 2,
           "sliceLog": [
             {
               "label": "grey:IPCC:p0",
               "got": 20,
               "added": 20,
-              "greyAdded": 3,
+              "greyAdded": 2,
               "total": 20
             },
             {
@@ -753,7 +753,7 @@
             },
             {
               "label": "grey:AR6 OR AR5:p0",
-              "got": 9,
+              "got": 8,
               "added": 0,
               "greyAdded": 0,
               "total": 21
@@ -774,7 +774,7 @@
             },
             {
               "label": "grey:\"working paper\" OR \"technical report\" OR \"policy brief\":p0",
-              "got": 4,
+              "got": 3,
               "added": 2,
               "greyAdded": 0,
               "total": 32
@@ -840,8 +840,8 @@
         "title": "High-spatiotemporal-resolution mapping of global urban change from 1985 to 2015",
         "venue": "Nature Sustainability 3 (7), 564-570, 2020",
         "scholarCitesId": "5780519463719279942",
-        "scholarCitationCount": 985,
-        "citingFetched": 403,
+        "scholarCitationCount": 997,
+        "citingFetched": 406,
         "citingGreyLit": 20,
         "pagesFetched": 26,
         "maxPages": 30,
@@ -856,8 +856,8 @@
         "title": "Projecting global urban land expansion and heat island intensification through 2050",
         "venue": "Environmental Research Letters 14 (11), 114037, 2019",
         "scholarCitesId": "14363677741339472861",
-        "scholarCitationCount": 561,
-        "citingFetched": 279,
+        "scholarCitationCount": 565,
+        "citingFetched": 280,
         "citingGreyLit": 13,
         "pagesFetched": 22,
         "maxPages": 30,
@@ -874,7 +874,7 @@
         "scholarCitesId": "2649149592188866483",
         "scholarCitationCount": 86,
         "citingFetched": 72,
-        "citingGreyLit": 3,
+        "citingGreyLit": 2,
         "pagesFetched": 12,
         "maxPages": 12,
         "stoppedReason": "max-pages"
@@ -887,7 +887,7 @@
         "year": 2024,
         "venue": "Cities",
         "summary": "H Taubenböck, J Mast, C Geiß, M Wurm, T Esch… - Cities, 2024 - Elsevier",
-        "citedBy": 67,
+        "citedBy": 68,
         "detectedGreyLit": true,
         "greyLitReasons": [
           "IPCC"
@@ -917,7 +917,7 @@
         "year": 2025,
         "venue": "Journal of Environmental Management",
         "summary": "S Sheng, F Li, B Yang, T Luo - Journal of Environmental Management, 2025 - Elsevier",
-        "citedBy": 3,
+        "citedBy": 4,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -945,7 +945,7 @@
         "year": 2023,
         "venue": "Environmental Pollution",
         "summary": "Y Yang, N Zhao - Environmental Pollution, 2023 - Elsevier",
-        "citedBy": 39,
+        "citedBy": 40,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -973,7 +973,7 @@
         "year": 2025,
         "venue": "Habitat International",
         "summary": "H Taubenböck, J Mast, RL Rodríguez, H Debray… - Habitat International, 2025 - Elsevier",
-        "citedBy": 25,
+        "citedBy": 26,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -987,7 +987,7 @@
         "year": 2021,
         "venue": "Nature",
         "summary": "B Tellman, JA Sullivan, C Kuhn, AJ Kettner, CS Doyle… - Nature, 2021 - nature.com",
-        "citedBy": 1963,
+        "citedBy": 1997,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1043,7 +1043,7 @@
         "year": 2024,
         "venue": "Nature Communications",
         "summary": "L Qiu, J He, C Yue, P Ciais, C Zheng - Nature Communications, 2024 - nature.com",
-        "citedBy": 87,
+        "citedBy": 89,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1101,7 +1101,7 @@
         "year": 2025,
         "venue": "Journal of Cleaner Production",
         "summary": "Y Wang, D Zhang, C He, T Qi, P Li - Journal of Cleaner Production, 2025 - Elsevier",
-        "citedBy": 13,
+        "citedBy": 14,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1115,7 +1115,7 @@
         "year": 2023,
         "venue": "Science Bulletin",
         "summary": "M Cao, Y Tian, K Wu, M Chen, Y Chen, X Hu, Z Sun… - Science Bulletin, 2023 - Elsevier",
-        "citedBy": 73,
+        "citedBy": 74,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1130,7 +1130,7 @@
         "year": 2024,
         "venue": "… in Sustainable Cities",
         "summary": "S Hussain, E Hussain, P Saxena, A Sharma… - … in Sustainable Cities, 2024 - frontiersin.org",
-        "citedBy": 135,
+        "citedBy": 136,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1188,7 +1188,7 @@
         "year": 2021,
         "venue": "Bulletin of Chinese …",
         "summary": "J DONG, Y CHEN, Y ZHOU, J YIN… - Bulletin of Chinese …, 2021 - sciengine.com",
-        "citedBy": 11,
+        "citedBy": 12,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1231,7 +1231,7 @@
         "year": 2023,
         "venue": "Frontiers in Marine Science",
         "summary": "R Liu, L Pu, S Huang - Frontiers in Marine Science, 2023 - frontiersin.org",
-        "citedBy": 19,
+        "citedBy": 20,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1304,7 +1304,7 @@
         "year": 2022,
         "venue": "Environmental …",
         "summary": "X Huang, D Wang, AD Ziegler, X Liu… - Environmental …, 2022 - iopscience.iop.org",
-        "citedBy": 70,
+        "citedBy": 69,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1363,7 +1363,7 @@
         "year": 2021,
         "venue": "Science China Earth Sciences",
         "summary": "X Huang, J Li, J Yang, Z Zhang, D Li, X Liu - Science China Earth Sciences, 2021 - Springer",
-        "citedBy": 208,
+        "citedBy": 211,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1377,7 +1377,7 @@
         "year": 2022,
         "venue": "River",
         "summary": "O Varis, M Taka, C Tortajada - River, 2022 - Wiley Online Library",
-        "citedBy": 11,
+        "citedBy": 12,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1442,18 +1442,18 @@
         "link": "https://link.springer.com/article/10.1007/s10980-024-01951-8"
       },
       {
-        "id": "GS_1i9bUVz9sa8J",
-        "title": "Coastal development: Resilience, restoration and infrastructure requirements",
-        "year": 2023,
-        "venue": "The blue compendium …",
-        "summary": "A Steven, KA Addo, G Llewellyn, VT Ca… - The blue compendium …, 2023 - Springer",
-        "citedBy": 106,
+        "id": "GS_4khkb8InvuwJ",
+        "title": "Humans have depleted global terrestrial carbon stocks by a quarter",
+        "year": 2025,
+        "venue": "One Earth",
+        "summary": "R Ganzenmüller, WA Obermeier, S Bultan… - One Earth, 2025 - cell.com",
+        "citedBy": 18,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
           0
         ],
-        "link": "https://link.springer.com/chapter/10.1007/978-3-031-16277-0_7"
+        "link": "https://www.cell.com/one-earth/fulltext/S2590-3322(25)00218-0"
       },
       {
         "id": "GS_FlAowrr817wJ",
@@ -1546,7 +1546,7 @@
         "year": 2024,
         "venue": "Science",
         "summary": "Z Ao, X Hu, S Tao, X Hu, G Wang, M Li, F Wang, L Hu… - Science, 2024 - science.org",
-        "citedBy": 235,
+        "citedBy": 240,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1560,7 +1560,7 @@
         "year": 2021,
         "venue": "Environmental …",
         "summary": "H Haberl, D Wiedenhofer, F Schug… - Environmental …, 2021 - pmc.ncbi.nlm.nih.gov",
-        "citedBy": 178,
+        "citedBy": 179,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1602,7 +1602,7 @@
         "year": 2025,
         "venue": "Scientific Data",
         "summary": "M Bai, X Zhang, W Ai, X Jing, L Liu - Scientific Data, 2025 - nature.com",
-        "citedBy": 12,
+        "citedBy": 14,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1658,7 +1658,7 @@
         "year": 2024,
         "venue": "Iscience",
         "summary": "W Li, Y Zhang, M Li, Y Long - Iscience, 2024 - cell.com",
-        "citedBy": 12,
+        "citedBy": 13,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1672,7 +1672,7 @@
         "year": 2026,
         "venue": "Habitat International",
         "summary": "H Yang, L Niu, J van Vliet - Habitat International, 2026 - Elsevier",
-        "citedBy": 7,
+        "citedBy": 8,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1756,7 +1756,7 @@
         "year": 2026,
         "venue": "International Journal of Applied …",
         "summary": "THK Chen, W Chen, EC Stokes, Y Zhou - International Journal of Applied …, 2026 - Elsevier",
-        "citedBy": 8,
+        "citedBy": 10,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1798,7 +1798,7 @@
         "year": 2023,
         "venue": "Nature",
         "summary": "J Rentschler, P Avner, M Marconcini, R Su, E Strano… - Nature, 2023 - nature.com",
-        "citedBy": 624,
+        "citedBy": 634,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1812,7 +1812,7 @@
         "year": 2024,
         "venue": null,
         "summary": "B Du, L Sun, C Wu, L Zhang - 2024 - assets-eu.researchsquare.com",
-        "citedBy": 0,
+        "citedBy": 1,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1840,7 +1840,7 @@
         "year": 2025,
         "venue": "Scientific Data",
         "summary": "M Kummu, M Kosonen, S Masoumzadeh Sayyar - Scientific Data, 2025 - nature.com",
-        "citedBy": 228,
+        "citedBy": 237,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -1865,7 +1865,7 @@
         "paperIdxs": [
           0
         ],
-        "link": "https://books.google.com/books?hl=en&lr=&id=njCKEQAAQBAJ&oi=fnd&pg=PA99&dq=UNEP+OR+%22World+Bank%22+OR+FAO+OR+UNDP+OR+WMO&ots=hnJlJOTNLQ&sig=vieC240aPwwW6fPn0I8cTuDwxfA"
+        "link": "https://books.google.com/books?hl=en&lr=&id=njCKEQAAQBAJ&oi=fnd&pg=PA99&dq=UNEP+OR+%22World+Bank%22+OR+FAO+OR+UNDP+OR+WMO&ots=hnJmFRPJRQ&sig=HhDMstl7mURw5Bd4Ls7j-ecm-m4"
       },
       {
         "id": "GS_3mhVii0AJIkJ",
@@ -2044,7 +2044,7 @@
         "year": 2024,
         "venue": "Science Advances",
         "summary": "Y Guo, J Wang, Y Ge, C Zhou - Science Advances, 2024 - science.org",
-        "citedBy": 143,
+        "citedBy": 146,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -2054,7 +2054,7 @@
       },
       {
         "id": "GS_KR9zcEFHPDkJ",
-        "title": "Open and consistent geospatial data on population density, built-up and settlements to analyse human presence, societal impact and sustainability: a review of GHSL …",
+        "title": "Open and consistent geospatial data on population density, built-up and settlements to analyse human presence, societal impact and sustainability: a review …",
         "year": 2021,
         "venue": "Sustainability",
         "summary": "D Ehrlich, S Freire, M Melchiorri, T Kemper - Sustainability, 2021 - mdpi.com",
@@ -2662,6 +2662,20 @@
         "link": "https://www.researchgate.net/profile/Abhishek-Maitry/publication/378609784_Restoring_Urban_Forest_Ecosystem_A_Case_Study_from_Wetland_Biodiversity_Park_Talpuri_of_Chhattisgarh/links/65e191f5e7670d36abe88143/Restoring-Urban-Forest-Ecosystem-A-Case-Study-from-Wetland-Biodiversity-Park-Talpuri-of-Chhattisgarh.pdf"
       },
       {
+        "id": "GS_BSMgp5l-4yAJ",
+        "title": "A Geo-AI-Based Framework for Synchronizing Land Use and Land Cover, Thermal Anomalies, and Topographic Wetness: A Comparative Study of Four Cities in …",
+        "year": 2026,
+        "venue": null,
+        "summary": "AW Hasyim, A Suraji, A Tanjung, F Shoimah… - 2026 - researchsquare.com",
+        "citedBy": 0,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          0
+        ],
+        "link": "https://www.researchsquare.com/article/rs-11570258/latest"
+      },
+      {
         "id": "GS_FK69xk3C5OYJ",
         "title": "Sustainability in a Changing Landscape: Identifying the Effects of Land Use on Vegetation and Mammal Communities",
         "year": 2021,
@@ -2723,7 +2737,7 @@
         "year": 2024,
         "venue": "… Journal of Digital …",
         "summary": "M Pesaresi, M Schiavina, P Politis, S Freire… - … Journal of Digital …, 2024 - Taylor & Francis",
-        "citedBy": 474,
+        "citedBy": 491,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -2793,7 +2807,7 @@
         "year": 2024,
         "venue": "Nature Cities",
         "summary": "L Dong, F Duarte, G Duranton, P Santi, M Barthelemy… - Nature Cities, 2024 - nature.com",
-        "citedBy": 118,
+        "citedBy": 119,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -2814,20 +2828,6 @@
           0
         ],
         "link": "https://link.springer.com/chapter/10.1007/978-3-030-95193-1_2"
-      },
-      {
-        "id": "GS_4khkb8InvuwJ",
-        "title": "Humans have depleted global terrestrial carbon stocks by a quarter",
-        "year": 2025,
-        "venue": "One Earth",
-        "summary": "R Ganzenmüller, WA Obermeier, S Bultan… - One Earth, 2025 - cell.com",
-        "citedBy": 16,
-        "detectedGreyLit": false,
-        "greyLitReasons": [],
-        "paperIdxs": [
-          0
-        ],
-        "link": "https://www.cell.com/one-earth/fulltext/S2590-3322(25)00218-0"
       },
       {
         "id": "GS_3Qt-QpMXHWwJ",
@@ -2863,7 +2863,7 @@
         "year": 2021,
         "venue": "Remote Sensing",
         "summary": "JA Gómez, CH Guan, P Tripathy, JC Duque, S Passos… - Remote Sensing, 2021 - mdpi.com",
-        "citedBy": 20,
+        "citedBy": 21,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -2914,6 +2914,20 @@
         "link": "https://www.sciencedirect.com/science/article/pii/S2226585622000772"
       },
       {
+        "id": "GS_YJqvj4yRcWUJ",
+        "title": "CMAB: A multi-attribute building dataset of China",
+        "year": 2025,
+        "venue": "Scientific Data",
+        "summary": "Y Zhang, H Zhao, Y Long - Scientific Data, 2025 - nature.com",
+        "citedBy": 172,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          0
+        ],
+        "link": "https://www.nature.com/articles/s41597-025-04730-5"
+      },
+      {
         "id": "GS_Og4j09spGkgJ",
         "title": "The evolution of built-up areas in Ghana since 1975",
         "year": 2021,
@@ -2926,20 +2940,6 @@
           0
         ],
         "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0250847"
-      },
-      {
-        "id": "GS_YJqvj4yRcWUJ",
-        "title": "CMAB: A multi-attribute building dataset of China",
-        "year": 2025,
-        "venue": "Scientific Data",
-        "summary": "Y Zhang, H Zhao, Y Long - Scientific Data, 2025 - nature.com",
-        "citedBy": 164,
-        "detectedGreyLit": false,
-        "greyLitReasons": [],
-        "paperIdxs": [
-          0
-        ],
-        "link": "https://www.nature.com/articles/s41597-025-04730-5"
       },
       {
         "id": "GS_Um2VXZA5xvIJ",
@@ -3183,7 +3183,7 @@
         "year": 2023,
         "venue": "Journal of Cleaner Production",
         "summary": "Y Guo, E Du, B Li, N Xia, X Wu, W de Vries - Journal of Cleaner Production, 2023 - Elsevier",
-        "citedBy": 24,
+        "citedBy": 25,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3253,7 +3253,7 @@
         "year": 2024,
         "venue": "Nature communications",
         "summary": "H Guo, E Du, C Terrer, RB Jackson - Nature communications, 2024 - nature.com",
-        "citedBy": 118,
+        "citedBy": 120,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3309,7 +3309,7 @@
         "year": 2022,
         "venue": "… remote sensing bulletin",
         "summary": "W Cheng, X Qian, S Li, H Ma, D Liu, F Liu… - … remote sensing bulletin, 2022 - ygxb.ac.cn",
-        "citedBy": 30,
+        "citedBy": 31,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3394,7 +3394,7 @@
         "year": 2024,
         "venue": "Discover Cities",
         "summary": "S Begam, P Jha, PK Yadav, MS Joy, P Rawat, T Bansal - Discover Cities, 2024 - Springer",
-        "citedBy": 32,
+        "citedBy": 35,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3506,7 +3506,7 @@
         "year": 2021,
         "venue": "Remote Sensing",
         "summary": "H Mu, X Li, X Du, J Huang, W Su, T Hu, Y Wen, P Yin… - Remote Sensing, 2021 - mdpi.com",
-        "citedBy": 89,
+        "citedBy": 91,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3534,7 +3534,7 @@
         "year": 2020,
         "venue": "Science",
         "summary": "CJ Schell, K Dyson, TL Fuentes, S Des Roches… - Science, 2020 - science.org",
-        "citedBy": 940,
+        "citedBy": 942,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3548,7 +3548,7 @@
         "year": 2020,
         "venue": "Journal of Open Source Software",
         "summary": "Q Wu - Journal of Open Source Software, 2020 - joss.theoj.org",
-        "citedBy": 371,
+        "citedBy": 374,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3562,7 +3562,7 @@
         "year": 2020,
         "venue": "Scientific data",
         "summary": "M Demuzere, S Hankey, G Mills, W Zhang, T Lu… - Scientific data, 2020 - nature.com",
-        "citedBy": 170,
+        "citedBy": 171,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3572,7 +3572,7 @@
       },
       {
         "id": "GS_8OpRdgkbPiQJ",
-        "title": "Exploring the relationship between urbanization and ecological environment using remote sensing images and statistical data: A case study in the Yangtze River …",
+        "title": "Exploring the relationship between urbanization and ecological environment using remote sensing images and statistical data: A case study in the Yangtze …",
         "year": 2020,
         "venue": "Sustainability",
         "summary": "Z Shao, L Ding, D Li, O Altan, ME Huq, C Li - Sustainability, 2020 - mdpi.com",
@@ -3590,7 +3590,7 @@
         "year": 2020,
         "venue": "Remote Sensing",
         "summary": "Y Dong, Z Ren, Y Fu, Z Miao, R Yang, Y Sun, X He - Remote Sensing, 2020 - mdpi.com",
-        "citedBy": 76,
+        "citedBy": 77,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3688,7 +3688,7 @@
         "year": 2021,
         "venue": "Earth system science data",
         "summary": "J Yang, X Huang - Earth system science data, 2021 - essd.copernicus.org",
-        "citedBy": 5386,
+        "citedBy": 5430,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3702,7 +3702,7 @@
         "year": 2021,
         "venue": "Trends in Ecology & …",
         "summary": "MR Lambert, KI Brans, S Des Roches… - Trends in Ecology & …, 2021 - cell.com",
-        "citedBy": 205,
+        "citedBy": 207,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3716,7 +3716,7 @@
         "year": 2021,
         "venue": "Earth System Science …",
         "summary": "M Zhao, C Cheng, Y Zhou, X Li… - Earth System Science …, 2021 - essd.copernicus.org",
-        "citedBy": 274,
+        "citedBy": 277,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3744,7 +3744,7 @@
         "year": 2021,
         "venue": "… Earth & Environment",
         "summary": "X Li, Y Zhou, M Hejazi, M Wise, C Vernon… - … Earth & Environment, 2021 - nature.com",
-        "citedBy": 200,
+        "citedBy": 203,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3787,7 +3787,7 @@
         "year": 2021,
         "venue": "Journal of Environmental Management",
         "summary": "D Zhu, T Chen, Z Wang, R Niu - Journal of Environmental Management, 2021 - Elsevier",
-        "citedBy": 166,
+        "citedBy": 167,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3801,7 +3801,7 @@
         "year": 2021,
         "venue": "Remote Sensing of …",
         "summary": "H Liu, P Gong, J Wang, X Wang, G Ning… - Remote Sensing of …, 2021 - Elsevier",
-        "citedBy": 198,
+        "citedBy": 199,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3815,7 +3815,7 @@
         "year": 2021,
         "venue": "Land",
         "summary": "JL Kouassi, A Gyau, L Diby, Y Bene, C Kouamé - Land, 2021 - mdpi.com",
-        "citedBy": 176,
+        "citedBy": 177,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3843,7 +3843,7 @@
         "year": 2021,
         "venue": "EPJ data science",
         "summary": "OH Kwon, I Hong, J Yang, DY Wohn, WS Jung, M Cha - EPJ data science, 2021 - Springer",
-        "citedBy": 177,
+        "citedBy": 179,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3871,7 +3871,7 @@
         "year": 2021,
         "venue": "Frontiers in water",
         "summary": "H Heidari, M Arabi, T Warziniack, S Sharvelle - Frontiers in water, 2021 - frontiersin.org",
-        "citedBy": 156,
+        "citedBy": 157,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3886,7 +3886,7 @@
         "year": 2021,
         "venue": "Npj Urban …",
         "summary": "H Jiang, Z Sun, H Guo, Q Weng, W Du, Q Xing… - Npj Urban …, 2021 - nature.com",
-        "citedBy": 138,
+        "citedBy": 139,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3900,7 +3900,7 @@
         "year": 2021,
         "venue": "Urban Forestry & Urban Greening",
         "summary": "KA Vega, C Küffer - Urban Forestry & Urban Greening, 2021 - Elsevier",
-        "citedBy": 139,
+        "citedBy": 141,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3956,7 +3956,7 @@
         "year": 2021,
         "venue": "International Journal of …",
         "summary": "L Wang, C Chen, F Xie, Z Hu, Z Zhang, H Chen… - International Journal of …, 2021 - Elsevier",
-        "citedBy": 88,
+        "citedBy": 89,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3970,7 +3970,7 @@
         "year": 2021,
         "venue": "Environmental Research …",
         "summary": "Q Yang, X Huang, J Yang, Y Liu - Environmental Research …, 2021 - iopscience.iop.org",
-        "citedBy": 119,
+        "citedBy": 121,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -3984,7 +3984,7 @@
         "year": 2021,
         "venue": "Transportation Research Part D: Transport and …",
         "summary": "P Zhu - Transportation Research Part D: Transport and …, 2021 - Elsevier",
-        "citedBy": 99,
+        "citedBy": 100,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4040,7 +4040,7 @@
         "year": 2021,
         "venue": "Science of The Total …",
         "summary": "S Geng, L Yang, Z Sun, Z Wang, J Qian, C Jiang… - Science of The Total …, 2021 - Elsevier",
-        "citedBy": 63,
+        "citedBy": 64,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4124,7 +4124,7 @@
         "year": 2022,
         "venue": "Remote Sensing of Environment",
         "summary": "Z Zhu, S Qiu, S Ye - Remote Sensing of Environment, 2022 - Elsevier",
-        "citedBy": 357,
+        "citedBy": 359,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4152,7 +4152,7 @@
         "year": 2022,
         "venue": "Nature …",
         "summary": "Q Ren, C He, Q Huang, P Shi, D Zhang… - Nature …, 2022 - nature.com",
-        "citedBy": 392,
+        "citedBy": 397,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4180,7 +4180,7 @@
         "year": 2022,
         "venue": "Earth System Science …",
         "summary": "X Zhang, L Liu, T Zhao, Y Gao… - Earth System Science …, 2022 - essd.copernicus.org",
-        "citedBy": 277,
+        "citedBy": 280,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4194,7 +4194,7 @@
         "year": 2022,
         "venue": "PLOS Sustainability and …",
         "summary": "M Behnisch, T Krüger, JAG Jaeger - PLOS Sustainability and …, 2022 - journals.plos.org",
-        "citedBy": 167,
+        "citedBy": 170,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4222,7 +4222,7 @@
         "year": 2022,
         "venue": "Habitat International",
         "summary": "S Chakraborty, I Maity, H Dadashpoor, J Novotnẏ… - Habitat International, 2022 - Elsevier",
-        "citedBy": 188,
+        "citedBy": 190,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4250,7 +4250,7 @@
         "year": 2022,
         "venue": "GIScience & Remote …",
         "summary": "D He, Q Shi, X Liu, Y Zhong, G Xia… - GIScience & Remote …, 2022 - Taylor & Francis",
-        "citedBy": 109,
+        "citedBy": 110,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4264,7 +4264,7 @@
         "year": 2022,
         "venue": "Nature communications",
         "summary": "Y Sun, S Tian, P Ciais, Z Zeng, J Meng… - Nature communications, 2022 - nature.com",
-        "citedBy": 152,
+        "citedBy": 155,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4278,7 +4278,7 @@
         "year": 2022,
         "venue": "Journal of Cleaner Production",
         "summary": "M Chen, W Jia, L Yan, C Du, K Wang - Journal of Cleaner Production, 2022 - Elsevier",
-        "citedBy": 140,
+        "citedBy": 142,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4334,7 +4334,7 @@
         "year": 2022,
         "venue": "Landscape and Urban …",
         "summary": "Y Tian, NE Tsendbazar, E van Leeuwen… - Landscape and Urban …, 2022 - Elsevier",
-        "citedBy": 128,
+        "citedBy": 129,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4362,7 +4362,7 @@
         "year": 2022,
         "venue": "Environment International",
         "summary": "X Cheng, J Peng, J Dong, Y Liu, Y Wang - Environment International, 2022 - Elsevier",
-        "citedBy": 90,
+        "citedBy": 91,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4447,7 +4447,7 @@
         "year": 2022,
         "venue": "Habitat International",
         "summary": "J Novotný, S Chakraborty, I Maity - Habitat International, 2022 - Elsevier",
-        "citedBy": 68,
+        "citedBy": 69,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4461,7 +4461,7 @@
         "year": 2022,
         "venue": "Remote Sensing of Environment",
         "summary": "C Zhang, J Dong, Q Ge - Remote Sensing of Environment, 2022 - Elsevier",
-        "citedBy": 81,
+        "citedBy": 82,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4489,7 +4489,7 @@
         "year": 2022,
         "venue": "Environmental …",
         "summary": "Q Yang, X Huang, X Tong, C Xiao, J Yang… - Environmental …, 2022 - iopscience.iop.org",
-        "citedBy": 82,
+        "citedBy": 83,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4503,7 +4503,7 @@
         "year": 2022,
         "venue": "One Earth",
         "summary": "VM Wheeler, J Kim, T Daligault, BA Rosales… - One Earth, 2022 - cell.com",
-        "citedBy": 62,
+        "citedBy": 63,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4517,7 +4517,7 @@
         "year": 2022,
         "venue": "… Science & Policy",
         "summary": "AV Mansur, RI McDonald, B Güneralp, HJ Kim… - … Science & Policy, 2022 - Elsevier",
-        "citedBy": 125,
+        "citedBy": 128,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4545,7 +4545,7 @@
         "year": 2022,
         "venue": "npj Urban Sustainability",
         "summary": "C Fan, X Jiang, R Lee, A Mostafavi - npj Urban Sustainability, 2022 - nature.com",
-        "citedBy": 84,
+        "citedBy": 85,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4643,7 +4643,7 @@
         "year": 2023,
         "venue": "Nature …",
         "summary": "R Gibb, FJ Colón-González, PT Lan, PT Huong… - Nature …, 2023 - nature.com",
-        "citedBy": 185,
+        "citedBy": 187,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4671,7 +4671,7 @@
         "year": 2023,
         "venue": "Building and Environment",
         "summary": "L Shao, W Liao, P Li, M Luo, X Xiong, X Liu - Building and Environment, 2023 - Elsevier",
-        "citedBy": 178,
+        "citedBy": 183,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4685,7 +4685,7 @@
         "year": 2023,
         "venue": "Remote Sensing of …",
         "summary": "L Li, W Zhan, L Hu, TC Chakraborty, Z Wang… - Remote Sensing of …, 2023 - Elsevier",
-        "citedBy": 165,
+        "citedBy": 168,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4713,7 +4713,7 @@
         "year": 2023,
         "venue": "Remote Sensing of Environment",
         "summary": "H Liu, B He, S Gao, Q Zhan, C Yang - Remote Sensing of Environment, 2023 - Elsevier",
-        "citedBy": 130,
+        "citedBy": 131,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4727,7 +4727,7 @@
         "year": 2023,
         "venue": "Communications Earth & Environment",
         "summary": "S Leng, R Sun, X Yang, L Chen - Communications Earth & Environment, 2023 - nature.com",
-        "citedBy": 80,
+        "citedBy": 82,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4741,7 +4741,7 @@
         "year": 2023,
         "venue": "Ecological Indicators",
         "summary": "X Deng, F Gao, S Liao, Y Liu, W Chen - Ecological Indicators, 2023 - Elsevier",
-        "citedBy": 135,
+        "citedBy": 136,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4755,7 +4755,7 @@
         "year": 2023,
         "venue": "Sustainable Cities and Society",
         "summary": "J Lin, W Zhang, Y Wen, S Qiu - Sustainable Cities and Society, 2023 - Elsevier",
-        "citedBy": 100,
+        "citedBy": 101,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4769,7 +4769,7 @@
         "year": 2023,
         "venue": "Scientific Data",
         "summary": "J Li, H He, Q Zeng, L Chen, R Sun - Scientific Data, 2023 - nature.com",
-        "citedBy": 108,
+        "citedBy": 110,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4797,7 +4797,7 @@
         "year": 2023,
         "venue": "Science of the Total …",
         "summary": "F Zheng, X Guo, M Tang, D Zhu, H Wang… - Science of the Total …, 2023 - Elsevier",
-        "citedBy": 115,
+        "citedBy": 116,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4839,7 +4839,7 @@
         "year": 2023,
         "venue": "Journal of Remote Sensing",
         "summary": "Q Shi, D He, Z Liu, X Liu, J Xue - Journal of Remote Sensing, 2023 - spj.science.org",
-        "citedBy": 85,
+        "citedBy": 86,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4853,7 +4853,7 @@
         "year": 2023,
         "venue": "Journal of Environmental …",
         "summary": "W Li, M An, H Wu, H An, J Huang, R Khanal - Journal of Environmental …, 2023 - Elsevier",
-        "citedBy": 109,
+        "citedBy": 111,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4881,7 +4881,7 @@
         "year": 2023,
         "venue": "International Journal of Applied Earth Observation …",
         "summary": "B Guo, D Hu, Q Zheng - International Journal of Applied Earth Observation …, 2023 - Elsevier",
-        "citedBy": 92,
+        "citedBy": 95,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4923,7 +4923,7 @@
         "year": 2023,
         "venue": "Remote Sensing of …",
         "summary": "S Qiu, Z Zhu, P Olofsson, CE Woodcock… - Remote Sensing of …, 2023 - Elsevier",
-        "citedBy": 108,
+        "citedBy": 109,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4937,7 +4937,7 @@
         "year": 2023,
         "venue": "Geophysical …",
         "summary": "H Du, W Zhan, J Voogt, B Bechtel… - Geophysical …, 2023 - Wiley Online Library",
-        "citedBy": 78,
+        "citedBy": 79,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -4979,7 +4979,7 @@
         "year": 2023,
         "venue": "Water research",
         "summary": "D Yin, X Zhang, Y Cheng, H Jia, Q Jia, Y Yang - Water research, 2023 - Elsevier",
-        "citedBy": 77,
+        "citedBy": 76,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5007,7 +5007,7 @@
         "year": 2023,
         "venue": "Remote Sensing of …",
         "summary": "L Li, W Zhan, W Ju, J Peñuelas, Z Zhu, S Peng… - Remote Sensing of …, 2023 - Elsevier",
-        "citedBy": 77,
+        "citedBy": 78,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5050,7 +5050,7 @@
         "year": 2023,
         "venue": "Earth's Future",
         "summary": "K Shi, Y Cui, S Liu, Y Wu - Earth's Future, 2023 - Wiley Online Library",
-        "citedBy": 68,
+        "citedBy": 70,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5064,7 +5064,7 @@
         "year": 2023,
         "venue": "Landscape and Urban Planning",
         "summary": "S Wu, W Yu, B Chen - Landscape and Urban Planning, 2023 - Elsevier",
-        "citedBy": 98,
+        "citedBy": 100,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5087,6 +5087,20 @@
         "link": "https://www.sciencedirect.com/science/article/pii/S0924271623002095"
       },
       {
+        "id": "GS_1i9bUVz9sa8J",
+        "title": "Coastal development: Resilience, restoration and infrastructure requirements",
+        "year": 2023,
+        "venue": "The blue compendium …",
+        "summary": "A Steven, KA Addo, G Llewellyn, VT Ca… - The blue compendium …, 2023 - Springer",
+        "citedBy": 107,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          0
+        ],
+        "link": "https://link.springer.com/chapter/10.1007/978-3-031-16277-0_7"
+      },
+      {
         "id": "GS_KJZQojd8_TgJ",
         "title": "The current landscape of software tools for the climate-sensitive infectious disease modelling community",
         "year": 2023,
@@ -5106,7 +5120,7 @@
         "year": 2023,
         "venue": "Frontiers in Bee …",
         "summary": "C Polidori, A Ferrari, F Ronchetti, N Tommasi… - Frontiers in Bee …, 2023 - frontiersin.org",
-        "citedBy": 35,
+        "citedBy": 36,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5120,7 +5134,7 @@
         "year": 2024,
         "venue": "Science of Remote …",
         "summary": "S Liang, T He, J Huang, A Jia, Y Zhang, Y Cao… - Science of Remote …, 2024 - Elsevier",
-        "citedBy": 71,
+        "citedBy": 73,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5134,7 +5148,7 @@
         "year": 2024,
         "venue": "Nature Cities",
         "summary": "S Frolking, R Mahtta, T Milliman, T Esch, KC Seto - Nature Cities, 2024 - nature.com",
-        "citedBy": 182,
+        "citedBy": 188,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5162,7 +5176,7 @@
         "year": 2024,
         "venue": "Nature …",
         "summary": "TC Chakraborty, ZS Venter, M Demuzere… - Nature …, 2024 - nature.com",
-        "citedBy": 112,
+        "citedBy": 116,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5176,7 +5190,7 @@
         "year": 2024,
         "venue": "Scientific data",
         "summary": "X Chen, Z Wang, F Zhang, G Shen, Q Chen - Scientific data, 2024 - nature.com",
-        "citedBy": 96,
+        "citedBy": 98,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5190,7 +5204,7 @@
         "year": 2024,
         "venue": "Scientific Data",
         "summary": "Z Liu, S Huang, C Fang, L Guan, M Liu - Scientific Data, 2024 - nature.com",
-        "citedBy": 61,
+        "citedBy": 64,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5205,7 +5219,7 @@
         "year": 2024,
         "venue": "Sustainable Cities and Society",
         "summary": "W Li, Z Cai, L Jin - Sustainable Cities and Society, 2024 - Elsevier",
-        "citedBy": 97,
+        "citedBy": 99,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5233,7 +5247,7 @@
         "year": 2024,
         "venue": "Earth Critical Zone",
         "summary": "P Yu, Y Wei, L Ma, B Wang, EHK Yung, Y Chen - Earth Critical Zone, 2024 - Elsevier",
-        "citedBy": 83,
+        "citedBy": 84,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5247,7 +5261,7 @@
         "year": 2024,
         "venue": "Ecological Indicators",
         "summary": "M Chen, X Xu, Y Tan, Y Lin - Ecological Indicators, 2024 - Elsevier",
-        "citedBy": 54,
+        "citedBy": 56,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5289,7 +5303,7 @@
         "year": 2024,
         "venue": "Journal of …",
         "summary": "Z Jia, T Lin, X Guo, Y Zheng, H Geng, J Zhang… - Journal of …, 2024 - Elsevier",
-        "citedBy": 47,
+        "citedBy": 48,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5317,7 +5331,7 @@
         "year": 2024,
         "venue": "Sustainable Cities and Society",
         "summary": "Y Bai, W Wang, M Liu, X Xiong, S Li - Sustainable Cities and Society, 2024 - Elsevier",
-        "citedBy": 44,
+        "citedBy": 45,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5331,7 +5345,7 @@
         "year": 2024,
         "venue": "Sustainable Cities and …",
         "summary": "K Ezimand, H Aghighi, D Ashourloo… - Sustainable Cities and …, 2024 - Elsevier",
-        "citedBy": 52,
+        "citedBy": 53,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5373,7 +5387,7 @@
         "year": 2024,
         "venue": "Habitat International",
         "summary": "S Chakraborty, J Novotný, I Maity… - Habitat International, 2024 - Elsevier",
-        "citedBy": 44,
+        "citedBy": 45,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5415,7 +5429,7 @@
         "year": 2024,
         "venue": "Landscape and Urban Planning",
         "summary": "X Xu, D Ding, X Liu - Landscape and Urban Planning, 2024 - Elsevier",
-        "citedBy": 39,
+        "citedBy": 40,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5445,7 +5459,7 @@
         "year": 2024,
         "venue": "… Earth & Environment",
         "summary": "RA McManamay, CR Vernon, M Chen… - … Earth & Environment, 2024 - nature.com",
-        "citedBy": 45,
+        "citedBy": 46,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5459,7 +5473,7 @@
         "year": 2024,
         "venue": "Journal of Hydrology",
         "summary": "K He, X Chen, D Zhao, X Yu, Y Jin, Y Liang - Journal of Hydrology, 2024 - Elsevier",
-        "citedBy": 33,
+        "citedBy": 34,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5487,7 +5501,7 @@
         "year": 2024,
         "venue": "Earth System …",
         "summary": "W Liao, Y Li, X Liu, Y Wang, Y Che… - Earth System …, 2024 - essd.copernicus.org",
-        "citedBy": 30,
+        "citedBy": 31,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5501,7 +5515,7 @@
         "year": 2024,
         "venue": "Landscape Ecology",
         "summary": "M Lin, Y Chen, J Zhang, T Lin, Y Liu, H Geng, Z Jia - Landscape Ecology, 2024 - Springer",
-        "citedBy": 28,
+        "citedBy": 29,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5515,7 +5529,7 @@
         "year": 2024,
         "venue": "Remote Sensing of …",
         "summary": "S Wu, X Lin, Z Bian, M Lipson, R Lafortezza… - Remote Sensing of …, 2024 - Elsevier",
-        "citedBy": 39,
+        "citedBy": 40,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5529,7 +5543,7 @@
         "year": 2025,
         "venue": "Land",
         "summary": "M Li, Y Cao, J Dai, J Song, M Liang - Land, 2025 - mdpi.com",
-        "citedBy": 33,
+        "citedBy": 36,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5543,7 +5557,7 @@
         "year": 2025,
         "venue": "Proceedings of the …",
         "summary": "G Li, Y Cao, C Fang, S Sun, W Qi, Z Wang, S He… - Proceedings of the …, 2025 - pnas.org",
-        "citedBy": 117,
+        "citedBy": 123,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5571,7 +5585,7 @@
         "year": 2025,
         "venue": "Environmental Impact …",
         "summary": "W Kong, W Shen, C Yu, L Niu, H Zhou, Z Zhang… - Environmental Impact …, 2025 - Elsevier",
-        "citedBy": 92,
+        "citedBy": 93,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5585,7 +5599,7 @@
         "year": 2025,
         "venue": "Sustainable Cities and Society",
         "summary": "X Zhao, Z Rao, J Lin, X Zhang - Sustainable Cities and Society, 2025 - Elsevier",
-        "citedBy": 49,
+        "citedBy": 50,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5613,7 +5627,7 @@
         "year": 2025,
         "venue": "Cities",
         "summary": "F Gao, Y Liu, S Liao, J Zhang, Z Jiao, X Hu, J Wu… - Cities, 2025 - Elsevier",
-        "citedBy": 27,
+        "citedBy": 30,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5627,7 +5641,7 @@
         "year": 2025,
         "venue": "Technological Forecasting and Social …",
         "summary": "A Sha, J Zhang, Y Pan, S Zhang - Technological Forecasting and Social …, 2025 - Elsevier",
-        "citedBy": 38,
+        "citedBy": 39,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5669,7 +5683,7 @@
         "year": 2025,
         "venue": "Communications Earth & …",
         "summary": "C Zhong, L Peng, J Yu, I Swan, H Li - Communications Earth & …, 2025 - nature.com",
-        "citedBy": 19,
+        "citedBy": 20,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5683,7 +5697,7 @@
         "year": 2025,
         "venue": "Nature Cities",
         "summary": "X Zhang, M Brandt, X Tong, X Tong, W Zhang, F Reiner… - Nature Cities, 2025 - nature.com",
-        "citedBy": 36,
+        "citedBy": 37,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5697,7 +5711,7 @@
         "year": 2076,
         "venue": "Applied Sciences (",
         "summary": "Y Chen, F Zhang, J Lin - Applied Sciences (2076-3417), 2025 - openurl.ebsco.com",
-        "citedBy": 44,
+        "citedBy": 45,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5734,6 +5748,20 @@
         "link": "https://www.nature.com/articles/s44284-025-00203-3"
       },
       {
+        "id": "GS__xvB1Eyd1h4J",
+        "title": "How does urbanization process affect urban heat island effect? Interpretation of 31 cities in China based on local climate zones",
+        "year": 2025,
+        "venue": "Environmental Research Letters",
+        "summary": "H Yu, L Yu, C Zhang, Y Qi - Environmental Research Letters, 2025 - iopscience.iop.org",
+        "citedBy": 25,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          0
+        ],
+        "link": "https://iopscience.iop.org/article/10.1088/1748-9326/ae0da5/meta"
+      },
+      {
         "id": "GS_0fkwz0fu5KYJ",
         "title": "Global mapping of three-dimensional urban structures reveals escalating utilization in the vertical dimension and pronounced building space inequality",
         "year": 2025,
@@ -5748,26 +5776,12 @@
         "link": "https://www.sciencedirect.com/science/article/pii/S2095809924001346"
       },
       {
-        "id": "GS__xvB1Eyd1h4J",
-        "title": "How does urbanization process affect urban heat island effect? Interpretation of 31 cities in China based on local climate zones",
-        "year": 2025,
-        "venue": "Environmental Research Letters",
-        "summary": "H Yu, L Yu, C Zhang, Y Qi - Environmental Research Letters, 2025 - iopscience.iop.org",
-        "citedBy": 24,
-        "detectedGreyLit": false,
-        "greyLitReasons": [],
-        "paperIdxs": [
-          0
-        ],
-        "link": "https://iopscience.iop.org/article/10.1088/1748-9326/ae0da5/meta"
-      },
-      {
         "id": "GS_t8oZPZH-QhkJ",
         "title": "Understanding of the predictability and uncertainty in population distributions empowered by visual analytics",
         "year": 2025,
         "venue": "International Journal …",
         "summary": "P Luo, C Chen, S Gao, X Zhang… - International Journal …, 2025 - Taylor & Francis",
-        "citedBy": 39,
+        "citedBy": 42,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5781,7 +5795,7 @@
         "year": 2025,
         "venue": "Sustainable Cities and …",
         "summary": "J Li, Z Liu, X Tang, Y Liu, C Qin, Y Wu… - Sustainable Cities and …, 2025 - Elsevier",
-        "citedBy": 30,
+        "citedBy": 31,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5795,7 +5809,7 @@
         "year": 2025,
         "venue": "… Earth & Environment",
         "summary": "F Li, Y Yang, H Ali, J Xie, Y Dai, Z Li, Z Wang… - … Earth & Environment, 2025 - nature.com",
-        "citedBy": 37,
+        "citedBy": 38,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5837,7 +5851,7 @@
         "year": 2025,
         "venue": "IEEE Journal of …",
         "summary": "Y Chen, X Yao, G Deng, W Huang… - IEEE Journal of …, 2025 - ieeexplore.ieee.org",
-        "citedBy": 25,
+        "citedBy": 26,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5907,7 +5921,7 @@
         "year": 2025,
         "venue": "Journal of …",
         "summary": "EK Siabi, AT Kabo-Bah, G Anornu, K Akpoti… - Journal of …, 2025 - Elsevier",
-        "citedBy": 24,
+        "citedBy": 26,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5949,7 +5963,7 @@
         "year": 2025,
         "venue": "Sustainable Cities and …",
         "summary": "T Xu, J Gong, Z Yang, Y Wang, T Jin, I Duman… - Sustainable Cities and …, 2025 - Elsevier",
-        "citedBy": 22,
+        "citedBy": 25,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5963,7 +5977,7 @@
         "year": 2025,
         "venue": "Scientific reports",
         "summary": "K Huang, B Stone Jr, CH Guan, J Liang - Scientific reports, 2025 - nature.com",
-        "citedBy": 19,
+        "citedBy": 21,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -5977,7 +5991,7 @@
         "year": 2025,
         "venue": "IEEE Transactions on …",
         "summary": "S Hafner, H Fang, H Azizpour… - IEEE Transactions on …, 2025 - ieeexplore.ieee.org",
-        "citedBy": 36,
+        "citedBy": 38,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6049,7 +6063,7 @@
         "year": 2026,
         "venue": "Nature Communications",
         "summary": "Y Li, X Zhong, B Derudder, M Hu, X Liu - Nature Communications, 2026 - nature.com",
-        "citedBy": 17,
+        "citedBy": 21,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6077,7 +6091,7 @@
         "year": 2026,
         "venue": "ISPRS Journal of …",
         "summary": "C Wang, K Li, W Zhan, L Li, C Wang, S Wang… - ISPRS Journal of …, 2026 - Elsevier",
-        "citedBy": 11,
+        "citedBy": 12,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6091,7 +6105,7 @@
         "year": 2026,
         "venue": "Environmental Impact …",
         "summary": "Y Hou, Q Huang, T Gu, G Zhu, Y Zhou, K Yue… - Environmental Impact …, 2026 - Elsevier",
-        "citedBy": 8,
+        "citedBy": 10,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6147,13 +6161,27 @@
         "year": 2026,
         "venue": "Building and Environment",
         "summary": "Y Liu, Z Yuan, J Luo, Y Shen, X Yao, W Xu - Building and Environment, 2026 - Elsevier",
-        "citedBy": 6,
+        "citedBy": 7,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
           0
         ],
         "link": "https://www.sciencedirect.com/science/article/pii/S0360132326001265"
+      },
+      {
+        "id": "GS_jZTSoe3oAEsJ",
+        "title": "Nonlinear effects of urban green space spatial morphology on urban flood resilience: Insights from explainable machine learning",
+        "year": 2026,
+        "venue": "Journal of Cleaner Production",
+        "summary": "H Sun, J Liu, W Mao, D Luo - Journal of Cleaner Production, 2026 - Elsevier",
+        "citedBy": 2,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          0
+        ],
+        "link": "https://www.sciencedirect.com/science/article/pii/S0959652626015891"
       },
       {
         "id": "GS_mk5Wbep67_sJ",
@@ -6182,20 +6210,6 @@
           0
         ],
         "link": "https://www.sciencedirect.com/science/article/pii/S2772737825000446"
-      },
-      {
-        "id": "GS_jZTSoe3oAEsJ",
-        "title": "Nonlinear effects of urban green space spatial morphology on urban flood resilience: Insights from explainable machine learning",
-        "year": 2026,
-        "venue": "Journal of Cleaner Production",
-        "summary": "H Sun, J Liu, W Mao, D Luo - Journal of Cleaner Production, 2026 - Elsevier",
-        "citedBy": 1,
-        "detectedGreyLit": false,
-        "greyLitReasons": [],
-        "paperIdxs": [
-          0
-        ],
-        "link": "https://www.sciencedirect.com/science/article/pii/S0959652626015891"
       },
       {
         "id": "GS_96Swhi38zzwJ",
@@ -6254,6 +6268,20 @@
         "link": "https://link.springer.com/article/10.1007/s11269-025-04354-9"
       },
       {
+        "id": "GS_p6rCQcUJILcJ",
+        "title": "GeoAI for urban analytics: opportunities and challenges",
+        "year": 2026,
+        "venue": "Big Earth …",
+        "summary": "T Han, M Wu, Y Chen, M Wang, M Zhu, Z Feng… - Big Earth …, 2026 - Taylor & Francis",
+        "citedBy": 0,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          0
+        ],
+        "link": "https://www.tandfonline.com/doi/abs/10.1080/20964471.2026.2726000"
+      },
+      {
         "id": "GS_WgEFKk_ZogYJ",
         "title": "Optimizing multidimensional land use for flood regulation supply-demand matching: Evidence from a GWRF-SHAP model",
         "year": 2026,
@@ -6287,7 +6315,7 @@
         "year": 2026,
         "venue": "Journal of …",
         "summary": "Q Wang, L Chen, Y Bai, Q Tang, M Du, J Su… - Journal of …, 2026 - Elsevier",
-        "citedBy": 5,
+        "citedBy": 6,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6347,7 +6375,7 @@
         "year": 2026,
         "venue": "Journal of Environmental Management",
         "summary": "Z Liu, X Xu, X Liu - Journal of Environmental Management, 2026 - Elsevier",
-        "citedBy": 3,
+        "citedBy": 4,
         "detectedGreyLit": true,
         "greyLitReasons": [
           "SSRN"
@@ -6433,7 +6461,7 @@
         "year": 2026,
         "venue": "Discover Sustainability",
         "summary": "L Gupta, J Dixit, PC Pandey, M Pandey - Discover Sustainability, 2026 - Springer",
-        "citedBy": 1,
+        "citedBy": 2,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6514,20 +6542,6 @@
         "link": "https://www.sciencedirect.com/science/article/pii/S0924271626004417"
       },
       {
-        "id": "GS_bIsmvQ0UbtAJ",
-        "title": "Temporal non-stationarity limits urban heat model transferability: Evidence from interpretable spatial machine learning across ten highly urbanized bay areas (1990 …",
-        "year": 2026,
-        "venue": "Sustainable Cities and Society",
-        "summary": "Q Liu, B Gao, G Wang, J Miao - Sustainable Cities and Society, 2026 - Elsevier",
-        "citedBy": 0,
-        "detectedGreyLit": false,
-        "greyLitReasons": [],
-        "paperIdxs": [
-          0
-        ],
-        "link": "https://www.sciencedirect.com/science/article/pii/S2210670726009522"
-      },
-      {
         "id": "GS_UQSofDd5lxYJ",
         "title": "Towards inclusive urban planning: Fine-scale mapping of age and education demographic diversity in Guangzhou",
         "year": 2027,
@@ -6570,6 +6584,20 @@
         "link": "https://www.sciencedirect.com/science/article/pii/S019592552600466X"
       },
       {
+        "id": "GS_7fjsU-k-qrYJ",
+        "title": "Urban greening substantially offsets expansion-induced vegetation productivity losses under rapid urbanization in China",
+        "year": 2027,
+        "venue": "Environmental Impact …",
+        "summary": "Q Huang, Y Zeng, Z Lei, L Ma, G Chen, H Jiang… - Environmental Impact …, 2027 - Elsevier",
+        "citedBy": 0,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          0
+        ],
+        "link": "https://www.sciencedirect.com/science/article/pii/S0195925526005470"
+      },
+      {
         "id": "GS_eUvtmy1IwDMJ",
         "title": "Remote Sensing and GIS Applications in Assessing Climate Change Impacts on Land Use and Land Cover Changes",
         "year": 2027,
@@ -6584,12 +6612,26 @@
         "link": "https://www.igi-global.com/chapter/remote-sensing-and-gis-applications-in-assessing-climate-change-impacts-on-land-use-and-land-cover-changes/415183"
       },
       {
+        "id": "GS_ZIISGUnCc-cJ",
+        "title": "Widespread built-up expansion in areas of population stagnation or decline",
+        "year": 2027,
+        "venue": "Human-Earth Interaction",
+        "summary": "J Mao, Z Wang - Human-Earth Interaction, 2027 - Elsevier",
+        "citedBy": 0,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          0
+        ],
+        "link": "https://www.sciencedirect.com/science/article/pii/S3118174026000010"
+      },
+      {
         "id": "GS_DJFONLlibooJ",
         "title": "Emissions trends and drivers (chapter 2)",
         "year": 2022,
         "venue": "IPCC",
         "summary": "S Dhakal, JC Minx, F Toth, A Abdel-Aziz… - IPCC 2022: Climate …, 2023 - pure.iiasa.ac.at",
-        "citedBy": 464,
+        "citedBy": 468,
         "detectedGreyLit": true,
         "greyLitReasons": [
           "IPCC"
@@ -6731,7 +6773,7 @@
         "year": 2021,
         "venue": "Environmental science & …",
         "summary": "T Fazli, X Dong, JS Fu, B Stephens - Environmental science & …, 2021 - ACS Publications",
-        "citedBy": 25,
+        "citedBy": 26,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6773,7 +6815,7 @@
         "year": 2023,
         "venue": "Sustainable Cities and …",
         "summary": "L Quesada-Ganuza, L Garmendia, I Alvarez… - Sustainable Cities and …, 2023 - Elsevier",
-        "citedBy": 45,
+        "citedBy": 46,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6815,7 +6857,7 @@
         "year": 2024,
         "venue": "Information …",
         "summary": "K Dicko, ET Umaru, S Sanogo, R Loewner… - Information …, 2024 - inforescom.org",
-        "citedBy": 0,
+        "citedBy": 1,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6908,6 +6950,20 @@
         "link": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2022.905799/full"
       },
       {
+        "id": "GS_xMBZYeqihs8J",
+        "title": "Integrating Outdoor Thermal Comfort and Urban Biodiversity: Toward a Composite Metric for Sustainable Design",
+        "year": 2026,
+        "venue": "IOP Conference Series …",
+        "summary": "K Felix, Z Kevin, F Dean, W Melody - IOP Conference Series …, 2026 - iopscience.iop.org",
+        "citedBy": 0,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          1
+        ],
+        "link": "https://iopscience.iop.org/article/10.1088/1755-1315/1679/1/012108/meta"
+      },
+      {
         "id": "GS_ELkluuyeyd4J",
         "title": "Climate Change Adaptation Through Urban Planning in Coastal Cities: The Case of Badagry, Nigeria",
         "year": 2027,
@@ -6941,7 +6997,7 @@
         "year": 2023,
         "venue": "Nature …",
         "summary": "WTK Huang, P Masselot, E Bou-Zeid, S Fatichi… - Nature …, 2023 - nature.com",
-        "citedBy": 202,
+        "citedBy": 203,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -6983,7 +7039,7 @@
         "year": 2024,
         "venue": "Science of The Total Environment",
         "summary": "X Yang, X Xu, Y Wang, J Yang, X Wu - Science of The Total Environment, 2024 - Elsevier",
-        "citedBy": 95,
+        "citedBy": 99,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7011,7 +7067,7 @@
         "year": 2021,
         "venue": "Frontiers in Ecology …",
         "summary": "PJ Marcotullio, C Keßler… - Frontiers in Ecology …, 2021 - frontiersin.org",
-        "citedBy": 92,
+        "citedBy": 93,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7076,20 +7132,6 @@
         "link": "https://link.springer.com/article/10.1007/s10584-023-03576-3"
       },
       {
-        "id": "GS_2LmnlJDhBOkJ",
-        "title": "Global urban exposure projections to extreme heatwaves",
-        "year": 2022,
-        "venue": "Frontiers in Built Environment",
-        "summary": "PJ Marcotullio, C Keßler, BM Fekete - Frontiers in Built Environment, 2022 - frontiersin.org",
-        "citedBy": 47,
-        "detectedGreyLit": false,
-        "greyLitReasons": [],
-        "paperIdxs": [
-          1
-        ],
-        "link": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2022.947496/full"
-      },
-      {
         "id": "GS_i3zD93AJFgQJ",
         "title": "The Climate Change Alliance: botanic garden horticulturists as agents for change",
         "year": 2021,
@@ -7109,7 +7151,7 @@
         "year": 2025,
         "venue": "Nature Communications",
         "summary": "F Estrada, V Lupi, WJW Botzen, RSJ Tol - Nature Communications, 2025 - nature.com",
-        "citedBy": 27,
+        "citedBy": 28,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7123,7 +7165,7 @@
         "year": 2023,
         "venue": null,
         "summary": "D Dodman, B Hayward, M Pelling, V Castán Broto… - 2023 - escholarship.org",
-        "citedBy": 876,
+        "citedBy": 892,
         "detectedGreyLit": true,
         "greyLitReasons": [
           "IPCC AR6 Ch.6"
@@ -7346,7 +7388,7 @@
         "year": 2025,
         "venue": "Plos one",
         "summary": "GS Lin, M Llaguno-Munitxa, G Manoli - Plos one, 2025 - journals.plos.org",
-        "citedBy": 10,
+        "citedBy": 11,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7355,12 +7397,26 @@
         "link": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0330912"
       },
       {
+        "id": "GS_2LmnlJDhBOkJ",
+        "title": "Global urban exposure projections to extreme heatwaves",
+        "year": 2022,
+        "venue": "Frontiers in Built Environment",
+        "summary": "PJ Marcotullio, C Keßler, BM Fekete - Frontiers in Built Environment, 2022 - frontiersin.org",
+        "citedBy": 47,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          1
+        ],
+        "link": "https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2022.947496/full"
+      },
+      {
         "id": "GS_nfXAyM_cjswJ",
         "title": "Heat exposure and cause-specific hospital admissions in Spain: a nationwide cross-sectional study",
         "year": 2024,
         "venue": "Environmental …",
         "summary": "H Achebak, G Rey, Z Chen, SJ Lloyd… - Environmental …, 2024 - pmc.ncbi.nlm.nih.gov",
-        "citedBy": 64,
+        "citedBy": 65,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7374,7 +7430,7 @@
         "year": 2020,
         "venue": "Scientific reports",
         "summary": "B Pandey, M Reba, PK Joshi, KC Seto - Scientific reports, 2020 - nature.com",
-        "citedBy": 175,
+        "citedBy": 179,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7504,7 +7560,7 @@
         "year": 2026,
         "venue": "Nature …",
         "summary": "RI McDonald, TC Chakraborty, TA Endreny… - Nature …, 2026 - nature.com",
-        "citedBy": 22,
+        "citedBy": 25,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7518,7 +7574,7 @@
         "year": 2020,
         "venue": "One Earth",
         "summary": "WN Adger, AS Crépin, C Folke, D Ospina, FS Chapin… - One Earth, 2020 - cell.com",
-        "citedBy": 149,
+        "citedBy": 150,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7583,6 +7639,20 @@
         "link": "https://livingarchitecturemonitor.com/s/JLIV2025Volume12_ExploringRAV.pdf"
       },
       {
+        "id": "GS_KWc2c8wjmk8J",
+        "title": "Urban green space research, knowledge gaps and opportunities for advancing nature-based solutions: Lessons from Bangladesh",
+        "year": 2026,
+        "venue": null,
+        "summary": "R Ahammad, MR Maxim, AM Faisal, P Husnain - 2026 - researchsquare.com",
+        "citedBy": 0,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          1
+        ],
+        "link": "https://www.researchsquare.com/article/rs-5755475/latest"
+      },
+      {
         "id": "GS_clgxIM7im24J",
         "title": "Environmental Perceptions about the link between Climate Change and the School Garden",
         "year": 2025,
@@ -7616,7 +7686,7 @@
         "year": 2023,
         "venue": "… Conservation and Recycling",
         "summary": "Q Ren, C He, Q Huang, D Zhang, P Shi, W Lu - … Conservation and Recycling, 2023 - Elsevier",
-        "citedBy": 161,
+        "citedBy": 164,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7625,26 +7695,12 @@
         "link": "https://www.sciencedirect.com/science/article/pii/S0921344922006668"
       },
       {
-        "id": "GS_KWc2c8wjmk8J",
-        "title": "Urban green space research, knowledge gaps and opportunities for advancing nature-based solutions: Lessons from Bangladesh",
-        "year": 2026,
-        "venue": null,
-        "summary": "R Ahammad, MR Maxim, AM Faisal, P Husnain - 2026 - researchsquare.com",
-        "citedBy": 0,
-        "detectedGreyLit": false,
-        "greyLitReasons": [],
-        "paperIdxs": [
-          1
-        ],
-        "link": "https://www.researchsquare.com/article/rs-5755475/latest"
-      },
-      {
         "id": "GS_rmt82xllvhAJ",
         "title": "Understanding the linkage between urban growth and land surface temperature—A case study of Bangalore City, India",
         "year": 2022,
         "venue": "Remote Sensing",
         "summary": "S Kanga, G Meraj, BA Johnson, SK Singh, MN PV… - Remote Sensing, 2022 - mdpi.com",
-        "citedBy": 101,
+        "citedBy": 102,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7672,7 +7728,7 @@
         "year": 2026,
         "venue": "Scientific Reports",
         "summary": "Y Liang, X Wang, L Ma, G He, H Lu - Scientific Reports, 2026 - nature.com",
-        "citedBy": 1,
+        "citedBy": 2,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7700,7 +7756,7 @@
         "year": 2026,
         "venue": "Earth's …",
         "summary": "E Koomen, CGW Jacobs‐Crisioni, BPJ Andrée… - Earth's …, 2026 - Wiley Online Library",
-        "citedBy": 2,
+        "citedBy": 3,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7713,14 +7769,14 @@
         "title": "Land Use and Vegetation Changes Impact on Thermal Comfort in Urban Open Spaces of Nairobi City, Kenya",
         "year": 2024,
         "venue": null,
-        "summary": "SA Onyango - 2024 - researchgate.net",
+        "summary": "SA Onyango - 2024 - ir.jkuat.ac.ke",
         "citedBy": 6,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
           1
         ],
-        "link": "https://www.researchgate.net/profile/Sharon-Onyango-2/publication/384016439_Land_Use_and_Vegetation_Change_Impact_on_Thermal_Comfort_in_Urban_Open_Spaces_of_Nairobi_City_Kenya/links/66e48c6ffa5e11512cb88ab2/Land-Use-and-Vegetation-Change-Impact-on-Thermal-Comfort-in-Urban-Open-Spaces-of-Nairobi-City-Kenya.pdf"
+        "link": "http://ir.jkuat.ac.ke/handle/123456789/6354?trk=public_post_comment-text"
       },
       {
         "id": "GS_vJxDFIxlCPYJ",
@@ -7742,7 +7798,7 @@
         "year": 2025,
         "venue": "Nature communications",
         "summary": "B Pandey, C Brelsford, KC Seto - Nature communications, 2025 - nature.com",
-        "citedBy": 152,
+        "citedBy": 162,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -7898,7 +7954,7 @@
         "year": 2021,
         "venue": null,
         "summary": "R Lemoine Rodríguez - 2021 - Dissertation, Bochum, Ruhr …",
-        "citedBy": 3,
+        "citedBy": 4,
         "detectedGreyLit": true,
         "greyLitReasons": [
           "dissertation"
@@ -8070,7 +8126,7 @@
         "year": 2022,
         "venue": "Nature Climate …",
         "summary": "M Esperon-Rodriguez, MG Tjoelker, J Lenoir… - Nature Climate …, 2022 - nature.com",
-        "citedBy": 402,
+        "citedBy": 407,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -8338,7 +8394,7 @@
         "year": 2022,
         "venue": "Land",
         "summary": "R Muhammad, W Zhang, Z Abbas, F Guo… - Land, 2022 - mdpi.com",
-        "citedBy": 359,
+        "citedBy": 361,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -8536,7 +8592,7 @@
         "year": 2023,
         "venue": "… Research: Infrastructure and …",
         "summary": "X Wang, A Hsu, TC Chakraborty - … Research: Infrastructure and …, 2023 - iopscience.iop.org",
-        "citedBy": 27,
+        "citedBy": 28,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -8551,7 +8607,7 @@
         "year": 2021,
         "venue": "Ambio",
         "summary": "C Folke, S Polasky, J Rockström, V Galaz, F Westley… - Ambio, 2021 - Springer",
-        "citedBy": 1187,
+        "citedBy": 1205,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -8651,7 +8707,7 @@
         "year": 2026,
         "venue": "SN Social …",
         "summary": "MO Asibey, F Agyei, EB Kumah, I Quaye, P Asiedu… - SN Social …, 2026 - Springer",
-        "citedBy": 1,
+        "citedBy": 2,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -8861,7 +8917,7 @@
         "year": 2020,
         "venue": null,
         "summary": "K Samuelsson, S Barthel, J Colding, G Macassa… - 2020 - osf.io",
-        "citedBy": 425,
+        "citedBy": 426,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -8875,7 +8931,7 @@
         "year": 2020,
         "venue": "Sustainable Cities and …",
         "summary": "A Guo, J Yang, W Sun, X Xiao, JX Cecilia, C Jin… - Sustainable Cities and …, 2020 - Elsevier",
-        "citedBy": 300,
+        "citedBy": 301,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9057,7 +9113,7 @@
         "year": 2021,
         "venue": "Annual review of …",
         "summary": "KC Seto, G Churkina, A Hsu, M Keller… - Annual review of …, 2021 - annualreviews.org",
-        "citedBy": 363,
+        "citedBy": 367,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9071,7 +9127,7 @@
         "year": 2021,
         "venue": "Geoscience …",
         "summary": "ARMT Islam, S Talukdar, S Mahato, S Kundu… - Geoscience …, 2021 - Elsevier",
-        "citedBy": 650,
+        "citedBy": 651,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9085,7 +9141,7 @@
         "year": 2021,
         "venue": "Sustainable Cities and Society",
         "summary": "Y Zhou, M Chen, Z Tang, Z Mei - Sustainable Cities and Society, 2021 - Elsevier",
-        "citedBy": 507,
+        "citedBy": 509,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9099,7 +9155,7 @@
         "year": 2021,
         "venue": "CivilEng",
         "summary": "S Vujovic, B Haddad, H Karaky, N Sebaibi, M Boutouil - CivilEng, 2021 - mdpi.com",
-        "citedBy": 394,
+        "citedBy": 396,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9113,7 +9169,7 @@
         "year": 2021,
         "venue": "Science Advances",
         "summary": "ZS Venter, T Chakraborty, X Lee - Science Advances, 2021 - science.org",
-        "citedBy": 390,
+        "citedBy": 392,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9141,7 +9197,7 @@
         "year": 2021,
         "venue": "Npj Urban …",
         "summary": "T Elmqvist, E Andersson, T McPhearson, X Bai… - Npj Urban …, 2021 - nature.com",
-        "citedBy": 248,
+        "citedBy": 251,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9155,7 +9211,7 @@
         "year": 2021,
         "venue": "Earth's Future",
         "summary": "M Luo, NC Lau - Earth's Future, 2021 - Wiley Online Library",
-        "citedBy": 166,
+        "citedBy": 167,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9170,7 +9226,7 @@
         "year": 2021,
         "venue": "Evolutionary …",
         "summary": "P Theodorou, LM Baltz, RJ Paxton… - Evolutionary …, 2021 - Wiley Online Library",
-        "citedBy": 131,
+        "citedBy": 132,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9198,7 +9254,7 @@
         "year": 2021,
         "venue": "Journal of cleaner production",
         "summary": "RA Bellezoni, F Meng, P He, KC Seto - Journal of cleaner production, 2021 - Elsevier",
-        "citedBy": 111,
+        "citedBy": 112,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9212,7 +9268,7 @@
         "year": 2021,
         "venue": "Urban Forestry & Urban …",
         "summary": "Y Li, S Fan, K Li, Y Zhang, L Kong, Y Xie… - Urban Forestry & Urban …, 2021 - Elsevier",
-        "citedBy": 80,
+        "citedBy": 81,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9240,7 +9296,7 @@
         "year": 2022,
         "venue": "Climate Risk …",
         "summary": "E Calliari, S Castellari, MK Davis… - Climate Risk …, 2022 - Elsevier",
-        "citedBy": 195,
+        "citedBy": 196,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9268,7 +9324,7 @@
         "year": 2022,
         "venue": "Proceedings of the National …",
         "summary": "RD Simkin, KC Seto, RI McDonald, W Jetz - Proceedings of the National …, 2022 - pnas.org",
-        "citedBy": 882,
+        "citedBy": 889,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9282,7 +9338,7 @@
         "year": 2022,
         "venue": "Proceedings of the …",
         "summary": "P Meyfroidt, A De Bremond, CM Ryan, E Archer… - Proceedings of the …, 2022 - pnas.org",
-        "citedBy": 651,
+        "citedBy": 661,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9296,7 +9352,7 @@
         "year": 2022,
         "venue": "Proceedings of the National Academy of …",
         "summary": "B Pandey, C Brelsford, KC Seto - Proceedings of the National Academy of …, 2022 - pnas.org",
-        "citedBy": 306,
+        "citedBy": 308,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9339,7 +9395,7 @@
         "year": 2022,
         "venue": "Communications Earth & …",
         "summary": "CA Vargas, L Caracciolo, PJ Ball - Communications Earth & …, 2022 - nature.com",
-        "citedBy": 116,
+        "citedBy": 117,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9353,7 +9409,7 @@
         "year": 2022,
         "venue": "Sustainable Cities and …",
         "summary": "M Amani-Beni, Y Chen, M Vasileva, B Zhang… - Sustainable Cities and …, 2022 - Elsevier",
-        "citedBy": 94,
+        "citedBy": 95,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9381,7 +9437,7 @@
         "year": 2022,
         "venue": "Urban Forestry & Urban …",
         "summary": "M Elbakidze, L Dawson, P Milberg, G Mikusiński… - Urban Forestry & Urban …, 2022 - Elsevier",
-        "citedBy": 77,
+        "citedBy": 78,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9395,7 +9451,7 @@
         "year": 2022,
         "venue": "Environmental Research …",
         "summary": "N Meili, A Paschalis, G Manoli… - Environmental Research …, 2022 - iopscience.iop.org",
-        "citedBy": 83,
+        "citedBy": 84,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9423,7 +9479,7 @@
         "year": 2022,
         "venue": "Urban Forestry & Urban …",
         "summary": "R Lemoine-Rodríguez, L Inostroza, I Falfán… - Urban Forestry & Urban …, 2022 - Elsevier",
-        "citedBy": 70,
+        "citedBy": 71,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9451,7 +9507,7 @@
         "year": 2023,
         "venue": "Reviews of …",
         "summary": "D Barriopedro, R García‐Herrera… - Reviews of …, 2023 - Wiley Online Library",
-        "citedBy": 555,
+        "citedBy": 563,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9465,7 +9521,7 @@
         "year": 2023,
         "venue": "ISPRS Journal of …",
         "summary": "Q Zheng, KC Seto, Y Zhou, S You, Q Weng - ISPRS Journal of …, 2023 - Elsevier",
-        "citedBy": 385,
+        "citedBy": 388,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9479,7 +9535,7 @@
         "year": 2023,
         "venue": "The Lancet",
         "summary": "T Iungman, M Cirach, F Marando, EP Barboza… - The Lancet, 2023 - thelancet.com",
-        "citedBy": 777,
+        "citedBy": 788,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9493,7 +9549,7 @@
         "year": 2023,
         "venue": "Ecology Letters",
         "summary": "H Liang, YD He, P Theodorou, CF Yang - Ecology Letters, 2023 - Wiley Online Library",
-        "citedBy": 244,
+        "citedBy": 246,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9507,7 +9563,7 @@
         "year": 2023,
         "venue": "Environment …",
         "summary": "SE Cleland, W Steinhardt, LM Neas, JJ West… - Environment …, 2023 - Elsevier",
-        "citedBy": 178,
+        "citedBy": 180,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9521,7 +9577,7 @@
         "year": 2023,
         "venue": "Urban Climate",
         "summary": "S Saravanan, D Abijith, NM Reddy, P Kss… - Urban Climate, 2023 - Elsevier",
-        "citedBy": 131,
+        "citedBy": 134,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9549,7 +9605,7 @@
         "year": 2023,
         "venue": "Environmental Research Letters",
         "summary": "J Yang, L Zhao, K Oleson - Environmental Research Letters, 2023 - iopscience.iop.org",
-        "citedBy": 79,
+        "citedBy": 80,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9577,7 +9633,7 @@
         "year": 2023,
         "venue": "Habitat International",
         "summary": "X Liao, C Fang, T Shu, Y Ren - Habitat International, 2023 - Elsevier",
-        "citedBy": 86,
+        "citedBy": 87,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9591,7 +9647,7 @@
         "year": 2023,
         "venue": "International Journal of …",
         "summary": "A Habibi, MR Delavar, B Nazari, S Pirasteh… - International Journal of …, 2023 - Elsevier",
-        "citedBy": 62,
+        "citedBy": 63,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9605,7 +9661,7 @@
         "year": 2023,
         "venue": "Energy and …",
         "summary": "S Shashwat, KT Zingre, N Thurairajah, DK Kumar… - Energy and …, 2023 - Elsevier",
-        "citedBy": 64,
+        "citedBy": 65,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9619,7 +9675,7 @@
         "year": 2023,
         "venue": "The Lancet Regional …",
         "summary": "H Achebak, J Garcia-Aymerich, G Rey… - The Lancet Regional …, 2023 - thelancet.com",
-        "citedBy": 56,
+        "citedBy": 57,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9633,7 +9689,7 @@
         "year": 2023,
         "venue": "Science of The Total Environment",
         "summary": "Z Xi, C Li, L Zhou, H Yang, R Burghardt - Science of The Total Environment, 2023 - Elsevier",
-        "citedBy": 74,
+        "citedBy": 75,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9647,7 +9703,7 @@
         "year": 2024,
         "venue": "Climate Risk …",
         "summary": "S Cheval, VA Amihăesei, Z Chitu, A Dumitrescu… - Climate Risk …, 2024 - Elsevier",
-        "citedBy": 205,
+        "citedBy": 209,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9661,7 +9717,7 @@
         "year": 2024,
         "venue": "Land",
         "summary": "C Liu, S Lu, J Tian, L Yin, L Wang, W Zheng - Land, 2024 - mdpi.com",
-        "citedBy": 88,
+        "citedBy": 89,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9675,7 +9731,7 @@
         "year": 2024,
         "venue": "npj Climate and …",
         "summary": "S Gao, Y Chen, D Chen, B He, A Gong, P Hou… - npj Climate and …, 2024 - nature.com",
-        "citedBy": 162,
+        "citedBy": 166,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9689,7 +9745,7 @@
         "year": 2024,
         "venue": "Sleep Medicine …",
         "summary": "G Chevance, K Minor, C Vielma, E Campi… - Sleep Medicine …, 2024 - Elsevier",
-        "citedBy": 203,
+        "citedBy": 206,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9703,7 +9759,7 @@
         "year": 2024,
         "venue": "Sustainable Cities and …",
         "summary": "X Deng, W Yu, J Shi, Y Huang, D Li, X He… - Sustainable Cities and …, 2024 - Elsevier",
-        "citedBy": 112,
+        "citedBy": 113,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9717,7 +9773,7 @@
         "year": 2024,
         "venue": "Ecosystems and …",
         "summary": "M Egerer, P Annighöfer, S Arzberger… - Ecosystems and …, 2024 - Taylor & Francis",
-        "citedBy": 116,
+        "citedBy": 119,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9731,7 +9787,7 @@
         "year": 2024,
         "venue": "Remote Sensing of Environment",
         "summary": "F Guo, J Sun, D Hu - Remote Sensing of Environment, 2024 - Elsevier",
-        "citedBy": 57,
+        "citedBy": 58,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9745,7 +9801,7 @@
         "year": 2024,
         "venue": "One Earth",
         "summary": "YJ Masuda, LA Parsons, JT Spector, DS Battisti… - One Earth, 2024 - cell.com",
-        "citedBy": 68,
+        "citedBy": 69,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9759,7 +9815,7 @@
         "year": 2024,
         "venue": "Urban Climate",
         "summary": "OYA Mohamed, I Zahidi - Urban Climate, 2024 - Elsevier",
-        "citedBy": 53,
+        "citedBy": 54,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9815,7 +9871,7 @@
         "year": 2024,
         "venue": "Journal of Advances in …",
         "summary": "H Kusaka, R Ikeda, T Sato, S Iizuka… - Journal of Advances in …, 2024 - Wiley Online Library",
-        "citedBy": 36,
+        "citedBy": 37,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9829,7 +9885,7 @@
         "year": 2024,
         "venue": "Landscape and Urban Planning",
         "summary": "E Mwenje, P Kumar - Landscape and Urban Planning, 2024 - Elsevier",
-        "citedBy": 37,
+        "citedBy": 38,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9913,7 +9969,7 @@
         "year": 2025,
         "venue": "Sustainable Cities and …",
         "summary": "Y Sang, X Qin, H Yan, R Wu, F Yang, A Middel… - Sustainable Cities and …, 2025 - Elsevier",
-        "citedBy": 24,
+        "citedBy": 26,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9941,7 +9997,7 @@
         "year": 2025,
         "venue": "Energy and Buildings",
         "summary": "P Shen, Y Ji, Y Li, M Wang, X Cui, H Tong - Energy and Buildings, 2025 - Elsevier",
-        "citedBy": 43,
+        "citedBy": 45,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -9955,7 +10011,7 @@
         "year": 2025,
         "venue": "International Journal of Applied Earth Observation and …",
         "summary": "M Hao, X Liu, X Li - International Journal of Applied Earth Observation and …, 2025 - Elsevier",
-        "citedBy": 57,
+        "citedBy": 58,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10067,7 +10123,7 @@
         "year": 2025,
         "venue": "Forests",
         "summary": "J Xia, Y Yan, Z Dou, D Han, Y Zhang - Forests, 2025 - mdpi.com",
-        "citedBy": 13,
+        "citedBy": 14,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10081,7 +10137,7 @@
         "year": 2025,
         "venue": "Journal of Environmental …",
         "summary": "JH Kim, S Choi, M Panahi, D Li, Y Kim - Journal of Environmental …, 2025 - Elsevier",
-        "citedBy": 19,
+        "citedBy": 20,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10095,7 +10151,7 @@
         "year": 2026,
         "venue": "Environmental …",
         "summary": "B Zhou, J Radosavljevic, CT Parsons… - Environmental …, 2026 - cdnsciencepub.com",
-        "citedBy": 12,
+        "citedBy": 13,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10123,7 +10179,7 @@
         "year": 2026,
         "venue": "Nature Climate …",
         "summary": "H Jiang, L Yao, J Qin, W Zhao, T Liu, R Zhu… - Nature Climate …, 2026 - nature.com",
-        "citedBy": 8,
+        "citedBy": 10,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10151,7 +10207,7 @@
         "year": 2026,
         "venue": "Sustainable Cities and …",
         "summary": "S Arzberger, S Burger, M Egerer, M Suda… - Sustainable Cities and …, 2026 - Elsevier",
-        "citedBy": 8,
+        "citedBy": 9,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10165,13 +10221,27 @@
         "year": 2026,
         "venue": "Nature …",
         "summary": "S Lee, C Yoo, B Son, D Cho, J Im… - Nature …, 2026 - nature.com",
-        "citedBy": 7,
+        "citedBy": 10,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
           1
         ],
         "link": "https://www.nature.com/articles/s41467-026-73062-8"
+      },
+      {
+        "id": "GS__-4sYwygy_gJ",
+        "title": "Urbanisation drives parallel genomic divergence across cities and bumble bee species",
+        "year": 2026,
+        "venue": "Genome Biology",
+        "summary": "P Theodorou, RJ Paxton - Genome Biology, 2026 - Springer",
+        "citedBy": 1,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          1
+        ],
+        "link": "https://link.springer.com/article/10.1186/s13059-026-04322-5"
       },
       {
         "id": "GS_ox0Pghk4CVcJ",
@@ -10263,7 +10333,7 @@
         "year": 2026,
         "venue": "Journal of Cleaner …",
         "summary": "M Yu, T Zhou, J Yi, W Wang, M Zhou, J Tao… - Journal of Cleaner …, 2026 - Elsevier",
-        "citedBy": 2,
+        "citedBy": 3,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10284,20 +10354,6 @@
           1
         ],
         "link": "https://link.springer.com/article/10.1007/s43621-026-02761-5"
-      },
-      {
-        "id": "GS_EjKjUziCgbYJ",
-        "title": "Anthropogenic carbon sequestration redefines the terrestrial carbon cycle: Insights from concrete buildings",
-        "year": 2026,
-        "venue": "Journal of Cleaner Production",
-        "summary": "D Wang, D Cui, J Wang, H Shi, SJ Cao - Journal of Cleaner Production, 2026 - Elsevier",
-        "citedBy": 1,
-        "detectedGreyLit": false,
-        "greyLitReasons": [],
-        "paperIdxs": [
-          1
-        ],
-        "link": "https://www.sciencedirect.com/science/article/pii/S0959652626008280"
       },
       {
         "id": "GS_Dt9VXN5f1UIJ",
@@ -10475,7 +10531,7 @@
         "year": 2023,
         "venue": "Computational Urban …",
         "summary": "A Khan, L Carlosena, S Khorat, R Khatun… - Computational Urban …, 2023 - Springer",
-        "citedBy": 42,
+        "citedBy": 43,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10512,20 +10568,6 @@
         "link": "https://www.sciencedirect.com/science/article/pii/S0921818126004583"
       },
       {
-        "id": "GS_HFsjTDuY8GEJ",
-        "title": "Decrease in urban-rural differences of nighttime humid heatwaves in the Yangtze River Delta, China",
-        "year": 2025,
-        "venue": "Atmospheric …",
-        "summary": "W Zhou, L Zhang, Q Zhang, Y Li, G Wang, Z Tang… - Atmospheric …, 2025 - Elsevier",
-        "citedBy": 5,
-        "detectedGreyLit": false,
-        "greyLitReasons": [],
-        "paperIdxs": [
-          2
-        ],
-        "link": "https://www.sciencedirect.com/science/article/pii/S0169809525000481"
-      },
-      {
         "id": "GS_xWtZJyUWkREJ",
         "title": "The role of air conditioning waste heat in shaping short-duration intense rainfall: Insights from coastal twin cities",
         "year": 2025,
@@ -10542,20 +10584,32 @@
         "link": "https://www.sciencedirect.com/science/article/pii/S0169809525004016"
       },
       {
-        "id": "GS_VGdvMOdkkecJ",
-        "title": "Heat-stress exposure at European football venues under climate change: the limits of timing-based adaptation",
-        "year": null,
-        "venue": "cosmosclimae.org",
-        "summary": "D Defrance, T Lescure - cosmosclimae.org",
-        "citedBy": 0,
-        "detectedGreyLit": true,
-        "greyLitReasons": [
-          "preprint"
-        ],
+        "id": "GS_HFsjTDuY8GEJ",
+        "title": "Decrease in urban-rural differences of nighttime humid heatwaves in the Yangtze River Delta, China",
+        "year": 2025,
+        "venue": "Atmospheric …",
+        "summary": "W Zhou, L Zhang, Q Zhang, Y Li, G Wang, Z Tang… - Atmospheric …, 2025 - Elsevier",
+        "citedBy": 5,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
         "paperIdxs": [
           2
         ],
-        "link": "https://cosmosclimae.org/preprint/CosmosClimae_preprint_heat_stress_football_venues.pdf"
+        "link": "https://www.sciencedirect.com/science/article/pii/S0169809525000481"
+      },
+      {
+        "id": "GS_VGdvMOdkkecJ",
+        "title": "Heat-stress exposure at European football venues under climate change: the limits of timing-based adaptation",
+        "year": 2026,
+        "venue": null,
+        "summary": "D Defrance, T Lescure - 2026 - researchsquare.com",
+        "citedBy": 0,
+        "detectedGreyLit": false,
+        "greyLitReasons": [],
+        "paperIdxs": [
+          2
+        ],
+        "link": "https://www.researchsquare.com/article/rs-10247754/latest"
       },
       {
         "id": "GS_kIg38TCLDOMJ",
@@ -10591,7 +10645,7 @@
         "year": 2025,
         "venue": "Communications Earth & …",
         "summary": "Z Chen, J Ye, Y Liu, T Hu, J Dong - Communications Earth & …, 2025 - nature.com",
-        "citedBy": 30,
+        "citedBy": 34,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10647,7 +10701,7 @@
         "year": 2026,
         "venue": "Nature Reviews Clean Technology",
         "summary": "M Santamouris, K Vasilakopoulou - Nature Reviews Clean Technology, 2026 - nature.com",
-        "citedBy": 8,
+        "citedBy": 10,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10717,7 +10771,7 @@
         "year": 2023,
         "venue": "Sustainability",
         "summary": "B Augusto, S Rafael, MC Coelho, J Ferreira - Sustainability, 2023 - mdpi.com",
-        "citedBy": 20,
+        "citedBy": 21,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10745,7 +10799,7 @@
         "year": 2023,
         "venue": "One Earth",
         "summary": "TC Chakraborty, AJ Newman, Y Qian, A Hsu, G Sheriff - One Earth, 2023 - cell.com",
-        "citedBy": 114,
+        "citedBy": 115,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10759,7 +10813,7 @@
         "year": 2024,
         "venue": "Journal of …",
         "summary": "Y Tian, Z Xie, J Xie, B Jia, S Chen, P Qin… - Journal of …, 2024 - Wiley Online Library",
-        "citedBy": 9,
+        "citedBy": 11,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10787,7 +10841,7 @@
         "year": 2021,
         "venue": "Remote Sensing of …",
         "summary": "TC Chakraborty, X Lee, S Ermida, W Zhan - Remote Sensing of …, 2021 - Elsevier",
-        "citedBy": 121,
+        "citedBy": 122,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10815,7 +10869,7 @@
         "year": 2022,
         "venue": "Agu Advances",
         "summary": "T Chakraborty, ZS Venter, Y Qian, X Lee - Agu Advances, 2022 - Wiley Online Library",
-        "citedBy": 182,
+        "citedBy": 183,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -10885,7 +10939,7 @@
         "year": 2023,
         "venue": "Scientific Reports",
         "summary": "K Chen, J Boomsma, HA Holmes - Scientific Reports, 2023 - nature.com",
-        "citedBy": 67,
+        "citedBy": 68,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -11011,7 +11065,7 @@
         "year": 2024,
         "venue": "Forests",
         "summary": "R Kong, Y Chu, Y Hu, H Zhang, Q Wang, C Li - Forests, 2024 - mdpi.com",
-        "citedBy": 17,
+        "citedBy": 18,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -11165,7 +11219,7 @@
         "year": 2025,
         "venue": "International Journal …",
         "summary": "SM Milrad, KE Ennis, DA Knight… - International Journal …, 2025 - Wiley Online Library",
-        "citedBy": 11,
+        "citedBy": 12,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -11191,15 +11245,15 @@
         "id": "GS_Cv5hh469I-kJ",
         "title": "Revealing the impact of urban morphology evolution on the urban heat island effect in the main urban area of Guangzhou: Insights from local climate zones",
         "year": 2025,
-        "venue": "Remote Sensing",
-        "summary": "X Yang, L Yang, D Huang, L Chen, Y Yang, Y Luo… - Remote Sensing, 2025 - mdpi.com",
-        "citedBy": 4,
+        "venue": "Remote …",
+        "summary": "X Yang, L Yang, H Depeng, L Chen, Y Yang… - Remote …, 2025 - researchgate.net",
+        "citedBy": 6,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
           2
         ],
-        "link": "https://www.mdpi.com/2072-4292/17/17/2959"
+        "link": "https://www.researchgate.net/profile/Hu-Ding/publication/394983973_Revealing_the_Impact_of_Urban_Morphology_Evolution_on_the_Urban_Heat_Island_Effect_in_the_Main_Urban_Area_of_Guangzhou_Insights_from_Local_Climate_Zones/links/68b12e603391fb1a7a4c1f53/Revealing-the-Impact-of-Urban-Morphology-Evolution-on-the-Urban-Heat-Island-Effect-in-the-Main-Urban-Area-of-Guangzhou-Insights-from-Local-Climate-Zones.pdf"
       },
       {
         "id": "GS_XSOYfGtM1SEJ",
@@ -11207,7 +11261,7 @@
         "year": 2025,
         "venue": "Applied Spatial Analysis and Policy",
         "summary": "Y Ni, C Feng - Applied Spatial Analysis and Policy, 2025 - Springer",
-        "citedBy": 3,
+        "citedBy": 4,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -11221,7 +11275,7 @@
         "year": 2025,
         "venue": "International Journal of Climatology",
         "summary": "SM Milrad, KE Ennis - International Journal of Climatology, 2025 - Wiley Online Library",
-        "citedBy": 7,
+        "citedBy": 8,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -11235,7 +11289,7 @@
         "year": 2025,
         "venue": "Urban Climate",
         "summary": "JF Mejia, JJ Henao, ES Krayenhoff, A Martilli, A Zonato… - Urban Climate, 2025 - Elsevier",
-        "citedBy": 6,
+        "citedBy": 7,
         "detectedGreyLit": false,
         "greyLitReasons": [],
         "paperIdxs": [
@@ -11283,7 +11337,7 @@
         "paperIdxs": [
           2
         ],
-        "link": "http://qxkjjz.cn/article/doi/10.3969/j.issn.2095-1973.2025.02.005?viewType=HTML"
+        "link": "http://www.qxkjjz.cn/article/doi/10.3969/j.issn.2095-1973.2025.02.005?viewType=HTML"
       }
     ],
     "greyLitSample": [
@@ -11292,7 +11346,7 @@
         "title": "Global differences in urbanization dynamics from 1985 to 2015 and outlook considering IPCC climate scenarios",
         "year": 2024,
         "venue": "Cities",
-        "citedBy": 67,
+        "citedBy": 68,
         "greyLitReasons": [
           "IPCC"
         ],
@@ -11359,7 +11413,7 @@
         "paperIdxs": [
           0
         ],
-        "link": "https://books.google.com/books?hl=en&lr=&id=njCKEQAAQBAJ&oi=fnd&pg=PA99&dq=UNEP+OR+%22World+Bank%22+OR+FAO+OR+UNDP+OR+WMO&ots=hnJlJOTNLQ&sig=vieC240aPwwW6fPn0I8cTuDwxfA"
+        "link": "https://books.google.com/books?hl=en&lr=&id=njCKEQAAQBAJ&oi=fnd&pg=PA99&dq=UNEP+OR+%22World+Bank%22+OR+FAO+OR+UNDP+OR+WMO&ots=hnJmFRPJRQ&sig=HhDMstl7mURw5Bd4Ls7j-ecm-m4"
       },
       {
         "id": "GS__8qQ2LvyGJQJ",
@@ -11549,7 +11603,7 @@
         "title": "Multi-scale determinants of net primary productivity in China's urban agglomerations",
         "year": 2026,
         "venue": "Journal of Environmental Management",
-        "citedBy": 3,
+        "citedBy": 4,
         "greyLitReasons": [
           "SSRN"
         ],
@@ -11577,7 +11631,7 @@
         "title": "Emissions trends and drivers (chapter 2)",
         "year": 2022,
         "venue": "IPCC",
-        "citedBy": 464,
+        "citedBy": 468,
         "greyLitReasons": [
           "IPCC"
         ],
@@ -11591,7 +11645,7 @@
         "title": "Cities, settlements and key infrastructure",
         "year": 2023,
         "venue": null,
-        "citedBy": 876,
+        "citedBy": 892,
         "greyLitReasons": [
           "IPCC AR6 Ch.6"
         ],
@@ -11694,7 +11748,7 @@
         "title": "Urban form, urban warming and time: from global regularities to local heterogeneities",
         "year": 2021,
         "venue": null,
-        "citedBy": 3,
+        "citedBy": 4,
         "greyLitReasons": [
           "dissertation"
         ],
@@ -11786,20 +11840,6 @@
           2
         ],
         "link": "https://www.sciencedirect.com/science/article/pii/S0169809525004016"
-      },
-      {
-        "id": "GS_VGdvMOdkkecJ",
-        "title": "Heat-stress exposure at European football venues under climate change: the limits of timing-based adaptation",
-        "year": null,
-        "venue": "cosmosclimae.org",
-        "citedBy": 0,
-        "greyLitReasons": [
-          "preprint"
-        ],
-        "paperIdxs": [
-          2
-        ],
-        "link": "https://cosmosclimae.org/preprint/CosmosClimae_preprint_heat_stress_football_venues.pdf"
       }
     ]
   }
