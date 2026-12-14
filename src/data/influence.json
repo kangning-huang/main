@@ -6,19 +6,19 @@
     "sources": {
       "rule": "Citing works = OpenAlex cites: links, plus works Semantic Scholar lists as citing a pinned DOI that OpenAlex has not linked. Those extras are looked up in OpenAlex by DOI, so every work carries OpenAlex topics and affiliations and passes the same self-citation rule. OpenAlex peer-review records (open-discussion replies) are excluded.",
       "semanticScholarAsOf": "2026-10-28",
-      "semanticScholarExtrasFetched": 53,
-      "semanticScholarNotInOpenalex": 12,
+      "semanticScholarExtrasFetched": 54,
+      "semanticScholarNotInOpenalex": 10,
       "semanticScholarNoDoi": 92,
       "excludedTypes": [
         "peer-review"
       ]
     },
-    "asOf": "2026-12-07",
-    "generatedAt": "2026-12-07T01:59:26.849Z",
+    "asOf": "2026-12-14",
+    "generatedAt": "2026-12-14T02:12:59.418Z",
     "schema": "reach-v2-c2-f5-h2",
     "defaultView": "all",
     "autoFlippedToLead": false,
-    "coauthorOnlyCitingShare": 57.8,
+    "coauthorOnlyCitingShare": 57.9,
     "lens": "views.all = all pinned DOIs; views.lead = first/last/corresponding (hand-pinned lens). Corresponding is never taken from OpenAlex alone.",
     "doisFileSha256": "d2d6ea63ae900d41",
     "selfCitationRule": "A citing work is removed if it shares any author with the cited paper (OpenAlex author ID, ORCID, or normalized full name). Applied per cited paper; unique citing works for headlines.",
@@ -68,21 +68,21 @@
     "papers": 35,
     "leadPapers": 17,
     "coauthorPapers": 18,
-    "openalexCitedByCountSum": 4727,
-    "citingLinksFetched": 4530,
+    "openalexCitedByCountSum": 4770,
+    "citingLinksFetched": 4590,
     "selfCitationsRemoved": 330,
     "selfCitationsRemovedBy": {
       "author-id": 275,
       "orcid": 21,
       "name": 34
     },
-    "citingLinksNonSelf": 4200,
-    "uniqueCitingWorks": 3884,
-    "citingWorksOutsideOwnField": 1255,
-    "citingWorksOutsideOwnTopics": 1232,
+    "citingLinksNonSelf": 4260,
+    "uniqueCitingWorks": 3942,
+    "citingWorksOutsideOwnField": 1280,
+    "citingWorksOutsideOwnTopics": 1261,
     "fieldsCount": 22,
-    "countriesCount": 126,
-    "leadCitingShare": 42.2
+    "countriesCount": 129,
+    "leadCitingShare": 42.1
   },
   "papers": [
     {
@@ -104,19 +104,19 @@
         "id": "T10766",
         "name": "Urban Heat Island Mitigation"
       },
-      "openalexCitedByCount": 493,
-      "citingFetched": 485,
+      "openalexCitedByCount": 502,
+      "citingFetched": 493,
       "selfCitationsRemoved": 24,
-      "citingNonSelf": 461,
+      "citingNonSelf": 469,
       "citingNonSelfViaSemanticScholar": 5,
       "byYear": {
         "2020": 24,
-        "2021": 43,
-        "2022": 57,
+        "2021": 44,
+        "2022": 58,
         "2023": 77,
-        "2024": 72,
-        "2025": 94,
-        "2026": 93
+        "2024": 74,
+        "2025": 95,
+        "2026": 96
       }
     },
     {
@@ -415,14 +415,14 @@
         "id": "T10692",
         "name": "Urban Green Space and Health"
       },
-      "openalexCitedByCount": 9,
-      "citingFetched": 10,
+      "openalexCitedByCount": 13,
+      "citingFetched": 13,
       "selfCitationsRemoved": 1,
-      "citingNonSelf": 9,
+      "citingNonSelf": 12,
       "citingNonSelfViaSemanticScholar": 0,
       "byYear": {
-        "2025": 2,
-        "2026": 6
+        "2025": 3,
+        "2026": 8
       }
     },
     {
@@ -472,10 +472,10 @@
         "id": "T10226",
         "name": "Land Use and Ecosystem Services"
       },
-      "openalexCitedByCount": 1015,
-      "citingFetched": 986,
+      "openalexCitedByCount": 1019,
+      "citingFetched": 994,
       "selfCitationsRemoved": 66,
-      "citingNonSelf": 920,
+      "citingNonSelf": 928,
       "citingNonSelfViaSemanticScholar": 18,
       "byYear": {
         "2019": 1,
@@ -484,8 +484,8 @@
         "2022": 120,
         "2023": 161,
         "2024": 156,
-        "2025": 180,
-        "2026": 193
+        "2025": 182,
+        "2026": 199
       }
     },
     {
@@ -507,20 +507,20 @@
         "id": "T10226",
         "name": "Land Use and Ecosystem Services"
       },
-      "openalexCitedByCount": 970,
-      "citingFetched": 904,
+      "openalexCitedByCount": 973,
+      "citingFetched": 913,
       "selfCitationsRemoved": 85,
-      "citingNonSelf": 819,
+      "citingNonSelf": 828,
       "citingNonSelfViaSemanticScholar": 12,
       "byYear": {
         "2012": 1,
         "2020": 20,
         "2021": 81,
         "2022": 122,
-        "2023": 137,
-        "2024": 152,
+        "2023": 138,
+        "2024": 153,
         "2025": 163,
-        "2026": 143
+        "2026": 150
       }
     },
     {
@@ -542,20 +542,20 @@
         "id": "T10226",
         "name": "Land Use and Ecosystem Services"
       },
-      "openalexCitedByCount": 751,
-      "citingFetched": 711,
-      "selfCitationsRemoved": 35,
-      "citingNonSelf": 676,
+      "openalexCitedByCount": 753,
+      "citingFetched": 721,
+      "selfCitationsRemoved": 34,
+      "citingNonSelf": 687,
       "citingNonSelfViaSemanticScholar": 4,
       "byYear": {
         "2019": 1,
-        "2020": 19,
-        "2021": 54,
-        "2022": 76,
-        "2023": 100,
-        "2024": 124,
-        "2025": 144,
-        "2026": 157
+        "2020": 20,
+        "2021": 55,
+        "2022": 75,
+        "2023": 101,
+        "2024": 126,
+        "2025": 146,
+        "2026": 161
       }
     },
     {
@@ -577,10 +577,10 @@
         "id": "T10100",
         "name": "Metaheuristic Optimization Algorithms Research"
       },
-      "openalexCitedByCount": 158,
-      "citingFetched": 154,
+      "openalexCitedByCount": 162,
+      "citingFetched": 158,
       "selfCitationsRemoved": 8,
-      "citingNonSelf": 146,
+      "citingNonSelf": 150,
       "citingNonSelfViaSemanticScholar": 2,
       "byYear": {
         "2012": 1,
@@ -589,14 +589,14 @@
         "2015": 12,
         "2016": 9,
         "2017": 10,
-        "2018": 12,
-        "2019": 14,
+        "2018": 13,
+        "2019": 15,
         "2020": 13,
         "2021": 13,
         "2022": 12,
         "2023": 9,
-        "2024": 14,
-        "2025": 6,
+        "2024": 15,
+        "2025": 7,
         "2026": 12
       }
     },
@@ -619,10 +619,10 @@
         "id": "T10190",
         "name": "Air Quality and Health Impacts"
       },
-      "openalexCitedByCount": 168,
-      "citingFetched": 151,
+      "openalexCitedByCount": 174,
+      "citingFetched": 159,
       "selfCitationsRemoved": 12,
-      "citingNonSelf": 139,
+      "citingNonSelf": 147,
       "citingNonSelfViaSemanticScholar": 0,
       "byYear": {
         "2019": 3,
@@ -632,7 +632,7 @@
         "2023": 23,
         "2024": 21,
         "2025": 11,
-        "2026": 20
+        "2026": 28
       }
     },
     {
@@ -694,20 +694,20 @@
         "id": "T10347",
         "name": "Atmospheric aerosols and clouds"
       },
-      "openalexCitedByCount": 119,
-      "citingFetched": 95,
+      "openalexCitedByCount": 122,
+      "citingFetched": 98,
       "selfCitationsRemoved": 15,
-      "citingNonSelf": 80,
-      "citingNonSelfViaSemanticScholar": 0,
+      "citingNonSelf": 83,
+      "citingNonSelfViaSemanticScholar": 1,
       "byYear": {
         "2019": 7,
-        "2020": 8,
+        "2020": 9,
         "2021": 7,
-        "2022": 14,
+        "2022": 15,
         "2023": 5,
         "2024": 11,
         "2025": 16,
-        "2026": 12
+        "2026": 13
       }
     },
     {
@@ -729,10 +729,10 @@
         "id": "T10644",
         "name": "Cryospheric studies and observations"
       },
-      "openalexCitedByCount": 52,
-      "citingFetched": 48,
+      "openalexCitedByCount": 53,
+      "citingFetched": 49,
       "selfCitationsRemoved": 0,
-      "citingNonSelf": 48,
+      "citingNonSelf": 49,
       "citingNonSelfViaSemanticScholar": 1,
       "byYear": {
         "2015": 1,
@@ -742,7 +742,7 @@
         "2020": 6,
         "2021": 5,
         "2022": 3,
-        "2023": 7,
+        "2023": 8,
         "2024": 7,
         "2025": 6,
         "2026": 3
@@ -767,14 +767,14 @@
         "id": "T10766",
         "name": "Urban Heat Island Mitigation"
       },
-      "openalexCitedByCount": 69,
-      "citingFetched": 69,
-      "selfCitationsRemoved": 7,
-      "citingNonSelf": 62,
+      "openalexCitedByCount": 72,
+      "citingFetched": 72,
+      "selfCitationsRemoved": 8,
+      "citingNonSelf": 64,
       "citingNonSelfViaSemanticScholar": 0,
       "byYear": {
         "2025": 20,
-        "2026": 41,
+        "2026": 43,
         "2027": 1
       }
     },
@@ -826,15 +826,15 @@
         "id": "T10766",
         "name": "Urban Heat Island Mitigation"
       },
-      "openalexCitedByCount": 57,
-      "citingFetched": 56,
+      "openalexCitedByCount": 60,
+      "citingFetched": 58,
       "selfCitationsRemoved": 8,
-      "citingNonSelf": 48,
+      "citingNonSelf": 50,
       "citingNonSelfViaSemanticScholar": 0,
       "byYear": {
         "2023": 1,
         "2025": 15,
-        "2026": 31
+        "2026": 33
       }
     },
     {
@@ -1056,7 +1056,7 @@
       "openalexId": "W4320351582",
       "title": "Mega-City Development Impact on Hourly Extreme Rainfall Over the South China Great Bay Area Under Near-Future Climate Warming",
       "venue": "Urban Climate",
-      "year": 2022,
+      "year": 2023,
       "short": "Urban Climate 2023 · mega-city extreme rainfall",
       "theme": "flood-coasts",
       "themeSource": "reach-agent",
@@ -1134,15 +1134,15 @@
         "id": "T11963",
         "name": "Impact of Light on Environment and Health"
       },
-      "openalexCitedByCount": 92,
-      "citingFetched": 87,
+      "openalexCitedByCount": 91,
+      "citingFetched": 86,
       "selfCitationsRemoved": 4,
-      "citingNonSelf": 83,
+      "citingNonSelf": 82,
       "citingNonSelfViaSemanticScholar": 0,
       "byYear": {
         "2021": 9,
         "2022": 10,
-        "2023": 14,
+        "2023": 13,
         "2024": 18,
         "2025": 19,
         "2026": 13
@@ -1167,15 +1167,15 @@
         "id": "T11588",
         "name": "Atmospheric and Environmental Gas Dynamics"
       },
-      "openalexCitedByCount": 129,
-      "citingFetched": 129,
+      "openalexCitedByCount": 130,
+      "citingFetched": 130,
       "selfCitationsRemoved": 14,
-      "citingNonSelf": 115,
+      "citingNonSelf": 116,
       "citingNonSelfViaSemanticScholar": 0,
       "byYear": {
         "2024": 7,
-        "2025": 48,
-        "2026": 60
+        "2025": 47,
+        "2026": 62
       }
     },
     {
@@ -1197,15 +1197,15 @@
         "id": "T13282",
         "name": "Automated Road and Building Extraction"
       },
-      "openalexCitedByCount": 15,
-      "citingFetched": 15,
+      "openalexCitedByCount": 16,
+      "citingFetched": 16,
       "selfCitationsRemoved": 5,
-      "citingNonSelf": 10,
+      "citingNonSelf": 11,
       "citingNonSelfViaSemanticScholar": 0,
       "byYear": {
         "2024": 2,
         "2025": 3,
-        "2026": 5
+        "2026": 6
       }
     }
   ],
@@ -1216,21 +1216,21 @@
         "papers": 35,
         "leadPapers": 17,
         "coauthorPapers": 18,
-        "openalexCitedByCountSum": 4727,
-        "citingLinksFetched": 4530,
+        "openalexCitedByCountSum": 4770,
+        "citingLinksFetched": 4590,
         "selfCitationsRemoved": 330,
         "selfCitationsRemovedBy": {
           "author-id": 275,
           "orcid": 21,
           "name": 34
         },
-        "citingLinksNonSelf": 4200,
-        "uniqueCitingWorks": 3884,
-        "citingWorksOutsideOwnField": 1255,
-        "citingWorksOutsideOwnTopics": 1232,
+        "citingLinksNonSelf": 4260,
+        "uniqueCitingWorks": 3942,
+        "citingWorksOutsideOwnField": 1280,
+        "citingWorksOutsideOwnTopics": 1261,
         "fieldsCount": 22,
-        "countriesCount": 126,
-        "leadCitingShare": 42.2
+        "countriesCount": 129,
+        "leadCitingShare": 42.1
       },
       "adaptive": [
         {
@@ -1242,7 +1242,7 @@
             "Global and Planetary Change",
             "Land Use and Ecosystem Services"
           ],
-          "citingWorks": 833,
+          "citingWorks": 842,
           "childrenOf": "subfields/2306",
           "share": 21.4,
           "examples": [
@@ -1252,7 +1252,7 @@
               "title": "Biodiversity impacts and conservation implications of urban land expansion projected to 2050",
               "year": 2022,
               "venue": "Proceedings of the National Academy of Sciences",
-              "openalexCitedByCount": 1043
+              "openalexCitedByCount": 1052
             },
             {
               "openalexId": "W4220943807",
@@ -1260,7 +1260,7 @@
               "title": "Global impacts of future urban expansion on terrestrial vertebrate diversity",
               "year": 2022,
               "venue": "Nature Communications",
-              "openalexCitedByCount": 691
+              "openalexCitedByCount": 694
             },
             {
               "openalexId": "W4287509770",
@@ -1274,15 +1274,15 @@
           "keywords": [
             {
               "name": "urban expansion",
-              "count": 225
+              "count": 229
             },
             {
               "name": "urbanization",
-              "count": 204
+              "count": 207
             },
             {
               "name": "land use change",
-              "count": 173
+              "count": 175
             },
             {
               "name": "land use and land cover change",
@@ -1290,7 +1290,7 @@
             },
             {
               "name": "ecosystem services",
-              "count": 103
+              "count": 105
             }
           ]
         },
@@ -1302,9 +1302,9 @@
             "Environmental Science",
             "Environmental Engineering"
           ],
-          "citingWorks": 617,
+          "citingWorks": 624,
           "childrenOf": "fields/23",
-          "share": 15.9,
+          "share": 15.8,
           "examples": [
             {
               "openalexId": "W4318685275",
@@ -1312,7 +1312,7 @@
               "title": "Cooling cities through urban green infrastructure: a health impact assessment of European cities",
               "year": 2023,
               "venue": "The Lancet",
-              "openalexCitedByCount": 696
+              "openalexCitedByCount": 706
             },
             {
               "openalexId": "W3159093802",
@@ -1320,7 +1320,7 @@
               "title": "LCZ Generator: A Web Application to Create Local Climate Zone Maps",
               "year": 2021,
               "venue": "Frontiers in Environmental Science",
-              "openalexCitedByCount": 398
+              "openalexCitedByCount": 403
             },
             {
               "openalexId": "W3164212919",
@@ -1328,17 +1328,17 @@
               "title": "Crowdsourced air temperatures contrast satellite measures of the urban heat island and its mechanisms",
               "year": 2021,
               "venue": "Science Advances",
-              "openalexCitedByCount": 366
+              "openalexCitedByCount": 369
             }
           ],
           "keywords": [
             {
               "name": "urban heat island",
-              "count": 278
+              "count": 280
             },
             {
               "name": "land surface temperature",
-              "count": 175
+              "count": 178
             },
             {
               "name": "urbanization",
@@ -1361,9 +1361,9 @@
           "path": [
             "Social Sciences"
           ],
-          "citingWorks": 334,
+          "citingWorks": 344,
           "childrenOf": null,
-          "share": 8.6,
+          "share": 8.7,
           "examples": [
             {
               "openalexId": "W3048457647",
@@ -1379,7 +1379,7 @@
               "title": "The Sustainability of Artificial Intelligence: An Urbanistic Viewpoint from the Lens of Smart and Sustainable Cities",
               "year": 2020,
               "venue": "Sustainability",
-              "openalexCitedByCount": 454
+              "openalexCitedByCount": 456
             },
             {
               "openalexId": "W3032488597",
@@ -1387,17 +1387,17 @@
               "title": "Urban nature as a source of resilience during social distancing amidst the coronavirus pandemic",
               "year": 2020,
               "venue": "OSF Preprints (OSF Preprints)",
-              "openalexCitedByCount": 364
+              "openalexCitedByCount": 354
             }
           ],
           "keywords": [
             {
               "name": "urbanization",
-              "count": 45
+              "count": 46
             },
             {
               "name": "urban expansion",
-              "count": 42
+              "count": 43
             },
             {
               "name": "urban green space",
@@ -1421,7 +1421,7 @@
             "Environmental Science",
             "Ecology"
           ],
-          "citingWorks": 230,
+          "citingWorks": 233,
           "childrenOf": "fields/23",
           "share": 5.9,
           "examples": [
@@ -1431,7 +1431,7 @@
               "title": "Traits shaping urban tolerance in birds differ around the world",
               "year": 2023,
               "venue": "Current Biology",
-              "openalexCitedByCount": 171
+              "openalexCitedByCount": 170
             },
             {
               "openalexId": "W4311574907",
@@ -1439,7 +1439,7 @@
               "title": "Urbanization affects spatial variation and species similarity of bird diversity distribution",
               "year": 2022,
               "venue": "Science Advances",
-              "openalexCitedByCount": 137
+              "openalexCitedByCount": 138
             },
             {
               "openalexId": "W4295013819",
@@ -1447,13 +1447,13 @@
               "title": "Seeing the System from Above: The Use and Potential of Remote Sensing for Studying Ecosystem Dynamics",
               "year": 2022,
               "venue": "Ecosystems",
-              "openalexCitedByCount": 121
+              "openalexCitedByCount": 124
             }
           ],
           "keywords": [
             {
               "name": "urbanization",
-              "count": 52
+              "count": 54
             },
             {
               "name": "urban birds",
@@ -1465,11 +1465,11 @@
             },
             {
               "name": "urban green space",
-              "count": 18
+              "count": 19
             },
             {
               "name": "bird diversity",
-              "count": 16
+              "count": 17
             }
           ]
         },
@@ -1480,7 +1480,7 @@
           "path": [
             "Computer Science"
           ],
-          "citingWorks": 227,
+          "citingWorks": 229,
           "childrenOf": null,
           "share": 5.8,
           "examples": [
@@ -1490,7 +1490,7 @@
               "title": "The 30 m annual land cover dataset and its dynamics in China from 1990 to 2019",
               "year": 2021,
               "venue": "Earth system science data",
-              "openalexCitedByCount": 4367
+              "openalexCitedByCount": 4397
             },
             {
               "openalexId": "W1561797649",
@@ -1498,7 +1498,7 @@
               "title": "Robust Feature Matching for Remote Sensing Image Registration via Locally Linear Transforming",
               "year": 2015,
               "venue": "IEEE Transactions on Geoscience and Remote Sensing",
-              "openalexCitedByCount": 489
+              "openalexCitedByCount": 488
             },
             {
               "openalexId": "W4363652090",
@@ -1506,7 +1506,7 @@
               "title": "A first Chinese building height estimate at 10 m resolution (CNBH-10 m) using multi-source earth observations and machine learning",
               "year": 2023,
               "venue": "Remote Sensing of Environment",
-              "openalexCitedByCount": 369
+              "openalexCitedByCount": 372
             }
           ],
           "keywords": [
@@ -1528,7 +1528,7 @@
             },
             {
               "name": "urbanization",
-              "count": 11
+              "count": 12
             }
           ]
         },
@@ -1539,7 +1539,7 @@
           "path": [
             "Agricultural and Biological Sciences"
           ],
-          "citingWorks": 208,
+          "citingWorks": 213,
           "childrenOf": null,
           "share": 5.4,
           "examples": [
@@ -1549,7 +1549,7 @@
               "title": "The Impact of Population Growth on Natural Resources and Farmers’ Capacity to Adapt to Climate Change in Low-Income Countries",
               "year": 2021,
               "venue": "Earth Systems and Environment",
-              "openalexCitedByCount": 778
+              "openalexCitedByCount": 789
             },
             {
               "openalexId": "W3164105866",
@@ -1565,13 +1565,13 @@
               "title": "The effects of urbanization on pollinators and pollination: A meta‐analysis",
               "year": 2023,
               "venue": "Ecology Letters",
-              "openalexCitedByCount": 204
+              "openalexCitedByCount": 211
             }
           ],
           "keywords": [
             {
               "name": "urbanization",
-              "count": 65
+              "count": 67
             },
             {
               "name": "urban green space",
@@ -1579,7 +1579,7 @@
             },
             {
               "name": "urban-rural gradient",
-              "count": 15
+              "count": 16
             },
             {
               "name": "urban biodiversity",
@@ -1598,7 +1598,7 @@
           "path": [
             "Earth and Planetary Sciences"
           ],
-          "citingWorks": 172,
+          "citingWorks": 175,
           "childrenOf": null,
           "share": 4.4,
           "examples": [
@@ -1616,7 +1616,7 @@
               "title": "Support vector regression snow-depth retrieval algorithm using passive microwave remote sensing data",
               "year": 2018,
               "venue": "Remote Sensing of Environment",
-              "openalexCitedByCount": 154
+              "openalexCitedByCount": 155
             },
             {
               "openalexId": "W2973027498",
@@ -1624,7 +1624,7 @@
               "title": "Snow depth estimation and historical data reconstruction over China based on a random forest machine learning approach",
               "year": 2020,
               "venue": "The Cryosphere",
-              "openalexCitedByCount": 115
+              "openalexCitedByCount": 113
             }
           ],
           "keywords": [
@@ -1658,7 +1658,7 @@
             "Environmental Science",
             "Management, Monitoring, Policy and Law"
           ],
-          "citingWorks": 121,
+          "citingWorks": 123,
           "childrenOf": "fields/23",
           "share": 3.1,
           "examples": [
@@ -1668,7 +1668,7 @@
               "title": "Climate change increases global risk to urban forests",
               "year": 2022,
               "venue": "Nature Climate Change",
-              "openalexCitedByCount": 355
+              "openalexCitedByCount": 363
             },
             {
               "openalexId": "W4379208505",
@@ -1718,7 +1718,7 @@
             "Environmental Science",
             "Health, Toxicology and Mutagenesis"
           ],
-          "citingWorks": 116,
+          "citingWorks": 120,
           "childrenOf": "fields/23",
           "share": 3,
           "examples": [
@@ -1728,7 +1728,7 @@
               "title": "Economic valuation of temperature-related mortality attributed to urban heat islands in European cities",
               "year": 2023,
               "venue": "Nature Communications",
-              "openalexCitedByCount": 198
+              "openalexCitedByCount": 202
             },
             {
               "openalexId": "W4392505490",
@@ -1736,7 +1736,7 @@
               "title": "A systematic review of ambient heat and sleep in a warming climate",
               "year": 2024,
               "venue": "Sleep Medicine Reviews",
-              "openalexCitedByCount": 196
+              "openalexCitedByCount": 197
             },
             {
               "openalexId": "W4379930740",
@@ -1744,7 +1744,7 @@
               "title": "Urban heat island impacts on heat-related cardiovascular morbidity: A time series analysis of older adults in US metropolitan areas",
               "year": 2023,
               "venue": "Environment International",
-              "openalexCitedByCount": 165
+              "openalexCitedByCount": 167
             }
           ],
           "keywords": [
@@ -1777,7 +1777,7 @@
           "path": [
             "Economics, Econometrics and Finance"
           ],
-          "citingWorks": 110,
+          "citingWorks": 111,
           "childrenOf": null,
           "share": 2.8,
           "examples": [
@@ -1795,7 +1795,7 @@
               "title": "Emissions Trends and Drivers",
               "year": 2023,
               "venue": "Cambridge University Press eBooks",
-              "openalexCitedByCount": 406
+              "openalexCitedByCount": 376
             },
             {
               "openalexId": "W3100934073",
@@ -1803,7 +1803,7 @@
               "title": "Can the new energy demonstration city policy reduce environmental pollution? Evidence from a quasi-natural experiment in China",
               "year": 2020,
               "venue": "Journal of Cleaner Production",
-              "openalexCitedByCount": 283
+              "openalexCitedByCount": 282
             }
           ],
           "keywords": [
@@ -1836,9 +1836,9 @@
           "path": [
             "Engineering"
           ],
-          "citingWorks": 87,
+          "citingWorks": 90,
           "childrenOf": null,
-          "share": 2.2,
+          "share": 2.3,
           "examples": [
             {
               "openalexId": "W3186102868",
@@ -1846,7 +1846,7 @@
               "title": "Duplex metal co-doped carbon quantum dots-based drug delivery system with intelligent adjustable size as adjuvant for synergistic cancer therapy",
               "year": 2021,
               "venue": "Carbon",
-              "openalexCitedByCount": 137
+              "openalexCitedByCount": 138
             },
             {
               "openalexId": "W4402519448",
@@ -1862,7 +1862,7 @@
               "title": "Equality of access and resilience in urban population-facility networks",
               "year": 2022,
               "venue": "npj Urban Sustainability",
-              "openalexCitedByCount": 97
+              "openalexCitedByCount": 93
             }
           ],
           "keywords": [
@@ -1883,7 +1883,7 @@
               "count": 4
             },
             {
-              "name": "building energy consumption",
+              "name": "PM2.5",
               "count": 4
             }
           ]
@@ -1897,9 +1897,9 @@
             "Global and Planetary Change",
             "Impact of Light on Environment and Health"
           ],
-          "citingWorks": 79,
+          "citingWorks": 82,
           "childrenOf": "subfields/2306",
-          "share": 2,
+          "share": 2.1,
           "examples": [
             {
               "openalexId": "W3034880358",
@@ -1907,7 +1907,7 @@
               "title": "Mapping global urban boundaries from the global artificial impervious area (GAIA) data",
               "year": 2020,
               "venue": "Environmental Research Letters",
-              "openalexCitedByCount": 906
+              "openalexCitedByCount": 911
             },
             {
               "openalexId": "W4402066757",
@@ -1915,7 +1915,7 @@
               "title": "Advances on the Global Human Settlement Layer by joint assessment of Earth Observation and population survey data",
               "year": 2024,
               "venue": "International Journal of Digital Earth",
-              "openalexCitedByCount": 462
+              "openalexCitedByCount": 480
             },
             {
               "openalexId": "W4295350358",
@@ -1923,13 +1923,13 @@
               "title": "Projecting 1 km-grid population distributions from 2020 to 2100 globally under shared socioeconomic pathways",
               "year": 2022,
               "venue": "Scientific Data",
-              "openalexCitedByCount": 305
+              "openalexCitedByCount": 309
             }
           ],
           "keywords": [
             {
               "name": "nighttime lights",
-              "count": 39
+              "count": 40
             },
             {
               "name": "urbanization",
@@ -1941,11 +1941,11 @@
             },
             {
               "name": "artificial light at night",
-              "count": 13
+              "count": 14
             },
             {
               "name": "light pollution",
-              "count": 11
+              "count": 13
             }
           ]
         },
@@ -1956,9 +1956,9 @@
           "path": [
             "Other"
           ],
-          "citingWorks": 750,
+          "citingWorks": 756,
           "childrenOf": null,
-          "share": 19.3,
+          "share": 19.2,
           "examples": [
             {
               "openalexId": "W3190581971",
@@ -1966,7 +1966,7 @@
               "title": "Satellite imaging reveals increased proportion of population exposed to floods",
               "year": 2021,
               "venue": "Nature",
-              "openalexCitedByCount": 1875
+              "openalexCitedByCount": 1894
             },
             {
               "openalexId": "W3091948139",
@@ -1974,7 +1974,7 @@
               "title": "Flood susceptibility modelling using advanced ensemble machine learning models",
               "year": 2020,
               "venue": "Geoscience Frontiers",
-              "openalexCitedByCount": 653
+              "openalexCitedByCount": 645
             },
             {
               "openalexId": "W4387332415",
@@ -1982,7 +1982,7 @@
               "title": "Global evidence of rapid urban growth in flood zones since 1985",
               "year": 2023,
               "venue": "Nature",
-              "openalexCitedByCount": 586
+              "openalexCitedByCount": 595
             }
           ],
           "keywords": [
@@ -1995,11 +1995,11 @@
               "count": 43
             },
             {
-              "name": "land use change",
-              "count": 43
+              "name": "Shared Socioeconomic Pathways",
+              "count": 42
             },
             {
-              "name": "Shared Socioeconomic Pathways",
+              "name": "land use change",
               "count": 42
             },
             {
@@ -2020,46 +2020,46 @@
         {
           "id": "fields/23",
           "name": "Environmental Science",
-          "citingWorks": 2583,
+          "citingWorks": 2616,
           "topSubfields": [
             {
               "name": "Global and Planetary Change",
-              "citingWorks": 1261
+              "citingWorks": 1273
             },
             {
               "name": "Environmental Engineering",
-              "citingWorks": 617
+              "citingWorks": 624
             },
             {
               "name": "Ecology",
-              "citingWorks": 230
+              "citingWorks": 233
             },
             {
               "name": "Management, Monitoring, Policy and Law",
-              "citingWorks": 121
+              "citingWorks": 123
             },
             {
               "name": "Health, Toxicology and Mutagenesis",
-              "citingWorks": 116
+              "citingWorks": 120
             }
           ]
         },
         {
           "id": "fields/33",
           "name": "Social Sciences",
-          "citingWorks": 334,
+          "citingWorks": 344,
           "topSubfields": [
             {
               "name": "Urban Studies",
-              "citingWorks": 154
+              "citingWorks": 162
             },
             {
               "name": "Geography, Planning and Development",
-              "citingWorks": 83
+              "citingWorks": 84
             },
             {
               "name": "Sociology and Political Science",
-              "citingWorks": 39
+              "citingWorks": 40
             },
             {
               "name": "Transportation",
@@ -2074,11 +2074,11 @@
         {
           "id": "fields/17",
           "name": "Computer Science",
-          "citingWorks": 227,
+          "citingWorks": 229,
           "topSubfields": [
             {
               "name": "Computer Vision and Pattern Recognition",
-              "citingWorks": 183
+              "citingWorks": 185
             },
             {
               "name": "Artificial Intelligence",
@@ -2101,11 +2101,11 @@
         {
           "id": "fields/11",
           "name": "Agricultural and Biological Sciences",
-          "citingWorks": 208,
+          "citingWorks": 213,
           "topSubfields": [
             {
               "name": "Ecology, Evolution, Behavior and Systematics",
-              "citingWorks": 78
+              "citingWorks": 82
             },
             {
               "name": "Soil Science",
@@ -2128,15 +2128,15 @@
         {
           "id": "fields/19",
           "name": "Earth and Planetary Sciences",
-          "citingWorks": 172,
+          "citingWorks": 175,
           "topSubfields": [
             {
               "name": "Atmospheric Science",
-              "citingWorks": 110
+              "citingWorks": 112
             },
             {
               "name": "Earth-Surface Processes",
-              "citingWorks": 33
+              "citingWorks": 34
             },
             {
               "name": "Geophysics",
@@ -2155,11 +2155,11 @@
         {
           "id": "fields/20",
           "name": "Economics, Econometrics and Finance",
-          "citingWorks": 110,
+          "citingWorks": 111,
           "topSubfields": [
             {
               "name": "Economics and Econometrics",
-              "citingWorks": 104
+              "citingWorks": 105
             },
             {
               "name": "Finance",
@@ -2174,11 +2174,11 @@
         {
           "id": "fields/22",
           "name": "Engineering",
-          "citingWorks": 87,
+          "citingWorks": 90,
           "topSubfields": [
             {
               "name": "Building and Construction",
-              "citingWorks": 33
+              "citingWorks": 34
             },
             {
               "name": "Civil and Structural Engineering",
@@ -2186,11 +2186,11 @@
             },
             {
               "name": "Electrical and Electronic Engineering",
-              "citingWorks": 8
+              "citingWorks": 9
             },
             {
               "name": "Aerospace Engineering",
-              "citingWorks": 5
+              "citingWorks": 6
             },
             {
               "name": "Media Technology",
@@ -2359,6 +2359,12 @@
           ]
         },
         {
+          "id": "unclassified",
+          "name": "Unclassified",
+          "citingWorks": 4,
+          "topSubfields": []
+        },
+        {
           "id": "fields/29",
           "name": "Nursing",
           "citingWorks": 4,
@@ -2406,12 +2412,6 @@
               "citingWorks": 1
             }
           ]
-        },
-        {
-          "id": "unclassified",
-          "name": "Unclassified",
-          "citingWorks": 3,
-          "topSubfields": []
         },
         {
           "id": "fields/24",
@@ -2470,27 +2470,27 @@
         {
           "theme": "urban-futures",
           "field": "fields/23",
-          "citingWorks": 1985
+          "citingWorks": 2007
         },
         {
           "theme": "urban-futures",
           "field": "fields/20",
-          "citingWorks": 102
+          "citingWorks": 103
         },
         {
           "theme": "urban-futures",
           "field": "fields/33",
-          "citingWorks": 312
+          "citingWorks": 319
         },
         {
           "theme": "urban-futures",
           "field": "fields/11",
-          "citingWorks": 195
+          "citingWorks": 199
         },
         {
           "theme": "heat",
           "field": "fields/23",
-          "citingWorks": 440
+          "citingWorks": 450
         },
         {
           "theme": "urban-futures",
@@ -2505,7 +2505,7 @@
         {
           "theme": "urban-futures",
           "field": "fields/22",
-          "citingWorks": 44
+          "citingWorks": 46
         },
         {
           "theme": "urban-futures",
@@ -2515,7 +2515,7 @@
         {
           "theme": "urban-futures",
           "field": "fields/17",
-          "citingWorks": 114
+          "citingWorks": 115
         },
         {
           "theme": "urban-futures",
@@ -2555,7 +2555,7 @@
         {
           "theme": "heat",
           "field": "fields/22",
-          "citingWorks": 20
+          "citingWorks": 21
         },
         {
           "theme": "heat",
@@ -2575,7 +2575,7 @@
         {
           "theme": "heat",
           "field": "fields/11",
-          "citingWorks": 5
+          "citingWorks": 6
         },
         {
           "theme": "flood-coasts",
@@ -2600,7 +2600,7 @@
         {
           "theme": "flood-coasts",
           "field": "fields/17",
-          "citingWorks": 4
+          "citingWorks": 5
         },
         {
           "theme": "flood-coasts",
@@ -2610,12 +2610,12 @@
         {
           "theme": "scaling-form",
           "field": "fields/33",
-          "citingWorks": 7
+          "citingWorks": 10
         },
         {
           "theme": "scaling-form",
           "field": "fields/23",
-          "citingWorks": 10
+          "citingWorks": 11
         },
         {
           "theme": "scaling-form",
@@ -2650,7 +2650,7 @@
         {
           "theme": "flood-coasts",
           "field": "fields/19",
-          "citingWorks": 57
+          "citingWorks": 58
         },
         {
           "theme": "urban-futures",
@@ -2665,7 +2665,7 @@
         {
           "theme": "heat",
           "field": "fields/19",
-          "citingWorks": 78
+          "citingWorks": 80
         },
         {
           "theme": "heat",
@@ -2680,7 +2680,7 @@
         {
           "theme": "heat",
           "field": "unclassified",
-          "citingWorks": 1
+          "citingWorks": 2
         },
         {
           "theme": "heat",
@@ -2771,48 +2771,48 @@
       "institutionTypes": [
         {
           "type": "education",
-          "citingWorks": 3649,
-          "institutions": 2102
+          "citingWorks": 3694,
+          "institutions": 2126
         },
         {
           "type": "facility",
-          "citingWorks": 1145,
-          "institutions": 560
+          "citingWorks": 1167,
+          "institutions": 568
         },
         {
           "type": "government",
-          "citingWorks": 945,
-          "institutions": 229
+          "citingWorks": 917,
+          "institutions": 224
         },
         {
           "type": "nonprofit",
-          "citingWorks": 236,
-          "institutions": 131
+          "citingWorks": 239,
+          "institutions": 134
         },
         {
           "type": "no-affiliation",
-          "citingWorks": 129,
+          "citingWorks": 138,
           "institutions": 0
         },
         {
           "type": "other",
-          "citingWorks": 108,
-          "institutions": 54
+          "citingWorks": 110,
+          "institutions": 53
         },
         {
           "type": "company",
-          "citingWorks": 66,
-          "institutions": 67
+          "citingWorks": 71,
+          "institutions": 76
         },
         {
           "type": "archive",
-          "citingWorks": 51,
+          "citingWorks": 50,
           "institutions": 39
         },
         {
           "type": "healthcare",
-          "citingWorks": 30,
-          "institutions": 27
+          "citingWorks": 29,
+          "institutions": 28
         },
         {
           "type": "funder",
@@ -2826,35 +2826,35 @@
           "name": "Chinese Academy of Sciences",
           "type": "government",
           "country": "CN",
-          "citingWorks": 449
+          "citingWorks": 442
         },
         {
           "id": "I4210160793",
           "name": "Institute of Geographic Sciences and Natural Resources Research",
           "type": "facility",
           "country": "CN",
-          "citingWorks": 157
+          "citingWorks": 159
         },
         {
           "id": "I211433327",
           "name": "Ministry of Natural Resources",
           "type": "government",
           "country": "CN",
-          "citingWorks": 87
+          "citingWorks": 73
         },
         {
           "id": "I1294671590",
           "name": "Centre National de la Recherche Scientifique",
           "type": "government",
           "country": "FR",
-          "citingWorks": 68
+          "citingWorks": 69
         },
         {
           "id": "I4210144289",
           "name": "Research Center for Eco-Environmental Sciences",
           "type": "facility",
           "country": "CN",
-          "citingWorks": 48
+          "citingWorks": 49
         },
         {
           "id": "I4391768099",
@@ -2871,17 +2871,24 @@
           "citingWorks": 45
         },
         {
-          "id": "I142606810",
-          "name": "Pacific Northwest National Laboratory",
-          "type": "facility",
-          "country": "US",
-          "citingWorks": 34
-        },
-        {
           "id": "I4391767971",
           "name": "State Key Laboratory of Resources and Environmental Information System",
           "type": "facility",
           "country": "CN",
+          "citingWorks": 36
+        },
+        {
+          "id": "I4387153223",
+          "name": "State Key Laboratory of Urban and Regional Ecology",
+          "type": "facility",
+          "country": "CN",
+          "citingWorks": 36
+        },
+        {
+          "id": "I142606810",
+          "name": "Pacific Northwest National Laboratory",
+          "type": "facility",
+          "country": "US",
           "citingWorks": 33
         },
         {
@@ -2896,14 +2903,7 @@
           "name": "China Meteorological Administration",
           "type": "government",
           "country": "CN",
-          "citingWorks": 30
-        },
-        {
-          "id": "I4387153223",
-          "name": "State Key Laboratory of Urban and Regional Ecology",
-          "type": "facility",
-          "country": "CN",
-          "citingWorks": 29
+          "citingWorks": 28
         },
         {
           "id": "I4210141657",
@@ -2913,15 +2913,15 @@
           "citingWorks": 28
         },
         {
-          "id": "I204710742",
-          "name": "Ministry of Ecology and Environment",
-          "type": "government",
-          "country": "CN",
-          "citingWorks": 28
-        },
-        {
           "id": "I4210106526",
           "name": "Northwest Institute of Eco-Environment and Resources",
+          "type": "facility",
+          "country": "CN",
+          "citingWorks": 27
+        },
+        {
+          "id": "I4210166112",
+          "name": "State Key Laboratory of Remote Sensing Science",
           "type": "facility",
           "country": "CN",
           "citingWorks": 27
@@ -2930,699 +2930,711 @@
       "countries": [
         {
           "code": "CN",
-          "citingWorks": 2000,
-          "expected": 372.82,
+          "citingWorks": 2015,
+          "expected": 375.82,
           "ratio": 5.36
         },
         {
           "code": "US",
-          "citingWorks": 615,
-          "expected": 338.85,
-          "ratio": 1.81
+          "citingWorks": 637,
+          "expected": 349.48,
+          "ratio": 1.82
         },
         {
           "code": "DE",
-          "citingWorks": 253,
-          "expected": 90.3,
-          "ratio": 2.8
+          "citingWorks": 255,
+          "expected": 91.58,
+          "ratio": 2.78
         },
         {
           "code": "GB",
-          "citingWorks": 242,
-          "expected": 106.26,
-          "ratio": 2.28
+          "citingWorks": 247,
+          "expected": 106.2,
+          "ratio": 2.33
         },
         {
           "code": "IN",
-          "citingWorks": 185,
-          "expected": 112.03,
-          "ratio": 1.65
+          "citingWorks": 194,
+          "expected": 113.18,
+          "ratio": 1.71
         },
         {
           "code": "AU",
-          "citingWorks": 157,
-          "expected": 67.16,
-          "ratio": 2.34
+          "citingWorks": 161,
+          "expected": 68.01,
+          "ratio": 2.37
         },
         {
           "code": "HK",
-          "citingWorks": 156,
-          "expected": 14.14,
-          "ratio": 11.04
-        },
-        {
-          "code": "CA",
-          "citingWorks": 127,
-          "expected": 70.18,
-          "ratio": 1.81
+          "citingWorks": 158,
+          "expected": 14.21,
+          "ratio": 11.12
         },
         {
           "code": "FR",
-          "citingWorks": 125,
-          "expected": 91.46,
-          "ratio": 1.37
+          "citingWorks": 138,
+          "expected": 93.88,
+          "ratio": 1.47
+        },
+        {
+          "code": "CA",
+          "citingWorks": 133,
+          "expected": 71.46,
+          "ratio": 1.86
         },
         {
           "code": "BR",
-          "citingWorks": 121,
-          "expected": 113.54,
-          "ratio": 1.07
-        },
-        {
-          "code": "IT",
-          "citingWorks": 105,
-          "expected": 57.12,
-          "ratio": 1.84
-        },
-        {
-          "code": "NL",
-          "citingWorks": 104,
-          "expected": 36.59,
-          "ratio": 2.84
+          "citingWorks": 122,
+          "expected": 114.86,
+          "ratio": 1.06
         },
         {
           "code": "ES",
-          "citingWorks": 102,
-          "expected": 61.89,
-          "ratio": 1.65
+          "citingWorks": 108,
+          "expected": 62.76,
+          "ratio": 1.72
+        },
+        {
+          "code": "NL",
+          "citingWorks": 108,
+          "expected": 37.65,
+          "ratio": 2.87
+        },
+        {
+          "code": "IT",
+          "citingWorks": 107,
+          "expected": 58.54,
+          "ratio": 1.83
         },
         {
           "code": "JP",
-          "citingWorks": 83,
-          "expected": 61.77,
-          "ratio": 1.34
+          "citingWorks": 86,
+          "expected": 62.52,
+          "ratio": 1.38
         },
         {
           "code": "CH",
-          "citingWorks": 69,
-          "expected": 28.96,
-          "ratio": 2.38
+          "citingWorks": 72,
+          "expected": 29.4,
+          "ratio": 2.45
         },
         {
           "code": "IR",
-          "citingWorks": 67,
-          "expected": 41.39,
-          "ratio": 1.62
+          "citingWorks": 71,
+          "expected": 42.02,
+          "ratio": 1.69
         },
         {
           "code": "SG",
-          "citingWorks": 57,
-          "expected": 10.08,
-          "ratio": 5.66
+          "citingWorks": 58,
+          "expected": 10.16,
+          "ratio": 5.71
         },
         {
           "code": "KR",
-          "citingWorks": 56,
-          "expected": 43.41,
-          "ratio": 1.29
-        },
-        {
-          "code": "BE",
-          "citingWorks": 51,
-          "expected": 21.17,
-          "ratio": 2.41
+          "citingWorks": 58,
+          "expected": 46.57,
+          "ratio": 1.25
         },
         {
           "code": "TR",
-          "citingWorks": 50,
-          "expected": 32.5,
-          "ratio": 1.54
+          "citingWorks": 55,
+          "expected": 33.63,
+          "ratio": 1.64
+        },
+        {
+          "code": "BE",
+          "citingWorks": 53,
+          "expected": 22.2,
+          "ratio": 2.39
+        },
+        {
+          "code": "SE",
+          "citingWorks": 49,
+          "expected": 31.19,
+          "ratio": 1.57
         },
         {
           "code": "AT",
           "citingWorks": 49,
-          "expected": 15.73,
-          "ratio": 3.12
-        },
-        {
-          "code": "SE",
-          "citingWorks": 48,
-          "expected": 30.68,
-          "ratio": 1.56
+          "expected": 15.98,
+          "ratio": 3.07
         },
         {
           "code": "PL",
-          "citingWorks": 43,
-          "expected": 30.77,
-          "ratio": 1.4
+          "citingWorks": 45,
+          "expected": 31.63,
+          "ratio": 1.42
         },
         {
           "code": "ID",
-          "citingWorks": 43,
-          "expected": 116.9,
+          "citingWorks": 44,
+          "expected": 119.41,
           "ratio": 0.37
         },
         {
           "code": "MX",
-          "citingWorks": 41,
-          "expected": 24.25,
-          "ratio": 1.69
+          "citingWorks": 43,
+          "expected": 24.53,
+          "ratio": 1.75
         },
         {
           "code": "ZA",
           "citingWorks": 40,
-          "expected": 24.18,
-          "ratio": 1.65
+          "expected": 24.43,
+          "ratio": 1.64
         },
         {
           "code": "NG",
           "citingWorks": 39,
-          "expected": 22.73,
-          "ratio": 1.72
+          "expected": 23.31,
+          "ratio": 1.67
+        },
+        {
+          "code": "FI",
+          "citingWorks": 35,
+          "expected": 16.64,
+          "ratio": 2.1
         },
         {
           "code": "DK",
           "citingWorks": 35,
-          "expected": 21.32,
-          "ratio": 1.64
+          "expected": 21.65,
+          "ratio": 1.62
+        },
+        {
+          "code": "MY",
+          "citingWorks": 35,
+          "expected": 25.4,
+          "ratio": 1.38
         },
         {
           "code": "PT",
           "citingWorks": 34,
-          "expected": 20.81,
-          "ratio": 1.63
-        },
-        {
-          "code": "FI",
-          "citingWorks": 34,
-          "expected": 16.14,
-          "ratio": 2.11
-        },
-        {
-          "code": "MY",
-          "citingWorks": 34,
-          "expected": 24.99,
-          "ratio": 1.36
+          "expected": 21.19,
+          "ratio": 1.6
         },
         {
           "code": "NO",
-          "citingWorks": 31,
-          "expected": 21.1,
-          "ratio": 1.47
-        },
-        {
-          "code": "SA",
-          "citingWorks": 29,
-          "expected": 18.65,
-          "ratio": 1.56
+          "citingWorks": 34,
+          "expected": 21.4,
+          "ratio": 1.59
         },
         {
           "code": "BD",
-          "citingWorks": 28,
-          "expected": 10.23,
-          "ratio": 2.74
+          "citingWorks": 31,
+          "expected": 10.38,
+          "ratio": 2.99
+        },
+        {
+          "code": "SA",
+          "citingWorks": 30,
+          "expected": 18.89,
+          "ratio": 1.59
         },
         {
           "code": "CL",
           "citingWorks": 28,
-          "expected": 10.9,
-          "ratio": 2.57
+          "expected": 11.09,
+          "ratio": 2.53
         },
         {
           "code": "CO",
-          "citingWorks": 24,
-          "expected": 18.77,
-          "ratio": 1.28
+          "citingWorks": 25,
+          "expected": 18.99,
+          "ratio": 1.32
+        },
+        {
+          "code": "AR",
+          "citingWorks": 25,
+          "expected": 14.16,
+          "ratio": 1.77
         },
         {
           "code": "CZ",
           "citingWorks": 24,
-          "expected": 19.43,
-          "ratio": 1.24
-        },
-        {
-          "code": "AR",
-          "citingWorks": 24,
-          "expected": 13.97,
-          "ratio": 1.72
+          "expected": 19.75,
+          "ratio": 1.22
         },
         {
           "code": "PK",
-          "citingWorks": 23,
-          "expected": 16.06,
-          "ratio": 1.43
+          "citingWorks": 24,
+          "expected": 16.27,
+          "ratio": 1.47
         },
         {
           "code": "ET",
           "citingWorks": 22,
-          "expected": 6.42,
-          "ratio": 3.43
+          "expected": 6.39,
+          "ratio": 3.44
+        },
+        {
+          "code": "GR",
+          "citingWorks": 21,
+          "expected": 14.09,
+          "ratio": 1.49
+        },
+        {
+          "code": "RU",
+          "citingWorks": 20,
+          "expected": 56.82,
+          "ratio": 0.35
         },
         {
           "code": "TH",
           "citingWorks": 20,
-          "expected": 13.72,
-          "ratio": 1.46
-        },
-        {
-          "code": "GR",
-          "citingWorks": 20,
-          "expected": 13.89,
-          "ratio": 1.44
-        },
-        {
-          "code": "RU",
-          "citingWorks": 19,
-          "expected": 54.93,
-          "ratio": 0.35
+          "expected": 13.82,
+          "ratio": 1.45
         },
         {
           "code": "EG",
           "citingWorks": 19,
-          "expected": 16.63,
-          "ratio": 1.14
+          "expected": 16.97,
+          "ratio": 1.12
         },
         {
           "code": "EC",
+          "citingWorks": 19,
+          "expected": 8.5,
+          "ratio": 2.24
+        },
+        {
+          "code": "GH",
           "citingWorks": 18,
-          "expected": 8.39,
-          "ratio": 2.15
+          "expected": 4.43,
+          "ratio": 4.07
         },
         {
           "code": "NZ",
           "citingWorks": 17,
-          "expected": 11.98,
-          "ratio": 1.42
-        },
-        {
-          "code": "GH",
-          "citingWorks": 17,
-          "expected": 4.34,
-          "ratio": 3.91
+          "expected": 12.05,
+          "ratio": 1.41
         },
         {
           "code": "HU",
           "citingWorks": 17,
-          "expected": 7.31,
-          "ratio": 2.32
+          "expected": 7.52,
+          "ratio": 2.26
         },
         {
           "code": "MO",
           "citingWorks": 16,
-          "expected": 1.56,
-          "ratio": 10.28
+          "expected": 1.59,
+          "ratio": 10.09
+        },
+        {
+          "code": "KE",
+          "citingWorks": 14,
+          "expected": 6.81,
+          "ratio": 2.06
         },
         {
           "code": "TW",
           "citingWorks": 13,
-          "expected": 15.78,
-          "ratio": 0.82
+          "expected": 16.02,
+          "ratio": 0.81
         },
         {
           "code": "VN",
           "citingWorks": 12,
-          "expected": 10.23,
-          "ratio": 1.17
+          "expected": 10.4,
+          "ratio": 1.15
         },
         {
           "code": "RO",
           "citingWorks": 12,
-          "expected": 9.01,
-          "ratio": 1.33
+          "expected": 9.56,
+          "ratio": 1.26
         },
         {
           "code": "IQ",
           "citingWorks": 11,
-          "expected": 10.43,
-          "ratio": 1.05
-        },
-        {
-          "code": "KE",
-          "citingWorks": 11,
-          "expected": 6.63,
-          "ratio": 1.66
+          "expected": 10.65,
+          "ratio": 1.03
         },
         {
           "code": "CY",
-          "citingWorks": 10,
-          "expected": 2.61,
-          "ratio": 3.84
+          "citingWorks": 11,
+          "expected": 2.65,
+          "ratio": 4.16
         },
         {
           "code": "IL",
           "citingWorks": 10,
-          "expected": 8.06,
-          "ratio": 1.24
-        },
-        {
-          "code": "AE",
-          "citingWorks": 9,
-          "expected": 5.21,
-          "ratio": 1.73
+          "expected": 8.14,
+          "ratio": 1.23
         },
         {
           "code": "IE",
           "citingWorks": 9,
-          "expected": 7.3,
-          "ratio": 1.23
+          "expected": 7.41,
+          "ratio": 1.21
+        },
+        {
+          "code": "MA",
+          "citingWorks": 9,
+          "expected": 6.85,
+          "ratio": 1.31
+        },
+        {
+          "code": "AE",
+          "citingWorks": 8,
+          "expected": 5.27,
+          "ratio": 1.52
         },
         {
           "code": "SI",
           "citingWorks": 8,
-          "expected": 4.49,
-          "ratio": 1.78
-        },
-        {
-          "code": "MA",
-          "citingWorks": 8,
-          "expected": 6.7,
-          "ratio": 1.19
+          "expected": 4.51,
+          "ratio": 1.77
         },
         {
           "code": "SK",
           "citingWorks": 7,
-          "expected": 4.49,
-          "ratio": 1.56
+          "expected": 4.72,
+          "ratio": 1.48
         },
         {
           "code": "DZ",
           "citingWorks": 7,
-          "expected": 7.62,
-          "ratio": 0.92
+          "expected": 7.85,
+          "ratio": 0.89
         },
         {
           "code": "KZ",
           "citingWorks": 7,
-          "expected": 4.35,
-          "ratio": 1.61
-        },
-        {
-          "code": "PH",
-          "citingWorks": 7,
-          "expected": 6.15,
-          "ratio": 1.14
+          "expected": 4.38,
+          "ratio": 1.6
         },
         {
           "code": "PE",
           "citingWorks": 7,
-          "expected": 10.25,
+          "expected": 10.35,
           "ratio": 0.68
         },
         {
           "code": "LT",
           "citingWorks": 6,
-          "expected": 2.63,
-          "ratio": 2.28
+          "expected": 2.69,
+          "ratio": 2.23
+        },
+        {
+          "code": "PH",
+          "citingWorks": 6,
+          "expected": 6.08,
+          "ratio": 0.99
+        },
+        {
+          "code": "LU",
+          "citingWorks": 6,
+          "expected": 1.68,
+          "ratio": 3.57
         },
         {
           "code": "UY",
           "citingWorks": 6,
-          "expected": 1.64,
-          "ratio": 3.67
+          "expected": 1.68,
+          "ratio": 3.57
         },
         {
           "code": "CI",
           "citingWorks": 5,
-          "expected": 1.65,
-          "ratio": 3.03
+          "expected": 1.66,
+          "ratio": 3.01
         },
         {
           "code": "UA",
           "citingWorks": 5,
-          "expected": 21.62,
+          "expected": 22.18,
           "ratio": 0.23
+        },
+        {
+          "code": "LB",
+          "citingWorks": 5,
+          "expected": 1.92,
+          "ratio": 2.6
         },
         {
           "code": "BF",
           "citingWorks": 5,
           "expected": 0.83,
-          "ratio": 6.06
+          "ratio": 6.04
         },
         {
           "code": "PR",
           "citingWorks": 5,
-          "expected": 1.1,
-          "ratio": 4.53
-        },
-        {
-          "code": "LU",
-          "citingWorks": 5,
-          "expected": 1.64,
-          "ratio": 3.05
+          "expected": 1.12,
+          "ratio": 4.46
         },
         {
           "code": "EE",
           "citingWorks": 5,
-          "expected": 2.98,
-          "ratio": 1.68
+          "expected": 3.04,
+          "ratio": 1.65
         },
         {
           "code": "BG",
           "citingWorks": 4,
-          "expected": 3.23,
-          "ratio": 1.24
+          "expected": 3.38,
+          "ratio": 1.18
         },
         {
           "code": "JO",
           "citingWorks": 4,
-          "expected": 2.65,
-          "ratio": 1.51
-        },
-        {
-          "code": "LB",
-          "citingWorks": 4,
-          "expected": 1.88,
-          "ratio": 2.13
+          "expected": 2.69,
+          "ratio": 1.49
         },
         {
           "code": "TZ",
           "citingWorks": 4,
-          "expected": 2.9,
-          "ratio": 1.38
+          "expected": 2.92,
+          "ratio": 1.37
         },
         {
           "code": "QA",
           "citingWorks": 4,
-          "expected": 2.31,
-          "ratio": 1.73
+          "expected": 2.28,
+          "ratio": 1.75
         },
         {
           "code": "MN",
           "citingWorks": 4,
-          "expected": 0.94,
-          "ratio": 4.27
+          "expected": 0.95,
+          "ratio": 4.23
+        },
+        {
+          "code": "UG",
+          "citingWorks": 4,
+          "expected": 1.99,
+          "ratio": 2.01
+        },
+        {
+          "code": "GF",
+          "citingWorks": 3,
+          "expected": 0.31,
+          "ratio": 9.7
         },
         {
           "code": "RS",
           "citingWorks": 3,
-          "expected": 5.67,
-          "ratio": 0.53
+          "expected": 5.74,
+          "ratio": 0.52
         },
         {
           "code": "BW",
           "citingWorks": 3,
           "expected": 0.78,
-          "ratio": 3.83
+          "ratio": 3.86
         },
         {
-          "code": "UG",
+          "code": "LK",
           "citingWorks": 3,
-          "expected": 2.05,
-          "ratio": 1.47
+          "expected": 3.81,
+          "ratio": 0.79
         },
         {
-          "code": "BO",
+          "code": "UZ",
           "citingWorks": 3,
-          "expected": 1.16,
-          "ratio": 2.58
+          "expected": 6.84,
+          "ratio": 0.44
+        },
+        {
+          "code": "RE",
+          "citingWorks": 2,
+          "expected": 0.99,
+          "ratio": 2.02
+        },
+        {
+          "code": "GP",
+          "citingWorks": 2,
+          "expected": 0.64,
+          "ratio": 3.12
         },
         {
           "code": "YE",
           "citingWorks": 2,
-          "expected": 0.58,
-          "ratio": 3.46
+          "expected": 0.6,
+          "ratio": 3.31
         },
         {
           "code": "SY",
           "citingWorks": 2,
-          "expected": 0.48,
-          "ratio": 4.19
+          "expected": 0.49,
+          "ratio": 4.11
         },
         {
           "code": "AL",
           "citingWorks": 2,
-          "expected": 0.7,
-          "ratio": 2.85
+          "expected": 0.73,
+          "ratio": 2.75
         },
         {
           "code": "TN",
           "citingWorks": 2,
-          "expected": 4.84,
+          "expected": 4.87,
           "ratio": 0.41
+        },
+        {
+          "code": "SO",
+          "citingWorks": 2,
+          "expected": 0.15,
+          "ratio": 13.2
         },
         {
           "code": "CU",
           "citingWorks": 2,
-          "expected": 2.09,
-          "ratio": 0.95
+          "expected": 2.05,
+          "ratio": 0.98
         },
         {
           "code": "VE",
           "citingWorks": 2,
-          "expected": 1.95,
-          "ratio": 1.03
-        },
-        {
-          "code": "UZ",
-          "citingWorks": 2,
-          "expected": 6.54,
-          "ratio": 0.31
+          "expected": 2.01,
+          "ratio": 0.99
         },
         {
           "code": "TT",
           "citingWorks": 2,
           "expected": 0.43,
-          "ratio": 4.64
+          "ratio": 4.7
         },
         {
           "code": "CR",
           "citingWorks": 2,
-          "expected": 2.28,
-          "ratio": 0.88
+          "expected": 2.3,
+          "ratio": 0.87
+        },
+        {
+          "code": "BO",
+          "citingWorks": 2,
+          "expected": 1.1,
+          "ratio": 1.82
         },
         {
           "code": "PA",
           "citingWorks": 2,
-          "expected": 1.62,
-          "ratio": 1.24
+          "expected": 1.67,
+          "ratio": 1.19
         },
         {
-          "code": "GF",
+          "code": "SV",
           "citingWorks": 2,
-          "expected": 0.27,
-          "ratio": 7.47
+          "expected": 0.36,
+          "ratio": 5.57
         },
         {
-          "code": "LK",
+          "code": "SN",
           "citingWorks": 2,
-          "expected": 3.54,
-          "ratio": 0.57
-        },
-        {
-          "code": "MW",
-          "citingWorks": 2,
-          "expected": 0.54,
-          "ratio": 3.7
+          "expected": 1.83,
+          "ratio": 1.09
         },
         {
           "code": "NC",
           "citingWorks": 1,
-          "expected": 0.71,
-          "ratio": 1.41
-        },
-        {
-          "code": "RE",
-          "citingWorks": 1,
-          "expected": 0.92,
-          "ratio": 1.09
+          "expected": 0.72,
+          "ratio": 1.38
         },
         {
           "code": "LA",
           "citingWorks": 1,
-          "expected": 0.3,
-          "ratio": 3.31
+          "expected": 0.29,
+          "ratio": 3.48
         },
         {
           "code": "KH",
           "citingWorks": 1,
-          "expected": 0.39,
-          "ratio": 2.56
-        },
-        {
-          "code": "ML",
-          "citingWorks": 1,
-          "expected": 0.27,
-          "ratio": 3.66
+          "expected": 0.38,
+          "ratio": 2.61
         },
         {
           "code": "AF",
           "citingWorks": 1,
           "expected": 0.43,
-          "ratio": 2.32
+          "ratio": 2.31
+        },
+        {
+          "code": "ML",
+          "citingWorks": 1,
+          "expected": 0.24,
+          "ratio": 4.21
         },
         {
           "code": "FJ",
           "citingWorks": 1,
-          "expected": 0.45,
-          "ratio": 2.21
+          "expected": 0.46,
+          "ratio": 2.18
         },
         {
           "code": "KG",
           "citingWorks": 1,
           "expected": 0.65,
-          "ratio": 1.55
+          "ratio": 1.53
+        },
+        {
+          "code": "TM",
+          "citingWorks": 1,
+          "expected": 0.02,
+          "ratio": 41.47
         },
         {
           "code": "LR",
           "citingWorks": 1,
           "expected": 0.07,
-          "ratio": 14.57
+          "ratio": 14.3
         },
         {
-          "code": "SO",
+          "code": "SL",
           "citingWorks": 1,
-          "expected": 0.14,
-          "ratio": 7.02
+          "expected": 0.18,
+          "ratio": 5.71
         },
         {
           "code": "BZ",
           "citingWorks": 1,
           "expected": 0.05,
-          "ratio": 18.69
+          "ratio": 19.08
         },
         {
           "code": "BJ",
           "citingWorks": 1,
-          "expected": 1.29,
-          "ratio": 0.77
+          "expected": 1.2,
+          "ratio": 0.83
         },
         {
           "code": "ZW",
           "citingWorks": 1,
-          "expected": 1.18,
-          "ratio": 0.84
+          "expected": 1.21,
+          "ratio": 0.83
         },
         {
           "code": "RW",
           "citingWorks": 1,
-          "expected": 0.73,
-          "ratio": 1.37
+          "expected": 0.74,
+          "ratio": 1.36
         },
         {
           "code": "AO",
           "citingWorks": 1,
-          "expected": 0.19,
-          "ratio": 5.37
+          "expected": 0.18,
+          "ratio": 5.52
         },
         {
           "code": "CD",
           "citingWorks": 1,
-          "expected": 1.04,
-          "ratio": 0.96
+          "expected": 1.06,
+          "ratio": 0.94
         },
         {
           "code": "AM",
           "citingWorks": 1,
-          "expected": 0.67,
-          "ratio": 1.5
-        },
-        {
-          "code": "GP",
-          "citingWorks": 1,
-          "expected": 0.45,
-          "ratio": 2.23
+          "expected": 0.68,
+          "ratio": 1.48
         },
         {
           "code": "DO",
           "citingWorks": 1,
-          "expected": 0.23,
-          "ratio": 4.44
-        },
-        {
-          "code": "SV",
-          "citingWorks": 1,
-          "expected": 0.35,
-          "ratio": 2.88
+          "expected": 0.22,
+          "ratio": 4.54
         },
         {
           "code": "GT",
@@ -3634,55 +3646,61 @@
           "code": "HT",
           "citingWorks": 1,
           "expected": 0.08,
-          "ratio": 12.24
+          "ratio": 12.42
         },
         {
           "code": "NI",
           "citingWorks": 1,
-          "expected": 0.43,
-          "ratio": 2.32
+          "expected": 0.39,
+          "ratio": 2.59
+        },
+        {
+          "code": "PY",
+          "citingWorks": 1,
+          "expected": 0.5,
+          "ratio": 1.99
         },
         {
           "code": "KW",
           "citingWorks": 1,
-          "expected": 1.28,
-          "ratio": 0.78
+          "expected": 1.3,
+          "ratio": 0.77
         },
         {
           "code": "PS",
           "citingWorks": 1,
-          "expected": 0.71,
-          "ratio": 1.41
+          "expected": 0.74,
+          "ratio": 1.36
         },
         {
           "code": "IS",
           "citingWorks": 1,
-          "expected": 1.37,
-          "ratio": 0.73
+          "expected": 1.4,
+          "ratio": 0.71
         },
         {
           "code": "CM",
           "citingWorks": 1,
-          "expected": 2.48,
-          "ratio": 0.4
+          "expected": 2.43,
+          "ratio": 0.41
         },
         {
           "code": "LV",
           "citingWorks": 1,
-          "expected": 1.55,
-          "ratio": 0.64
+          "expected": 1.61,
+          "ratio": 0.62
         },
         {
           "code": "MZ",
           "citingWorks": 1,
-          "expected": 0.61,
-          "ratio": 1.63
+          "expected": 0.62,
+          "ratio": 1.62
         },
         {
-          "code": "SN",
+          "code": "MW",
           "citingWorks": 1,
-          "expected": 1.24,
-          "ratio": 0.81
+          "expected": 0.53,
+          "ratio": 1.88
         }
       ],
       "topCitingWorks": [
@@ -3693,7 +3711,7 @@
           "year": 2021,
           "venue": "Earth system science data",
           "type": "article",
-          "openalexCitedByCount": 4367,
+          "openalexCitedByCount": 4397,
           "field": "Computer Science",
           "subfield": "Computer Vision and Pattern Recognition",
           "topic": "Remote-Sensing Image Classification",
@@ -3708,7 +3726,7 @@
           "year": 2021,
           "venue": "Nature",
           "type": "article",
-          "openalexCitedByCount": 1875,
+          "openalexCitedByCount": 1894,
           "field": "Environmental Science",
           "subfield": "Global and Planetary Change",
           "topic": "Flood Risk Assessment and Management",
@@ -3723,7 +3741,7 @@
           "year": 2022,
           "venue": "Proceedings of the National Academy of Sciences",
           "type": "article",
-          "openalexCitedByCount": 1043,
+          "openalexCitedByCount": 1052,
           "field": "Environmental Science",
           "subfield": "Global and Planetary Change",
           "topic": "Land Use and Ecosystem Services",
@@ -3738,12 +3756,27 @@
           "year": 2020,
           "venue": "Environmental Research Letters",
           "type": "article",
-          "openalexCitedByCount": 906,
+          "openalexCitedByCount": 911,
           "field": "Environmental Science",
           "subfield": "Global and Planetary Change",
           "topic": "Impact of Light on Environment and Health",
           "builds_on": [
             "Nat Sustain 2020 · urban growth & biodiversity"
+          ]
+        },
+        {
+          "openalexId": "W3136990166",
+          "doi": "10.1007/s41748-021-00209-6",
+          "title": "The Impact of Population Growth on Natural Resources and Farmers’ Capacity to Adapt to Climate Change in Low-Income Countries",
+          "year": 2021,
+          "venue": "Earth Systems and Environment",
+          "type": "review",
+          "openalexCitedByCount": 789,
+          "field": "Agricultural and Biological Sciences",
+          "subfield": "Agronomy and Crop Science",
+          "topic": "Climate change impacts on agriculture",
+          "builds_on": [
+            "Nat Commun 2020 · SSP urban land projections"
           ]
         },
         {
@@ -3762,28 +3795,13 @@
           ]
         },
         {
-          "openalexId": "W3136990166",
-          "doi": "10.1007/s41748-021-00209-6",
-          "title": "The Impact of Population Growth on Natural Resources and Farmers’ Capacity to Adapt to Climate Change in Low-Income Countries",
-          "year": 2021,
-          "venue": "Earth Systems and Environment",
-          "type": "review",
-          "openalexCitedByCount": 778,
-          "field": "Agricultural and Biological Sciences",
-          "subfield": "Agronomy and Crop Science",
-          "topic": "Climate change impacts on agriculture",
-          "builds_on": [
-            "Nat Commun 2020 · SSP urban land projections"
-          ]
-        },
-        {
           "openalexId": "W4318685275",
           "doi": "10.1016/s0140-6736(22)02585-5",
           "title": "Cooling cities through urban green infrastructure: a health impact assessment of European cities",
           "year": 2023,
           "venue": "The Lancet",
           "type": "article",
-          "openalexCitedByCount": 696,
+          "openalexCitedByCount": 706,
           "field": "Environmental Science",
           "subfield": "Environmental Engineering",
           "topic": "Urban Heat Island Mitigation",
@@ -3798,7 +3816,7 @@
           "year": 2022,
           "venue": "Nature Communications",
           "type": "article",
-          "openalexCitedByCount": 691,
+          "openalexCitedByCount": 694,
           "field": "Environmental Science",
           "subfield": "Global and Planetary Change",
           "topic": "Land Use and Ecosystem Services",
@@ -3813,7 +3831,7 @@
           "year": 2020,
           "venue": "Geoscience Frontiers",
           "type": "article",
-          "openalexCitedByCount": 653,
+          "openalexCitedByCount": 645,
           "field": "Environmental Science",
           "subfield": "Global and Planetary Change",
           "topic": "Flood Risk Assessment and Management",
@@ -3828,7 +3846,7 @@
           "year": 2023,
           "venue": "Nature",
           "type": "article",
-          "openalexCitedByCount": 586,
+          "openalexCitedByCount": 595,
           "field": "Environmental Science",
           "subfield": "Global and Planetary Change",
           "topic": "Flood Risk Assessment and Management",
@@ -3845,25 +3863,25 @@
           "2015": 16,
           "2016": 13,
           "2017": 15,
-          "2018": 16,
-          "2019": 21,
-          "2020": 92,
-          "2021": 272,
+          "2018": 17,
+          "2019": 22,
+          "2020": 93,
+          "2021": 274,
           "2022": 375,
-          "2023": 462,
-          "2024": 499,
-          "2025": 557,
-          "2026": 559
+          "2023": 463,
+          "2024": 504,
+          "2025": 563,
+          "2026": 578
         },
         "heat": {
           "2019": 8,
-          "2020": 23,
+          "2020": 24,
           "2021": 39,
-          "2022": 47,
+          "2022": 48,
           "2023": 49,
           "2024": 56,
           "2025": 65,
-          "2026": 70
+          "2026": 79
         },
         "flood-coasts": {
           "2015": 1,
@@ -3873,10 +3891,10 @@
           "2020": 9,
           "2021": 15,
           "2022": 16,
-          "2023": 23,
+          "2023": 24,
           "2024": 33,
-          "2025": 71,
-          "2026": 86
+          "2025": 70,
+          "2026": 88
         },
         "scaling-form": {
           "2014": 3,
@@ -3891,7 +3909,7 @@
           "2023": 15,
           "2024": 13,
           "2025": 12,
-          "2026": 12
+          "2026": 13
         }
       },
       "growthDatesDropped": 1
@@ -3902,20 +3920,20 @@
         "papers": 17,
         "leadPapers": 17,
         "coauthorPapers": 0,
-        "openalexCitedByCountSum": 1860,
-        "citingLinksFetched": 1821,
+        "openalexCitedByCountSum": 1877,
+        "citingLinksFetched": 1840,
         "selfCitationsRemoved": 115,
         "selfCitationsRemovedBy": {
           "author-id": 100,
           "orcid": 8,
           "name": 7
         },
-        "citingLinksNonSelf": 1706,
-        "uniqueCitingWorks": 1639,
-        "citingWorksOutsideOwnField": 493,
-        "citingWorksOutsideOwnTopics": 485,
+        "citingLinksNonSelf": 1725,
+        "uniqueCitingWorks": 1658,
+        "citingWorksOutsideOwnField": 499,
+        "citingWorksOutsideOwnTopics": 493,
         "fieldsCount": 18,
-        "countriesCount": 100,
+        "countriesCount": 105,
         "leadCitingShare": 100
       },
       "adaptive": [
@@ -3928,9 +3946,9 @@
             "Global and Planetary Change",
             "Land Use and Ecosystem Services"
           ],
-          "citingWorks": 459,
+          "citingWorks": 463,
           "childrenOf": "subfields/2306",
-          "share": 28,
+          "share": 27.9,
           "examples": [
             {
               "openalexId": "W4220718869",
@@ -3938,7 +3956,7 @@
               "title": "Biodiversity impacts and conservation implications of urban land expansion projected to 2050",
               "year": 2022,
               "venue": "Proceedings of the National Academy of Sciences",
-              "openalexCitedByCount": 1043
+              "openalexCitedByCount": 1052
             },
             {
               "openalexId": "W4220816157",
@@ -3946,7 +3964,7 @@
               "title": "Spatiotemporal Change Analysis and Prediction of Future Land Use and Land Cover Changes Using QGIS MOLUSCE Plugin and Remote Sensing Big Data: A Case Study of Linyi, China",
               "year": 2022,
               "venue": "Land",
-              "openalexCitedByCount": 293
+              "openalexCitedByCount": 298
             },
             {
               "openalexId": "W4225134151",
@@ -3964,7 +3982,7 @@
             },
             {
               "name": "land use change",
-              "count": 117
+              "count": 118
             },
             {
               "name": "urban expansion",
@@ -3990,7 +4008,7 @@
           ],
           "citingWorks": 299,
           "childrenOf": "fields/23",
-          "share": 18.2,
+          "share": 18,
           "examples": [
             {
               "openalexId": "W4318685275",
@@ -3998,7 +4016,7 @@
               "title": "Cooling cities through urban green infrastructure: a health impact assessment of European cities",
               "year": 2023,
               "venue": "The Lancet",
-              "openalexCitedByCount": 696
+              "openalexCitedByCount": 706
             },
             {
               "openalexId": "W3159093802",
@@ -4006,7 +4024,7 @@
               "title": "LCZ Generator: A Web Application to Create Local Climate Zone Maps",
               "year": 2021,
               "venue": "Frontiers in Environmental Science",
-              "openalexCitedByCount": 398
+              "openalexCitedByCount": 403
             },
             {
               "openalexId": "W3164212919",
@@ -4014,7 +4032,7 @@
               "title": "Crowdsourced air temperatures contrast satellite measures of the urban heat island and its mechanisms",
               "year": 2021,
               "venue": "Science Advances",
-              "openalexCitedByCount": 366
+              "openalexCitedByCount": 369
             }
           ],
           "keywords": [
@@ -4047,9 +4065,9 @@
           "path": [
             "Social Sciences"
           ],
-          "citingWorks": 144,
+          "citingWorks": 150,
           "childrenOf": null,
-          "share": 8.8,
+          "share": 9,
           "examples": [
             {
               "openalexId": "W3092843175",
@@ -4057,7 +4075,7 @@
               "title": "The Sustainability of Artificial Intelligence: An Urbanistic Viewpoint from the Lens of Smart and Sustainable Cities",
               "year": 2020,
               "venue": "Sustainability",
-              "openalexCitedByCount": 454
+              "openalexCitedByCount": 456
             },
             {
               "openalexId": "W3032488597",
@@ -4065,7 +4083,7 @@
               "title": "Urban nature as a source of resilience during social distancing amidst the coronavirus pandemic",
               "year": 2020,
               "venue": "OSF Preprints (OSF Preprints)",
-              "openalexCitedByCount": 364
+              "openalexCitedByCount": 354
             },
             {
               "openalexId": "W4387609414",
@@ -4073,20 +4091,20 @@
               "title": "Improved human greenspace exposure equality during 21st century urbanization",
               "year": 2023,
               "venue": "Nature Communications",
-              "openalexCitedByCount": 234
+              "openalexCitedByCount": 236
             }
           ],
           "keywords": [
             {
               "name": "urbanization",
-              "count": 23
-            },
-            {
-              "name": "urban planning",
-              "count": 17
+              "count": 24
             },
             {
               "name": "urban expansion",
+              "count": 18
+            },
+            {
+              "name": "urban planning",
               "count": 17
             },
             {
@@ -4106,7 +4124,7 @@
           "path": [
             "Agricultural and Biological Sciences"
           ],
-          "citingWorks": 92,
+          "citingWorks": 93,
           "childrenOf": null,
           "share": 5.6,
           "examples": [
@@ -4116,7 +4134,7 @@
               "title": "The Impact of Population Growth on Natural Resources and Farmers’ Capacity to Adapt to Climate Change in Low-Income Countries",
               "year": 2021,
               "venue": "Earth Systems and Environment",
-              "openalexCitedByCount": 778
+              "openalexCitedByCount": 789
             },
             {
               "openalexId": "W3164105866",
@@ -4132,7 +4150,7 @@
               "title": "The effects of urbanization on pollinators and pollination: A meta‐analysis",
               "year": 2023,
               "venue": "Ecology Letters",
-              "openalexCitedByCount": 204
+              "openalexCitedByCount": 211
             }
           ],
           "keywords": [
@@ -4141,12 +4159,12 @@
               "count": 25
             },
             {
-              "name": "Shared Socioeconomic Pathways",
+              "name": "urban-rural gradient",
               "count": 9
             },
             {
-              "name": "urban-rural gradient",
-              "count": 8
+              "name": "Shared Socioeconomic Pathways",
+              "count": 9
             },
             {
               "name": "body size",
@@ -4165,7 +4183,7 @@
           "path": [
             "Economics, Econometrics and Finance"
           ],
-          "citingWorks": 67,
+          "citingWorks": 68,
           "childrenOf": null,
           "share": 4.1,
           "examples": [
@@ -4183,7 +4201,7 @@
               "title": "Emissions Trends and Drivers",
               "year": 2023,
               "venue": "Cambridge University Press eBooks",
-              "openalexCitedByCount": 406
+              "openalexCitedByCount": 376
             },
             {
               "openalexId": "W3100934073",
@@ -4191,7 +4209,7 @@
               "title": "Can the new energy demonstration city policy reduce environmental pollution? Evidence from a quasi-natural experiment in China",
               "year": 2020,
               "venue": "Journal of Cleaner Production",
-              "openalexCitedByCount": 283
+              "openalexCitedByCount": 282
             }
           ],
           "keywords": [
@@ -4225,9 +4243,9 @@
             "Environmental Science",
             "Ecology"
           ],
-          "citingWorks": 62,
+          "citingWorks": 64,
           "childrenOf": "fields/23",
-          "share": 3.8,
+          "share": 3.9,
           "examples": [
             {
               "openalexId": "W3157819598",
@@ -4235,7 +4253,7 @@
               "title": "Determining the impacts of climate change and urban expansion on net primary productivity using the spatio-temporal fusion of remote sensing data",
               "year": 2021,
               "venue": "Ecological Indicators",
-              "openalexCitedByCount": 73
+              "openalexCitedByCount": 72
             },
             {
               "openalexId": "W3114532905",
@@ -4243,7 +4261,7 @@
               "title": "Variations in the diversity of the soil microbial community and structure under various categories of degraded wetland in Sanjiang Plain, northeastern China",
               "year": 2021,
               "venue": "Land Degradation and Development",
-              "openalexCitedByCount": 63
+              "openalexCitedByCount": 61
             },
             {
               "openalexId": "W4398784508",
@@ -4251,13 +4269,13 @@
               "title": "Urbanization reduces diversity, simplifies community and filter bird species based on their functional traits in a tropical city",
               "year": 2024,
               "venue": "The Science of The Total Environment",
-              "openalexCitedByCount": 46
+              "openalexCitedByCount": 47
             }
           ],
           "keywords": [
             {
               "name": "urbanization",
-              "count": 11
+              "count": 12
             },
             {
               "name": "land use change",
@@ -4294,7 +4312,7 @@
               "title": "A drone-based data management and optimization using metaheuristic algorithms and blockchain smart contracts in a secure fog environment",
               "year": 2022,
               "venue": "Computers & Electrical Engineering",
-              "openalexCitedByCount": 159
+              "openalexCitedByCount": 161
             },
             {
               "openalexId": "W4200384333",
@@ -4302,7 +4320,7 @@
               "title": "Multimodal Remote Sensing Image Registration Methods and Advancements: A Survey",
               "year": 2021,
               "venue": "Remote Sensing",
-              "openalexCitedByCount": 128
+              "openalexCitedByCount": 129
             },
             {
               "openalexId": "W4400610338",
@@ -4310,7 +4328,7 @@
               "title": "Uncertainty quantification for probabilistic machine learning in earth observation using conformal prediction",
               "year": 2024,
               "venue": "Scientific Reports",
-              "openalexCitedByCount": 118
+              "openalexCitedByCount": 120
             }
           ],
           "keywords": [
@@ -4344,7 +4362,7 @@
             "Environmental Science",
             "Management, Monitoring, Policy and Law"
           ],
-          "citingWorks": 44,
+          "citingWorks": 45,
           "childrenOf": "fields/23",
           "share": 2.7,
           "examples": [
@@ -4354,7 +4372,7 @@
               "title": "Climate change increases global risk to urban forests",
               "year": 2022,
               "venue": "Nature Climate Change",
-              "openalexCitedByCount": 355
+              "openalexCitedByCount": 363
             },
             {
               "openalexId": "W4410878482",
@@ -4362,7 +4380,7 @@
               "title": "Global projections of future landslide susceptibility under climate change",
               "year": 2025,
               "venue": "Geoscience Frontiers",
-              "openalexCitedByCount": 54
+              "openalexCitedByCount": 56
             },
             {
               "openalexId": "W4386631298",
@@ -4415,7 +4433,7 @@
               "title": "Flood susceptibility modelling using advanced ensemble machine learning models",
               "year": 2020,
               "venue": "Geoscience Frontiers",
-              "openalexCitedByCount": 653
+              "openalexCitedByCount": 645
             },
             {
               "openalexId": "W4327694208",
@@ -4423,7 +4441,7 @@
               "title": "Flood susceptibility mapping using machine learning boosting algorithms techniques in Idukki district of Kerala India",
               "year": 2023,
               "venue": "Urban Climate",
-              "openalexCitedByCount": 124
+              "openalexCitedByCount": 126
             },
             {
               "openalexId": "W3081569000",
@@ -4431,7 +4449,7 @@
               "title": "Future urban development exacerbates coastal exposure in the Mediterranean",
               "year": 2020,
               "venue": "Scientific Reports",
-              "openalexCitedByCount": 111
+              "openalexCitedByCount": 112
             }
           ],
           "keywords": [
@@ -4458,75 +4476,15 @@
           ]
         },
         {
-          "level": "subfield",
-          "id": "subfields/2307",
-          "name": "Health, Toxicology and Mutagenesis",
-          "path": [
-            "Environmental Science",
-            "Health, Toxicology and Mutagenesis"
-          ],
-          "citingWorks": 38,
-          "childrenOf": "fields/23",
-          "share": 2.3,
-          "examples": [
-            {
-              "openalexId": "W4388772553",
-              "doi": "10.1038/s41467-023-43135-z",
-              "title": "Economic valuation of temperature-related mortality attributed to urban heat islands in European cities",
-              "year": 2023,
-              "venue": "Nature Communications",
-              "openalexCitedByCount": 198
-            },
-            {
-              "openalexId": "W4392505490",
-              "doi": "10.1016/j.smrv.2024.101915",
-              "title": "A systematic review of ambient heat and sleep in a warming climate",
-              "year": 2024,
-              "venue": "Sleep Medicine Reviews",
-              "openalexCitedByCount": 196
-            },
-            {
-              "openalexId": "W4379930740",
-              "doi": "10.1016/j.envint.2023.108005",
-              "title": "Urban heat island impacts on heat-related cardiovascular morbidity: A time series analysis of older adults in US metropolitan areas",
-              "year": 2023,
-              "venue": "Environment International",
-              "openalexCitedByCount": 165
-            }
-          ],
-          "keywords": [
-            {
-              "name": "urban heat island",
-              "count": 12
-            },
-            {
-              "name": "heat-related mortality",
-              "count": 9
-            },
-            {
-              "name": "climate change",
-              "count": 9
-            },
-            {
-              "name": "heat exposure",
-              "count": 8
-            },
-            {
-              "name": "heat waves",
-              "count": 6
-            }
-          ]
-        },
-        {
           "level": "field",
           "id": "fields/22",
           "name": "Engineering",
           "path": [
             "Engineering"
           ],
-          "citingWorks": 38,
+          "citingWorks": 39,
           "childrenOf": null,
-          "share": 2.3,
+          "share": 2.4,
           "examples": [
             {
               "openalexId": "W3186102868",
@@ -4534,7 +4492,7 @@
               "title": "Duplex metal co-doped carbon quantum dots-based drug delivery system with intelligent adjustable size as adjuvant for synergistic cancer therapy",
               "year": 2021,
               "venue": "Carbon",
-              "openalexCitedByCount": 137
+              "openalexCitedByCount": 138
             },
             {
               "openalexId": "W4402519448",
@@ -4578,6 +4536,66 @@
         },
         {
           "level": "subfield",
+          "id": "subfields/2307",
+          "name": "Health, Toxicology and Mutagenesis",
+          "path": [
+            "Environmental Science",
+            "Health, Toxicology and Mutagenesis"
+          ],
+          "citingWorks": 38,
+          "childrenOf": "fields/23",
+          "share": 2.3,
+          "examples": [
+            {
+              "openalexId": "W4388772553",
+              "doi": "10.1038/s41467-023-43135-z",
+              "title": "Economic valuation of temperature-related mortality attributed to urban heat islands in European cities",
+              "year": 2023,
+              "venue": "Nature Communications",
+              "openalexCitedByCount": 202
+            },
+            {
+              "openalexId": "W4392505490",
+              "doi": "10.1016/j.smrv.2024.101915",
+              "title": "A systematic review of ambient heat and sleep in a warming climate",
+              "year": 2024,
+              "venue": "Sleep Medicine Reviews",
+              "openalexCitedByCount": 197
+            },
+            {
+              "openalexId": "W4379930740",
+              "doi": "10.1016/j.envint.2023.108005",
+              "title": "Urban heat island impacts on heat-related cardiovascular morbidity: A time series analysis of older adults in US metropolitan areas",
+              "year": 2023,
+              "venue": "Environment International",
+              "openalexCitedByCount": 167
+            }
+          ],
+          "keywords": [
+            {
+              "name": "urban heat island",
+              "count": 12
+            },
+            {
+              "name": "heat-related mortality",
+              "count": 9
+            },
+            {
+              "name": "climate change",
+              "count": 9
+            },
+            {
+              "name": "heat exposure",
+              "count": 8
+            },
+            {
+              "name": "heat waves",
+              "count": 6
+            }
+          ]
+        },
+        {
+          "level": "subfield",
           "id": "subfields/2312",
           "name": "Water Science and Technology",
           "path": [
@@ -4594,7 +4612,7 @@
               "title": "Effects of Urban Development Patterns on Municipal Water Shortage",
               "year": 2021,
               "venue": "Frontiers in Water",
-              "openalexCitedByCount": 138
+              "openalexCitedByCount": 142
             },
             {
               "openalexId": "W4220840868",
@@ -4602,7 +4620,7 @@
               "title": "Assessment of coupling coordination degree and water resources carrying capacity of Hebei Province (China) based on WRESP2D2P framework and GTWR approach",
               "year": 2022,
               "venue": "Sustainable Cities and Society",
-              "openalexCitedByCount": 109
+              "openalexCitedByCount": 108
             },
             {
               "openalexId": "W4391321410",
@@ -4643,7 +4661,7 @@
           "path": [
             "Other"
           ],
-          "citingWorks": 272,
+          "citingWorks": 275,
           "childrenOf": null,
           "share": 16.6,
           "examples": [
@@ -4653,7 +4671,7 @@
               "title": "Heat Waves: Physical Understanding and Scientific Challenges",
               "year": 2023,
               "venue": "Reviews of Geophysics",
-              "openalexCitedByCount": 525
+              "openalexCitedByCount": 533
             },
             {
               "openalexId": "W4366995839",
@@ -4669,7 +4687,7 @@
               "title": "Projecting 1 km-grid population distributions from 2020 to 2100 globally under shared socioeconomic pathways",
               "year": 2022,
               "venue": "Scientific Data",
-              "openalexCitedByCount": 305
+              "openalexCitedByCount": 309
             }
           ],
           "keywords": [
@@ -4691,7 +4709,7 @@
             },
             {
               "name": "nighttime lights",
-              "count": 17
+              "count": 18
             }
           ]
         }
@@ -4707,11 +4725,11 @@
         {
           "id": "fields/23",
           "name": "Environmental Science",
-          "citingWorks": 1160,
+          "citingWorks": 1170,
           "topSubfields": [
             {
               "name": "Global and Planetary Change",
-              "citingWorks": 630
+              "citingWorks": 637
             },
             {
               "name": "Environmental Engineering",
@@ -4719,11 +4737,11 @@
             },
             {
               "name": "Ecology",
-              "citingWorks": 62
+              "citingWorks": 64
             },
             {
               "name": "Management, Monitoring, Policy and Law",
-              "citingWorks": 44
+              "citingWorks": 45
             },
             {
               "name": "Health, Toxicology and Mutagenesis",
@@ -4734,11 +4752,11 @@
         {
           "id": "fields/33",
           "name": "Social Sciences",
-          "citingWorks": 144,
+          "citingWorks": 150,
           "topSubfields": [
             {
               "name": "Urban Studies",
-              "citingWorks": 59
+              "citingWorks": 64
             },
             {
               "name": "Geography, Planning and Development",
@@ -4746,7 +4764,7 @@
             },
             {
               "name": "Sociology and Political Science",
-              "citingWorks": 19
+              "citingWorks": 20
             },
             {
               "name": "Transportation",
@@ -4761,11 +4779,11 @@
         {
           "id": "fields/11",
           "name": "Agricultural and Biological Sciences",
-          "citingWorks": 92,
+          "citingWorks": 93,
           "topSubfields": [
             {
               "name": "Ecology, Evolution, Behavior and Systematics",
-              "citingWorks": 27
+              "citingWorks": 28
             },
             {
               "name": "Soil Science",
@@ -4788,11 +4806,11 @@
         {
           "id": "fields/20",
           "name": "Economics, Econometrics and Finance",
-          "citingWorks": 67,
+          "citingWorks": 68,
           "topSubfields": [
             {
               "name": "Economics and Econometrics",
-              "citingWorks": 65
+              "citingWorks": 66
             },
             {
               "name": "Finance",
@@ -4830,7 +4848,7 @@
         {
           "id": "fields/22",
           "name": "Engineering",
-          "citingWorks": 38,
+          "citingWorks": 39,
           "topSubfields": [
             {
               "name": "Building and Construction",
@@ -4846,7 +4864,7 @@
             },
             {
               "name": "Aerospace Engineering",
-              "citingWorks": 2
+              "citingWorks": 3
             },
             {
               "name": "Ocean Engineering",
@@ -5053,22 +5071,22 @@
         {
           "theme": "urban-futures",
           "field": "fields/23",
-          "citingWorks": 997
+          "citingWorks": 1007
         },
         {
           "theme": "urban-futures",
           "field": "fields/20",
-          "citingWorks": 62
+          "citingWorks": 63
         },
         {
           "theme": "urban-futures",
           "field": "fields/33",
-          "citingWorks": 132
+          "citingWorks": 135
         },
         {
           "theme": "urban-futures",
           "field": "fields/11",
-          "citingWorks": 85
+          "citingWorks": 86
         },
         {
           "theme": "heat",
@@ -5088,7 +5106,7 @@
         {
           "theme": "urban-futures",
           "field": "fields/22",
-          "citingWorks": 28
+          "citingWorks": 29
         },
         {
           "theme": "urban-futures",
@@ -5193,7 +5211,7 @@
         {
           "theme": "scaling-form",
           "field": "fields/33",
-          "citingWorks": 4
+          "citingWorks": 7
         },
         {
           "theme": "scaling-form",
@@ -5269,23 +5287,23 @@
       "institutionTypes": [
         {
           "type": "education",
-          "citingWorks": 1540,
-          "institutions": 1345
+          "citingWorks": 1558,
+          "institutions": 1363
         },
         {
           "type": "facility",
-          "citingWorks": 473,
+          "citingWorks": 480,
           "institutions": 291
         },
         {
           "type": "government",
-          "citingWorks": 381,
-          "institutions": 126
+          "citingWorks": 368,
+          "institutions": 121
         },
         {
           "type": "nonprofit",
-          "citingWorks": 90,
-          "institutions": 75
+          "citingWorks": 89,
+          "institutions": 76
         },
         {
           "type": "no-affiliation",
@@ -5298,19 +5316,19 @@
           "institutions": 33
         },
         {
-          "type": "archive",
-          "citingWorks": 22,
-          "institutions": 23
+          "type": "company",
+          "citingWorks": 26,
+          "institutions": 32
         },
         {
-          "type": "company",
-          "citingWorks": 22,
-          "institutions": 27
+          "type": "archive",
+          "citingWorks": 21,
+          "institutions": 23
         },
         {
           "type": "healthcare",
           "citingWorks": 13,
-          "institutions": 11
+          "institutions": 12
         },
         {
           "type": "funder",
@@ -5324,21 +5342,21 @@
           "name": "Chinese Academy of Sciences",
           "type": "government",
           "country": "CN",
-          "citingWorks": 166
+          "citingWorks": 162
         },
         {
           "id": "I4210160793",
           "name": "Institute of Geographic Sciences and Natural Resources Research",
           "type": "facility",
           "country": "CN",
-          "citingWorks": 79
+          "citingWorks": 80
         },
         {
           "id": "I211433327",
           "name": "Ministry of Natural Resources",
           "type": "government",
           "country": "CN",
-          "citingWorks": 51
+          "citingWorks": 45
         },
         {
           "id": "I4391768099",
@@ -5352,7 +5370,7 @@
           "name": "Centre National de la Recherche Scientifique",
           "type": "government",
           "country": "FR",
-          "citingWorks": 24
+          "citingWorks": 25
         },
         {
           "id": "I142606810",
@@ -5366,7 +5384,14 @@
           "name": "Research Center for Eco-Environmental Sciences",
           "type": "facility",
           "country": "CN",
-          "citingWorks": 20
+          "citingWorks": 21
+        },
+        {
+          "id": "I4387153223",
+          "name": "State Key Laboratory of Urban and Regional Ecology",
+          "type": "facility",
+          "country": "CN",
+          "citingWorks": 16
         },
         {
           "id": "I137479271",
@@ -5380,28 +5405,21 @@
           "name": "State Key Laboratory of Resources and Environmental Information System",
           "type": "facility",
           "country": "CN",
-          "citingWorks": 14
-        },
-        {
-          "id": "I4387153223",
-          "name": "State Key Laboratory of Urban and Regional Ecology",
-          "type": "facility",
-          "country": "CN",
-          "citingWorks": 14
-        },
-        {
-          "id": "I4405271432",
-          "name": "Ministry of Emergency Management of the People's Republic of China",
-          "type": "government",
-          "country": "CN",
-          "citingWorks": 12
+          "citingWorks": 15
         },
         {
           "id": "I2801030728",
           "name": "German Centre for Integrative Biodiversity Research",
           "type": "facility",
           "country": "DE",
-          "citingWorks": 10
+          "citingWorks": 11
+        },
+        {
+          "id": "I4405271432",
+          "name": "Ministry of Emergency Management of the People's Republic of China",
+          "type": "government",
+          "country": "CN",
+          "citingWorks": 11
         },
         {
           "id": "I4210141657",
@@ -5411,302 +5429,308 @@
           "citingWorks": 10
         },
         {
-          "id": "I4210151987",
-          "name": "Ministry of Agriculture and Rural Affairs",
-          "type": "government",
-          "country": "CN",
-          "citingWorks": 10
-        },
-        {
           "id": "I4210166112",
           "name": "State Key Laboratory of Remote Sensing Science",
           "type": "facility",
           "country": "CN",
           "citingWorks": 10
+        },
+        {
+          "id": "I1317774081",
+          "name": "International Institute for Applied Systems Analysis",
+          "type": "nonprofit",
+          "country": "AT",
+          "citingWorks": 9
         }
       ],
       "countries": [
         {
           "code": "CN",
-          "citingWorks": 820,
-          "expected": 152.54,
-          "ratio": 5.38
+          "citingWorks": 827,
+          "expected": 153.03,
+          "ratio": 5.4
         },
         {
           "code": "US",
-          "citingWorks": 296,
-          "expected": 137.86,
-          "ratio": 2.15
+          "citingWorks": 303,
+          "expected": 141.76,
+          "ratio": 2.14
         },
         {
           "code": "DE",
-          "citingWorks": 112,
-          "expected": 36.08,
+          "citingWorks": 113,
+          "expected": 36.43,
           "ratio": 3.1
         },
         {
           "code": "GB",
-          "citingWorks": 105,
-          "expected": 43.69,
-          "ratio": 2.4
+          "citingWorks": 107,
+          "expected": 43.47,
+          "ratio": 2.46
         },
         {
           "code": "IN",
-          "citingWorks": 83,
-          "expected": 45.82,
-          "ratio": 1.81
+          "citingWorks": 86,
+          "expected": 46.08,
+          "ratio": 1.87
         },
         {
           "code": "AU",
-          "citingWorks": 68,
-          "expected": 28.22,
-          "ratio": 2.41
+          "citingWorks": 70,
+          "expected": 28.47,
+          "ratio": 2.46
         },
         {
           "code": "HK",
-          "citingWorks": 63,
+          "citingWorks": 64,
           "expected": 5.67,
-          "ratio": 11.12
+          "ratio": 11.28
         },
         {
           "code": "CA",
-          "citingWorks": 58,
-          "expected": 29.02,
-          "ratio": 2
+          "citingWorks": 61,
+          "expected": 29.43,
+          "ratio": 2.07
         },
         {
           "code": "NL",
-          "citingWorks": 52,
-          "expected": 15.26,
-          "ratio": 3.41
-        },
-        {
-          "code": "JP",
-          "citingWorks": 50,
-          "expected": 24.66,
-          "ratio": 2.03
+          "citingWorks": 54,
+          "expected": 15.64,
+          "ratio": 3.45
         },
         {
           "code": "FR",
-          "citingWorks": 46,
-          "expected": 36.91,
-          "ratio": 1.25
+          "citingWorks": 51,
+          "expected": 37.77,
+          "ratio": 1.35
+        },
+        {
+          "code": "JP",
+          "citingWorks": 51,
+          "expected": 24.86,
+          "ratio": 2.05
         },
         {
           "code": "IT",
           "citingWorks": 44,
-          "expected": 23.2,
-          "ratio": 1.9
+          "expected": 23.68,
+          "ratio": 1.86
         },
         {
           "code": "ES",
-          "citingWorks": 42,
-          "expected": 25.78,
-          "ratio": 1.63
+          "citingWorks": 43,
+          "expected": 26.06,
+          "ratio": 1.65
         },
         {
           "code": "BR",
           "citingWorks": 34,
-          "expected": 49.16,
+          "expected": 49.57,
           "ratio": 0.69
         },
         {
           "code": "CH",
           "citingWorks": 31,
-          "expected": 11.84,
-          "ratio": 2.62
+          "expected": 11.98,
+          "ratio": 2.59
+        },
+        {
+          "code": "TR",
+          "citingWorks": 30,
+          "expected": 14.4,
+          "ratio": 2.08
         },
         {
           "code": "SG",
           "citingWorks": 28,
-          "expected": 4,
-          "ratio": 7
-        },
-        {
-          "code": "TR",
-          "citingWorks": 28,
-          "expected": 13.95,
-          "ratio": 2.01
+          "expected": 4.02,
+          "ratio": 6.97
         },
         {
           "code": "IR",
-          "citingWorks": 25,
-          "expected": 17.73,
-          "ratio": 1.41
+          "citingWorks": 26,
+          "expected": 17.93,
+          "ratio": 1.45
         },
         {
           "code": "NG",
           "citingWorks": 24,
-          "expected": 10.01,
-          "ratio": 2.4
+          "expected": 10.23,
+          "ratio": 2.35
         },
         {
           "code": "BE",
-          "citingWorks": 22,
-          "expected": 8.84,
-          "ratio": 2.49
+          "citingWorks": 23,
+          "expected": 9.26,
+          "ratio": 2.48
         },
         {
           "code": "SE",
           "citingWorks": 22,
-          "expected": 12.82,
-          "ratio": 1.72
+          "expected": 12.99,
+          "ratio": 1.69
         },
         {
           "code": "KR",
           "citingWorks": 21,
-          "expected": 17.87,
-          "ratio": 1.18
+          "expected": 19.14,
+          "ratio": 1.1
         },
         {
           "code": "PT",
           "citingWorks": 20,
-          "expected": 8.77,
-          "ratio": 2.28
+          "expected": 8.89,
+          "ratio": 2.25
         },
         {
           "code": "ID",
           "citingWorks": 20,
-          "expected": 50.18,
-          "ratio": 0.4
+          "expected": 51.19,
+          "ratio": 0.39
         },
         {
           "code": "SA",
-          "citingWorks": 19,
-          "expected": 7.78,
-          "ratio": 2.44
+          "citingWorks": 20,
+          "expected": 7.84,
+          "ratio": 2.55
+        },
+        {
+          "code": "BD",
+          "citingWorks": 18,
+          "expected": 4.43,
+          "ratio": 4.07
         },
         {
           "code": "AT",
           "citingWorks": 18,
-          "expected": 6.37,
-          "ratio": 2.82
+          "expected": 6.45,
+          "ratio": 2.79
         },
         {
           "code": "MX",
-          "citingWorks": 17,
-          "expected": 10.38,
-          "ratio": 1.64
+          "citingWorks": 18,
+          "expected": 10.46,
+          "ratio": 1.72
         },
         {
-          "code": "BD",
-          "citingWorks": 16,
-          "expected": 4.38,
-          "ratio": 3.65
+          "code": "PL",
+          "citingWorks": 17,
+          "expected": 13.41,
+          "ratio": 1.27
         },
         {
           "code": "ET",
           "citingWorks": 16,
-          "expected": 2.84,
-          "ratio": 5.62
-        },
-        {
-          "code": "PL",
-          "citingWorks": 16,
-          "expected": 13.08,
-          "ratio": 1.22
+          "expected": 2.82,
+          "ratio": 5.67
         },
         {
           "code": "NO",
-          "citingWorks": 14,
-          "expected": 8.66,
-          "ratio": 1.62
+          "citingWorks": 15,
+          "expected": 8.74,
+          "ratio": 1.72
         },
         {
           "code": "ZA",
           "citingWorks": 14,
-          "expected": 10.13,
-          "ratio": 1.38
+          "expected": 10.2,
+          "ratio": 1.37
         },
         {
           "code": "MY",
           "citingWorks": 14,
-          "expected": 10.65,
-          "ratio": 1.31
+          "expected": 10.79,
+          "ratio": 1.3
         },
         {
           "code": "FI",
           "citingWorks": 13,
-          "expected": 6.64,
-          "ratio": 1.96
+          "expected": 6.82,
+          "ratio": 1.91
         },
         {
           "code": "DK",
           "citingWorks": 13,
-          "expected": 9,
-          "ratio": 1.45
+          "expected": 9.1,
+          "ratio": 1.43
         },
         {
           "code": "CZ",
           "citingWorks": 13,
-          "expected": 8.13,
-          "ratio": 1.6
+          "expected": 8.24,
+          "ratio": 1.58
         },
         {
           "code": "CL",
           "citingWorks": 12,
-          "expected": 4.6,
-          "ratio": 2.61
+          "expected": 4.66,
+          "ratio": 2.57
         },
         {
           "code": "EG",
           "citingWorks": 11,
-          "expected": 7.06,
-          "ratio": 1.56
+          "expected": 7.17,
+          "ratio": 1.53
+        },
+        {
+          "code": "CO",
+          "citingWorks": 9,
+          "expected": 8.25,
+          "ratio": 1.09
         },
         {
           "code": "TH",
           "citingWorks": 9,
-          "expected": 5.9,
+          "expected": 5.92,
           "ratio": 1.52
-        },
-        {
-          "code": "CO",
-          "citingWorks": 8,
-          "expected": 8.18,
-          "ratio": 0.98
-        },
-        {
-          "code": "AE",
-          "citingWorks": 8,
-          "expected": 2.13,
-          "ratio": 3.76
         },
         {
           "code": "MO",
           "citingWorks": 8,
-          "expected": 0.58,
-          "ratio": 13.81
+          "expected": 0.59,
+          "ratio": 13.62
         },
         {
           "code": "GH",
           "citingWorks": 8,
-          "expected": 1.93,
-          "ratio": 4.14
+          "expected": 1.96,
+          "ratio": 4.08
         },
         {
           "code": "PK",
           "citingWorks": 8,
-          "expected": 6.87,
-          "ratio": 1.16
+          "expected": 6.94,
+          "ratio": 1.15
         },
         {
           "code": "VN",
           "citingWorks": 7,
-          "expected": 4.34,
-          "ratio": 1.61
+          "expected": 4.4,
+          "ratio": 1.59
         },
         {
           "code": "RO",
           "citingWorks": 7,
-          "expected": 3.8,
-          "ratio": 1.84
+          "expected": 4.03,
+          "ratio": 1.74
+        },
+        {
+          "code": "AE",
+          "citingWorks": 7,
+          "expected": 2.14,
+          "ratio": 3.27
         },
         {
           "code": "IQ",
           "citingWorks": 7,
-          "expected": 4.42,
-          "ratio": 1.58
+          "expected": 4.5,
+          "ratio": 1.56
+        },
+        {
+          "code": "RU",
+          "citingWorks": 6,
+          "expected": 22.95,
+          "ratio": 0.26
         },
         {
           "code": "SI",
@@ -5721,226 +5745,238 @@
           "ratio": 1.2
         },
         {
+          "code": "GR",
+          "citingWorks": 6,
+          "expected": 5.76,
+          "ratio": 1.04
+        },
+        {
           "code": "TW",
           "citingWorks": 6,
-          "expected": 6.36,
-          "ratio": 0.94
+          "expected": 6.42,
+          "ratio": 0.93
         },
         {
           "code": "EC",
           "citingWorks": 6,
-          "expected": 3.63,
-          "ratio": 1.65
+          "expected": 3.67,
+          "ratio": 1.63
         },
         {
           "code": "IE",
           "citingWorks": 6,
-          "expected": 2.98,
-          "ratio": 2.01
+          "expected": 3.01,
+          "ratio": 1.99
         },
         {
-          "code": "RU",
+          "code": "KE",
           "citingWorks": 5,
-          "expected": 22.23,
-          "ratio": 0.22
-        },
-        {
-          "code": "GR",
-          "citingWorks": 5,
-          "expected": 5.7,
-          "ratio": 0.88
+          "expected": 3.04,
+          "ratio": 1.64
         },
         {
           "code": "CY",
           "citingWorks": 5,
-          "expected": 1.1,
-          "ratio": 4.54
+          "expected": 1.11,
+          "ratio": 4.49
         },
         {
           "code": "UA",
           "citingWorks": 4,
-          "expected": 9.35,
-          "ratio": 0.43
+          "expected": 9.58,
+          "ratio": 0.42
         },
         {
           "code": "AR",
           "citingWorks": 4,
-          "expected": 5.87,
-          "ratio": 0.68
+          "expected": 5.93,
+          "ratio": 0.67
         },
         {
           "code": "DZ",
           "citingWorks": 4,
-          "expected": 3.24,
-          "ratio": 1.23
+          "expected": 3.34,
+          "ratio": 1.2
         },
         {
           "code": "HU",
           "citingWorks": 4,
-          "expected": 3.05,
-          "ratio": 1.31
+          "expected": 3.13,
+          "ratio": 1.28
         },
         {
           "code": "BG",
           "citingWorks": 3,
-          "expected": 1.34,
-          "ratio": 2.25
+          "expected": 1.39,
+          "ratio": 2.15
         },
         {
           "code": "CI",
           "citingWorks": 3,
           "expected": 0.73,
-          "ratio": 4.13
+          "ratio": 4.11
         },
         {
           "code": "JO",
           "citingWorks": 3,
-          "expected": 1.07,
-          "ratio": 2.8
+          "expected": 1.09,
+          "ratio": 2.76
         },
         {
           "code": "LB",
           "citingWorks": 3,
-          "expected": 0.8,
-          "ratio": 3.75
-        },
-        {
-          "code": "KE",
-          "citingWorks": 3,
-          "expected": 2.97,
-          "ratio": 1.01
+          "expected": 0.82,
+          "ratio": 3.67
         },
         {
           "code": "SK",
           "citingWorks": 3,
-          "expected": 1.87,
-          "ratio": 1.6
+          "expected": 1.96,
+          "ratio": 1.53
         },
         {
           "code": "LT",
           "citingWorks": 3,
-          "expected": 1.14,
-          "ratio": 2.64
+          "expected": 1.16,
+          "ratio": 2.59
         },
         {
           "code": "TZ",
           "citingWorks": 3,
           "expected": 1.29,
-          "ratio": 2.33
+          "ratio": 2.32
         },
         {
           "code": "KZ",
           "citingWorks": 3,
-          "expected": 1.87,
+          "expected": 1.88,
           "ratio": 1.6
-        },
-        {
-          "code": "PH",
-          "citingWorks": 3,
-          "expected": 2.65,
-          "ratio": 1.13
         },
         {
           "code": "LU",
           "citingWorks": 3,
-          "expected": 0.67,
-          "ratio": 4.5
+          "expected": 0.68,
+          "ratio": 4.39
         },
         {
           "code": "QA",
           "citingWorks": 3,
-          "expected": 0.98,
-          "ratio": 3.07
+          "expected": 0.96,
+          "ratio": 3.12
         },
         {
           "code": "BF",
           "citingWorks": 2,
           "expected": 0.36,
-          "ratio": 5.48
+          "ratio": 5.49
         },
         {
           "code": "SY",
           "citingWorks": 2,
-          "expected": 0.2,
-          "ratio": 9.84
+          "expected": 0.21,
+          "ratio": 9.68
         },
         {
           "code": "AL",
           "citingWorks": 2,
-          "expected": 0.3,
-          "ratio": 6.6
+          "expected": 0.31,
+          "ratio": 6.4
         },
         {
           "code": "RS",
           "citingWorks": 2,
-          "expected": 2.43,
+          "expected": 2.45,
           "ratio": 0.82
+        },
+        {
+          "code": "SO",
+          "citingWorks": 2,
+          "expected": 0.07,
+          "ratio": 29.39
         },
         {
           "code": "PR",
           "citingWorks": 2,
           "expected": 0.47,
-          "ratio": 4.27
+          "ratio": 4.22
+        },
+        {
+          "code": "PH",
+          "citingWorks": 2,
+          "expected": 2.61,
+          "ratio": 0.77
         },
         {
           "code": "BW",
           "citingWorks": 2,
           "expected": 0.34,
-          "ratio": 5.9
+          "ratio": 5.97
         },
         {
           "code": "PE",
           "citingWorks": 2,
-          "expected": 4.5,
+          "expected": 4.53,
           "ratio": 0.44
         },
         {
           "code": "EE",
           "citingWorks": 2,
-          "expected": 1.24,
-          "ratio": 1.61
+          "expected": 1.26,
+          "ratio": 1.59
+        },
+        {
+          "code": "UG",
+          "citingWorks": 2,
+          "expected": 0.89,
+          "ratio": 2.26
         },
         {
           "code": "NC",
           "citingWorks": 1,
           "expected": 0.3,
-          "ratio": 3.35
+          "ratio": 3.3
         },
         {
           "code": "RE",
           "citingWorks": 1,
-          "expected": 0.39,
-          "ratio": 2.56
+          "expected": 0.42,
+          "ratio": 2.38
+        },
+        {
+          "code": "GF",
+          "citingWorks": 1,
+          "expected": 0.13,
+          "ratio": 7.47
+        },
+        {
+          "code": "GP",
+          "citingWorks": 1,
+          "expected": 0.27,
+          "ratio": 3.7
         },
         {
           "code": "LA",
           "citingWorks": 1,
           "expected": 0.13,
-          "ratio": 7.42
+          "ratio": 7.84
         },
         {
           "code": "KH",
           "citingWorks": 1,
           "expected": 0.17,
-          "ratio": 5.78
+          "ratio": 5.94
         },
         {
           "code": "YE",
           "citingWorks": 1,
           "expected": 0.24,
-          "ratio": 4.25
+          "ratio": 4.08
         },
         {
           "code": "TN",
           "citingWorks": 1,
           "expected": 2.02,
-          "ratio": 0.5
-        },
-        {
-          "code": "ML",
-          "citingWorks": 1,
-          "expected": 0.12,
-          "ratio": 8.25
+          "ratio": 0.49
         },
         {
           "code": "AF",
@@ -5949,82 +5985,94 @@
           "ratio": 5.32
         },
         {
+          "code": "ML",
+          "citingWorks": 1,
+          "expected": 0.1,
+          "ratio": 9.55
+        },
+        {
           "code": "FJ",
           "citingWorks": 1,
           "expected": 0.2,
-          "ratio": 5.08
+          "ratio": 5.03
         },
         {
           "code": "CU",
           "citingWorks": 1,
-          "expected": 0.9,
-          "ratio": 1.12
+          "expected": 0.87,
+          "ratio": 1.15
         },
         {
           "code": "VE",
           "citingWorks": 1,
-          "expected": 0.84,
-          "ratio": 1.19
+          "expected": 0.86,
+          "ratio": 1.16
+        },
+        {
+          "code": "LK",
+          "citingWorks": 1,
+          "expected": 1.65,
+          "ratio": 0.61
         },
         {
           "code": "UZ",
           "citingWorks": 1,
-          "expected": 2.9,
-          "ratio": 0.34
+          "expected": 3.03,
+          "ratio": 0.33
         },
         {
           "code": "KG",
           "citingWorks": 1,
-          "expected": 0.27,
-          "ratio": 3.67
+          "expected": 0.28,
+          "ratio": 3.63
+        },
+        {
+          "code": "TM",
+          "citingWorks": 1,
+          "expected": 0.01,
+          "ratio": 98.19
         },
         {
           "code": "IL",
           "citingWorks": 1,
-          "expected": 3.21,
+          "expected": 3.23,
           "ratio": 0.31
         },
         {
           "code": "LR",
           "citingWorks": 1,
           "expected": 0.03,
-          "ratio": 32.73
+          "ratio": 32.24
         },
         {
-          "code": "SO",
+          "code": "SL",
           "citingWorks": 1,
-          "expected": 0.06,
-          "ratio": 15.57
+          "expected": 0.08,
+          "ratio": 12.76
         },
         {
           "code": "MN",
           "citingWorks": 1,
           "expected": 0.39,
-          "ratio": 2.56
+          "ratio": 2.54
         },
         {
           "code": "BZ",
           "citingWorks": 1,
           "expected": 0.02,
-          "ratio": 41.91
-        },
-        {
-          "code": "UG",
-          "citingWorks": 1,
-          "expected": 0.91,
-          "ratio": 1.09
+          "ratio": 43
         },
         {
           "code": "CM",
           "citingWorks": 1,
-          "expected": 1.07,
-          "ratio": 0.93
+          "expected": 1.05,
+          "ratio": 0.95
         },
         {
           "code": "LV",
           "citingWorks": 1,
-          "expected": 0.67,
-          "ratio": 1.5
+          "expected": 0.69,
+          "ratio": 1.45
         }
       ],
       "topCitingWorks": [
@@ -6035,7 +6083,7 @@
           "year": 2022,
           "venue": "Proceedings of the National Academy of Sciences",
           "type": "article",
-          "openalexCitedByCount": 1043,
+          "openalexCitedByCount": 1052,
           "field": "Environmental Science",
           "subfield": "Global and Planetary Change",
           "topic": "Land Use and Ecosystem Services",
@@ -6050,7 +6098,7 @@
           "year": 2021,
           "venue": "Earth Systems and Environment",
           "type": "review",
-          "openalexCitedByCount": 778,
+          "openalexCitedByCount": 789,
           "field": "Agricultural and Biological Sciences",
           "subfield": "Agronomy and Crop Science",
           "topic": "Climate change impacts on agriculture",
@@ -6065,7 +6113,7 @@
           "year": 2023,
           "venue": "The Lancet",
           "type": "article",
-          "openalexCitedByCount": 696,
+          "openalexCitedByCount": 706,
           "field": "Environmental Science",
           "subfield": "Environmental Engineering",
           "topic": "Urban Heat Island Mitigation",
@@ -6080,7 +6128,7 @@
           "year": 2020,
           "venue": "Geoscience Frontiers",
           "type": "article",
-          "openalexCitedByCount": 653,
+          "openalexCitedByCount": 645,
           "field": "Environmental Science",
           "subfield": "Global and Planetary Change",
           "topic": "Flood Risk Assessment and Management",
@@ -6095,7 +6143,7 @@
           "year": 2023,
           "venue": "Reviews of Geophysics",
           "type": "article",
-          "openalexCitedByCount": 525,
+          "openalexCitedByCount": 533,
           "field": "Environmental Science",
           "subfield": "Global and Planetary Change",
           "topic": "Climate variability and models",
@@ -6126,27 +6174,12 @@
           "year": 2020,
           "venue": "Sustainability",
           "type": "article",
-          "openalexCitedByCount": 454,
+          "openalexCitedByCount": 456,
           "field": "Social Sciences",
           "subfield": "Urban Studies",
           "topic": "Smart Cities and Technologies",
           "builds_on": [
             "Nat Commun 2020 · SSP urban land projections"
-          ]
-        },
-        {
-          "openalexId": "W4385228868",
-          "doi": "10.1017/9781009157926.004",
-          "title": "Emissions Trends and Drivers",
-          "year": 2023,
-          "venue": "Cambridge University Press eBooks",
-          "type": "book-chapter",
-          "openalexCitedByCount": 406,
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Climate Change Policy and Economics",
-          "builds_on": [
-            "ERL 2019 · urban expansion to 2050"
           ]
         },
         {
@@ -6156,7 +6189,7 @@
           "year": 2021,
           "venue": "Frontiers in Environmental Science",
           "type": "article",
-          "openalexCitedByCount": 398,
+          "openalexCitedByCount": 403,
           "field": "Environmental Science",
           "subfield": "Environmental Engineering",
           "topic": "Urban Heat Island Mitigation",
@@ -6178,6 +6211,21 @@
           "builds_on": [
             "Nat Commun 2020 · SSP urban land projections"
           ]
+        },
+        {
+          "openalexId": "W4385228868",
+          "doi": "10.1017/9781009157926.004",
+          "title": "Emissions Trends and Drivers",
+          "year": 2023,
+          "venue": "Cambridge University Press eBooks",
+          "type": "book-chapter",
+          "openalexCitedByCount": 376,
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Climate Change Policy and Economics",
+          "builds_on": [
+            "ERL 2019 · urban expansion to 2050"
+          ]
         }
       ],
       "growth": {
@@ -6190,12 +6238,12 @@
           "2018": 8,
           "2019": 9,
           "2020": 51,
-          "2021": 133,
-          "2022": 175,
+          "2021": 134,
+          "2022": 176,
           "2023": 234,
-          "2024": 227,
-          "2025": 269,
-          "2026": 269
+          "2024": 229,
+          "2025": 272,
+          "2026": 278
         },
         "heat": {
           "2021": 3,
