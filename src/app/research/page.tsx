@@ -258,8 +258,7 @@ const THEMES: Theme[] = [
         title: "Infrastructure reach and capacity pressure in sub-Saharan Africa's future urban expansion",
         venue: "Nature Communications",
         year: "2026",
-        href: pubHref("Infrastructure reach and capacity pressure in sub-Saharan Africa's future urban expansion"),
-        status: { en: "accepted", zh: "已接收" },
+        href: doiHref("10.1038/s41467-026-80696-1"),
       },
     ],
     apps: [
