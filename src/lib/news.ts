@@ -11,6 +11,12 @@ export interface NewsItem {
 // Newest first. Mix of awards, students, grants, talks, and publication milestones.
 export const NEWS: NewsItem[] = [
   {
+    date: "2026-12",
+    en: "“Infrastructure reach and capacity pressure in sub-Saharan Africa’s future urban expansion” published online in Nature Communications.",
+    zh: "论文《撒哈拉以南非洲未来城市扩张中的基础设施可达性与容量压力》在 Nature Communications 在线发表。",
+    href: "https://doi.org/10.1038/s41467-026-80696-1",
+  },
+  {
     date: "2026-11",
     en: "“Infrastructure reach and capacity pressure in sub-Saharan Africa’s future urban expansion” accepted for publication in Nature Communications.",
     zh: "论文《撒哈拉以南非洲未来城市扩张中的基础设施可达性与容量压力》获 Nature Communications 接收。",

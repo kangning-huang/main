@@ -132,6 +132,15 @@
       "doiSource": "src/lib/publications-part-a.ts; equal first with Mingzhen Lu; DOI live 2026-10-26"
     },
     {
+      "doi": "10.1038/s41467-026-80696-1",
+      "short": "Nat Commun 2026 · SSA infrastructure reach",
+      "year": 2026,
+      "theme": "urban-futures",
+      "themeSource": "research-page",
+      "lens": "lead",
+      "doiSource": "src/lib/publications-part-a.ts; last author; DOI live 2026-12-16"
+    },
+    {
       "doi": "10.1038/s41467-020-14386-x",
       "short": "Nat Commun 2020 · SSP urban land projections",
       "year": 2020,

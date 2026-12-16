@@ -360,9 +360,10 @@ export const PUBLICATIONS_A = [
 {
     title: "Infrastructure reach and capacity pressure in sub-Saharan Africa's future urban expansion",
     authors: "Yimin Chen, Ming Luo, Xiaoping Liu, Weilin Liao, Kwame Oppong Hackman, Mohau Mateyisi, Kangning Huang",
-    venue: "Nature Communications (accepted)",
+    venue: "Nature Communications",
     year: 2026,
     citationCount: 0,
+    doi: "10.1038/s41467-026-80696-1",
     isLeadAuthor: true,
     highlights: [
       "Examines the mismatch between infrastructure reach and capacity pressures driven by rapid urban expansion across sub-Saharan Africa",

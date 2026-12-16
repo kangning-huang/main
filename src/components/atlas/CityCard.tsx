@@ -510,8 +510,8 @@ export default function CityCard({ city, loading, filter = null, onClose }: Prop
           <ComingRow
             en="SSA infrastructure"
             zh="撒哈拉以南非洲基础设施"
-            noteEn="Coming — Nature Communications (accepted)."
-            noteZh="即将上线 — Nature Communications 已接收。"
+            noteEn="Paper online in Nature Communications. DOI 10.1038/s41467-026-80696-1. City layer not on the Atlas yet."
+            noteZh="论文已在 Nature Communications 在线发表。DOI 10.1038/s41467-026-80696-1。城市图层尚未收录。"
           />
         </div>
       )}

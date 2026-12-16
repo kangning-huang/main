@@ -800,7 +800,7 @@ async function main() {
       requests: requestCount,
       skipped: {
         inPressOrNoDoi:
-          "SSA infrastructure and other entries without a resolving DOI in publications-part-*.ts are omitted. Nature Cities Nested economies and PNAS Cooler Cities are pinned when their DOIs resolve (OpenAlex may lag Crossref).",
+          "Entries without a resolving DOI in publications-part-*.ts are omitted. Nature Cities Nested economies, PNAS Cooler Cities, and Nature Communications SSA infrastructure are pinned when their DOIs resolve (OpenAlex may lag Crossref).",
       },
     },
     // Back-compat top-level totals = default view (for any leftover readers)
