@@ -12,6 +12,12 @@ export interface NewsItem {
 export const NEWS: NewsItem[] = [
   {
     date: "2026-12",
+    en: "Gave the talk “How (not) to use AI” at HKUST (Guangzhou).",
+    zh: "在香港科技大学（广州）做了题为“How (not) to use AI”的报告。",
+    href: "/presentations/2026-12-14-hkust-gz-how-not-to-use-ai",
+  },
+  {
+    date: "2026-12",
     en: "“Infrastructure reach and capacity pressure in sub-Saharan Africa’s future urban expansion” published online in Nature Communications.",
     zh: "论文《撒哈拉以南非洲未来城市扩张中的基础设施可达性与容量压力》在 Nature Communications 在线发表。",
     href: "https://doi.org/10.1038/s41467-026-80696-1",
