@@ -191,26 +191,13 @@ export function publicationSlug(title: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-/** Topic chips on project cards. Journal names and tool names stay in English. */
-export const PROJECT_TAG_ZH: Record<string, string> = {
-  "Urban Scaling": "城市标度",
-  "Interactive Visualization": "交互可视化",
-  "Nature Cities": "Nature Cities",
-  "Urban Modeling": "城市模拟",
-  "Remote Sensing": "遥感",
-  "Flood Risk": "洪水风险",
-  "3D Visualization": "三维可视化",
-  Interactive: "交互",
-  "Urban Cooling": "城市降温",
-  "Causal Inference": "因果推断",
-  "Open Source": "开源",
-  Python: "Python",
-  "Data Visualization": "数据可视化",
-  "Autonomous Vehicles": "自动驾驶",
-  "Safety Analytics": "安全分析",
-  Maps: "地图",
-  "Open Data": "开放数据",
-  "Local files": "本地文件",
+/**
+ * Facts that appeared only as project-card tags. Journal and tool names stay in English.
+ * Other former tags repeated the card title or description, or were filler such as "Interactive".
+ */
+export const PROJECT_CARD_FACTS: Record<string, { en: string; zh: string }[]> = {
+  "Nested Scaling of City Mass": [{ en: "Nature Cities", zh: "Nature Cities" }],
+  "URBANMOD-ZIPF": [{ en: "Python", zh: "Python" }],
 };
 
 export const CURATED_PUBLICATIONS: Publication[] = [

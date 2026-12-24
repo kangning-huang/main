@@ -27,6 +27,12 @@ export default function ReachMethod() {
           </li>
           <li>
             <T
+              en={`The homepage citation line uses OpenAlex, counts all papers with a DOI, excludes self-citations, and is dated as of ${meta.asOf}.`}
+              zh={`首页的引用说明使用 OpenAlex，统计全部有 DOI 的论文，剔除自引，截至 ${meta.asOf}。`}
+            />
+          </li>
+          <li>
+            <T
               en="The All filter includes every DOI on the fixed list. The “First / last / corresponding author” filter uses manually assigned labels (lens: lead). I do not rely on OpenAlex is_corresponding alone. Corresponding-only authorship remains subject to my review where the status is uncertain."
               zh="“全部论文”包含固定清单中的所有 DOI。“第一 / 末位 / 通讯作者”视角使用人工标注（lens: lead），不单凭 OpenAlex 的 is_corresponding 字段判断。尚未确认的仅通讯作者身份仍需人工核实。"
             />

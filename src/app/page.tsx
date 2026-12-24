@@ -4,7 +4,6 @@ import {
   SITE,
   LINKS,
   PROJECTS,
-  PROJECT_TAG_ZH,
   publicationSlug,
 } from "@/lib/constants";
 import { fetchPublications } from "@/lib/publications";
@@ -17,6 +16,7 @@ import HeroHeadshot from "@/components/HeroHeadshot";
 import HomeWritingSubscribe from "@/components/HomeWritingSubscribe";
 import LangHrefLink from "@/components/LangHrefLink";
 import CollaboratorsSponsors from "@/components/CollaboratorsSponsors";
+import ProjectCardFacts from "@/components/ProjectCardFacts";
 import { reachHeadline } from "@/lib/influence";
 
 const HOME_DESCRIPTION =
@@ -230,12 +230,7 @@ export default async function Home() {
                       en={`Cited by research from ${reach.countries} countries — from ${reach.from} to ${reach.to}`}
                       zh={`从「${reach.from}」到「${reach.to}」，来自 ${reach.countries} 个国家和地区的研究引用了我的工作。`}
                     />
-                    <span className="ml-1.5 text-xs text-paper/40">
-                      <T
-                        en={`(OpenAlex; all papers with DOI; excluding self-citations; as of ${reach.asOf}) →`}
-                        zh={`（OpenAlex；统计全部有 DOI 的论文；剔除自引；截至 ${reach.asOf}）→`}
-                      />
-                    </span>
+                    <span className="ml-1.5 text-xs text-paper/40">→</span>
                   </Link>
                 </p>
               )}
@@ -435,26 +430,38 @@ export default async function Home() {
           <ul className="mt-6 divide-y divide-rule-faint">
             {NEWS.slice(0, 3).map((item) => {
               const date = formatNewsDate(item.date);
-              const external = item.href.startsWith("http");
-              return (
-                <li key={item.href}>
-                  <a
-                    href={item.href}
-                    {...(external
-                      ? { target: "_blank", rel: "noopener noreferrer" }
-                      : {})}
-                    className="group flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:gap-6"
+              const href = item.href;
+              const external = Boolean(href?.startsWith("http"));
+              const body = (
+                <>
+                  <time
+                    dateTime={item.date}
+                    className="shrink-0 text-xs font-medium uppercase tracking-wider text-ink-faint sm:w-20"
                   >
-                    <time
-                      dateTime={item.date}
-                      className="shrink-0 text-xs font-medium uppercase tracking-wider text-ink-faint sm:w-20"
+                    <T en={date.en} zh={date.zh} />
+                  </time>
+                  <span className="text-[15px] leading-snug text-ink transition-colors group-hover:text-ember">
+                    <T en={item.en} zh={item.zh} />
+                  </span>
+                </>
+              );
+              return (
+                <li key={`${item.date}-${item.en}`}>
+                  {href ? (
+                    <a
+                      href={href}
+                      {...(external
+                        ? { target: "_blank", rel: "noopener noreferrer" }
+                        : {})}
+                      className="group flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:gap-6"
                     >
-                      <T en={date.en} zh={date.zh} />
-                    </time>
-                    <span className="text-[15px] leading-snug text-ink transition-colors group-hover:text-ember">
-                      <T en={item.en} zh={item.zh} />
-                    </span>
-                  </a>
+                      {body}
+                    </a>
+                  ) : (
+                    <div className="flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:gap-6">
+                      {body}
+                    </div>
+                  )}
                 </li>
               );
             })}
@@ -732,16 +739,7 @@ function ProjectCard({ project }: { project: (typeof PROJECTS)[number] }) {
       <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-muted">
         <T en={project.description} zh={zh?.description ?? project.description} />
       </p>
-      <div className="mt-4 flex flex-wrap gap-1.5">
-        {project.tags.map((tag) => (
-          <span
-            key={tag}
-            className="rounded-full bg-paper-warm px-2.5 py-0.5 text-xs text-ink-faint"
-          >
-            <T en={tag} zh={PROJECT_TAG_ZH[tag] ?? tag} />
-          </span>
-        ))}
-      </div>
+      <ProjectCardFacts title={project.title} />
     </Wrapper>
   );
 }

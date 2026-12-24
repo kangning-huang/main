@@ -5,7 +5,8 @@ export interface NewsItem {
   date: string;
   en: string;
   zh: string;
-  href: string;
+  /** Omit when the item has no real destination; the news pages then render plain text. */
+  href?: string;
 }
 
 // Newest first. Mix of awards, students, grants, talks, and publication milestones.
@@ -32,7 +33,6 @@ export const NEWS: NewsItem[] = [
     date: "2026-11",
     en: "Confirmed participation in the SSP Urbanisation Workshop (WorldPop / University of Bristol).",
     zh: "已确认参加世界人口项目（WorldPop）与布里斯托大学合办的 SSP 城市化工作坊。",
-    href: "/news#ssp-workshop-2026",
   },
   {
     date: "2026-10",
@@ -48,7 +48,7 @@ export const NEWS: NewsItem[] = [
   },
   {
     date: "2026-10",
-    en: "NYU News covered our Nature Cities paper “Nested economies of scale in global city mass” in “Cities’ Infrastructure Grows More Slowly Than Their Populations Do.” — no change in wording except punctuation.",
+    en: "NYU News covered our Nature Cities paper “Nested economies of scale in global city mass” in “Cities’ Infrastructure Grows More Slowly Than Their Populations Do.”",
     zh: "纽约大学新闻报道了我发表于 Nature Cities 的论文《全球城市建成质量的嵌套规模经济》，报道标题为《城市基础设施的增长速度慢于人口》。",
     href: "https://www.nyu.edu/about/news-publications/news/2026/october/cities--infrastructure-grows-more-slowly-than-their-populations-.html",
   },
@@ -56,7 +56,6 @@ export const NEWS: NewsItem[] = [
     date: "2026-10",
     en: "Hosted Prof. Timon McPhearson (Urban Systems Lab / NYU) for a guest talk at NYU Shanghai.",
     zh: "邀请 Urban Systems Lab / NYU 的 Timon McPhearson 教授到上海纽约大学做学术报告。",
-    href: "/news#mcphearson-2026",
   },
   {
     date: "2026-09",
@@ -81,19 +80,16 @@ export const NEWS: NewsItem[] = [
     date: "2026-09",
     en: "Received a China Fund grant as Co-PI with Mingzhen Lu for “Boom or bust: accessibility tipping point underlying divergent urban transitions in China.”",
     zh: "获得纽约大学文理学院中国研究基金资助，与 Mingzhen Lu 共同主持项目《繁荣或萧条：中国城市转型分化背后的可达性临界点》。",
-    href: "/news#boom-or-bust",
   },
   {
     date: "2026-08",
     en: "Nature Portfolio featured our npj Environmental Social Sciences paper on informal-settlement cooling on WeChat and Weibo.",
     zh: "Nature 出版集团在微信和微博上介绍了我发表于 npj Environmental Social Sciences 的非正规住区拆除与城市降温研究。",
-    href: "/news#npj-ess-nature-portfolio-feature",
   },
   {
     date: "2026-08",
     en: "Hosted SM26 visiting research students in the CLUEs Lab.",
     zh: "CLUEs 实验室接待了 2026 夏季（SM26）访问研究学生。",
-    href: "/news#sm26-visitors",
   },
   {
     date: "2026-06",
@@ -148,7 +144,6 @@ export const NEWS: NewsItem[] = [
     date: "2024-09",
     en: "Received a China Fund grant for “Mapping the Mismatch: The Urbanization of the Built Environment Versus People in Modern China.”",
     zh: "获得纽约大学文理学院中国研究基金资助，项目为《测绘错位：当代中国建成环境城市化与人口城市化》。",
-    href: "/news#mapping-mismatch",
   },
   {
     date: "2022-12",
@@ -166,7 +161,6 @@ export const NEWS: NewsItem[] = [
     date: "2022-09",
     en: "Selected for the Shanghai Leading Talents Program, Distinguished Young Scholars.",
     zh: "入选上海市领军人才（青年拔尖）。",
-    href: "/news#leading-talents",
   },
   {
     date: "2019-11",

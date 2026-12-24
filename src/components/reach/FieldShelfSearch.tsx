@@ -152,7 +152,7 @@ export default function FieldShelfSearch({ view, tips, status, onLoad, query, on
           <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
             <path d="M2 4.5h2.5c3 0 4 7 7 7H14M2 11.5h2.5c1.2 0 2-1.1 2.7-2.4M9.3 6.9c.7-1.3 1.5-2.4 2.7-2.4H14M12 2.5l2 2-2 2M12 9.5l2 2-2 2" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
-          {zh ? "随机看一篇" : "Show me one"}
+          {zh ? "看一个例子" : "Show one example"}
         </button>
       </div>
       {status === "error" ? (

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { PROJECTS, PROJECT_TAG_ZH } from "@/lib/constants";
+import { PROJECTS } from "@/lib/constants";
+import ProjectCardFacts from "@/components/ProjectCardFacts";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, breadcrumbSchema } from "@/lib/seo";
 import T from "@/components/T";
 
@@ -121,16 +122,7 @@ export default function TinkeringPage() {
                     <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-muted">
                       <T en={project.description} zh={zh?.description ?? project.description} />
                     </p>
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      {project.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="rounded-full bg-paper-warm px-2.5 py-0.5 text-xs text-ink-faint"
-                        >
-                          <T en={tag} zh={PROJECT_TAG_ZH[tag] ?? tag} />
-                        </span>
-                      ))}
-                    </div>
+                    <ProjectCardFacts title={project.title} />
                   </a>
                 );
               }
@@ -174,16 +166,7 @@ export default function TinkeringPage() {
                       </a>
                     )}
                   </div>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {project.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="rounded-full bg-paper-warm px-2.5 py-0.5 text-xs text-ink-faint"
-                      >
-                        <T en={tag} zh={PROJECT_TAG_ZH[tag] ?? tag} />
-                      </span>
-                    ))}
-                  </div>
+                  <ProjectCardFacts title={project.title} />
                 </div>
               );
             })}
