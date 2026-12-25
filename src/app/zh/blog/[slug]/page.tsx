@@ -16,6 +16,7 @@ import {
   getZhBlogSlugs,
   zhBlogPath,
 } from "@/lib/zh-blog";
+import { publicImageSize } from "@/lib/public-image-size";
 
 type Params = { slug: string };
 
@@ -72,6 +73,7 @@ export default async function ZhBlogArticlePage({
   if (!post) notFound();
 
   const path = zhBlogPath(post.slug);
+  const coverSize = post.cover ? publicImageSize(post.cover) : null;
   const jsonLd = articleSchema({
     path,
     headline: post.title,
@@ -110,7 +112,13 @@ export default async function ZhBlogArticlePage({
         {post.cover && (
           <div className="mt-8 overflow-hidden rounded-xl">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={post.cover} alt={post.title} className="w-full" />
+            <img
+              src={post.cover}
+              alt={post.title}
+              width={coverSize?.width}
+              height={coverSize?.height}
+              className="h-auto w-full"
+            />
           </div>
         )}
         <div className="mt-10">

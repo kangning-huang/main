@@ -113,8 +113,8 @@ export default function PublicationCard({ pub }: { pub: Publication }) {
             <span className="font-medium text-ember">{pub.venue}</span>
           )}
           {pub.citationCount > 0 && (
-            <span className="rounded-full bg-paper-deep px-2.5 py-0.5 text-xs text-ink-muted">
-              {pub.citationCount}{" "}
+            <span className="text-xs text-ink-muted">
+              · {pub.citationCount}{" "}
               <T
                 en={pub.citationCount === 1 ? "citation" : "citations"}
                 zh="次引用"
@@ -193,9 +193,9 @@ export default function PublicationCard({ pub }: { pub: Publication }) {
           style={{ maxHeight: open ? `${height}px` : "0px" }}
         >
           <div ref={bodyRef} className="pt-3 pb-1 pl-2">
-            {pub.highlights && pub.highlights.length > 0 && (
+            {pub.highlights && pub.highlights.length > 1 && (
               <ul className="space-y-1.5 text-sm leading-relaxed text-ink-muted">
-                {pub.highlights.map((h, i) => (
+                {pub.highlights.slice(1).map((h, i) => (
                   <li key={i} className="flex gap-2">
                     <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-ember/40" aria-hidden="true" />
                     <span>{h}</span>

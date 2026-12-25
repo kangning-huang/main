@@ -1,6 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import { PROJECTS, PROJECT_TAG_ZH } from "@/lib/constants";
+import { PROJECTS } from "@/lib/constants";
+import ProjectCardFacts from "@/components/ProjectCardFacts";
+import ZhProjectsAcademicNote from "@/components/ZhProjectsAcademicNote";
 import type { Metadata } from "next";
 import { canonicalUrl, withOpenGraphDefaults, pageTitle, webPageSchema, breadcrumbSchema } from "@/lib/seo";
 import { pairedAlternates, resolveLocale, type LocaleView } from "@/lib/locale-paths";
@@ -109,12 +111,7 @@ export function ProjectsScreen(view?: Partial<LocaleView>) {
         <h2 className="mt-10 font-display text-2xl text-ink">
           <T en="Academic projects" zh="学术项目" />
         </h2>
-        <p className="mt-1 text-sm text-ink-muted">
-          <T
-            en="Interactive maps and tools for examining specific research findings."
-            zh="这些地图和交互工具展示论文中的具体研究结果。"
-          />
-        </p>
+        <ZhProjectsAcademicNote />
         <ProjectGrid projects={PROJECTS.filter((p) => p.category === "academic")} />
 
         <p className="mt-14 text-sm text-ink-muted">
@@ -201,16 +198,7 @@ function CardContent({
       <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-muted">
         <T en={project.description} zh={zh?.description ?? project.description} />
       </p>
-      <div className="mt-4 flex flex-wrap gap-2">
-        {project.tags.map((tag) => (
-          <span
-            key={tag}
-            className="rounded-full border border-ember/20 bg-ember-light px-3 py-0.5 text-xs font-medium text-ember-dark"
-          >
-            <T en={tag} zh={PROJECT_TAG_ZH[tag] ?? tag} />
-          </span>
-        ))}
-      </div>
+      <ProjectCardFacts title={project.title} />
     </>
   );
 }

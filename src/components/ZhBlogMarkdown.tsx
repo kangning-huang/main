@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { Components } from "react-markdown";
 import ReactMarkdown from "react-markdown";
+import { publicImageSize } from "@/lib/public-image-size";
 
 type Segment =
   | { type: "md"; text: string }
@@ -85,17 +86,22 @@ const markdownComponents: Components = {
       {children}
     </a>
   ),
-  img: ({ src, alt }) =>
-    src ? (
+  img: ({ src, alt }) => {
+    if (!src || typeof src !== "string") return null;
+    const size = publicImageSize(src);
+    return (
       // eslint-disable-next-line @next/next/no-img-element
       <img
         src={src}
         alt={alt ?? ""}
-        className="my-6 w-full rounded-lg"
+        width={size?.width}
+        height={size?.height}
+        className="my-6 h-auto w-full rounded-lg"
         loading="lazy"
         decoding="async"
       />
-    ) : null,
+    );
+  },
   hr: () => <hr className="my-8 border-rule" />,
   strong: ({ children }) => <strong className="font-medium text-ink">{children}</strong>,
   em: ({ children }) => <em className="italic">{children}</em>,

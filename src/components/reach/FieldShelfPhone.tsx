@@ -64,9 +64,9 @@ export default function FieldShelfPhone({ view, lit, hits, pinPaper, onPinPaper,
               </button>
             </>
           ) : zh ? (
-            `${fmt(view.totals.citingWorks)} 个方块，每篇施引文献一个。点按下方论文，或搜索、随机看一篇。`
+            `${fmt(view.totals.citingWorks)} 个方块，每篇施引文献一个。点按下方论文，或搜索、看一个例子。`
           ) : (
-            `${fmt(view.totals.citingWorks)} squares, one per citing work. Tap a paper below, search, or show one.`
+            `${fmt(view.totals.citingWorks)} squares, one per citing work. Tap a paper below, search, or show one example.`
           )}
         </p>
       </div>

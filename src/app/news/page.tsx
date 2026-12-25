@@ -70,10 +70,11 @@ export function NewsScreen(view?: Partial<LocaleView>) {
           </h1>
           <ol className="mt-10 border-l border-rule animate-fade-up delay-1">
             {NEWS.map((item) => {
-              const external = item.href.startsWith("http");
+              const href = item.href;
+              const external = Boolean(href?.startsWith("http"));
               const date = formatNewsDate(item.date);
               return (
-                <li key={item.href} className="relative pb-8 pl-6 last:pb-0">
+                <li key={`${item.date}-${item.en}`} className="relative pb-8 pl-6 last:pb-0">
                   <span className="absolute -left-[5px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-paper bg-ember" />
                   <time
                     dateTime={item.date}
@@ -82,18 +83,22 @@ export function NewsScreen(view?: Partial<LocaleView>) {
                     <T en={date.en} zh={date.zh} />
                   </time>
                   <p className="mt-1 text-[15px] leading-relaxed text-ink">
-                    <a
-                      href={item.href}
-                      {...(external
-                        ? { target: "_blank", rel: "noopener noreferrer" }
-                        : {})}
-                      className="transition-colors hover:text-ember"
-                    >
+                    {href ? (
+                      <a
+                        href={href}
+                        {...(external
+                          ? { target: "_blank", rel: "noopener noreferrer" }
+                          : {})}
+                        className="transition-colors hover:text-ember"
+                      >
+                        <T en={item.en} zh={item.zh} />
+                        {external && (
+                          <span className="ml-1 text-[10px] text-ink-faint">&#8599;</span>
+                        )}
+                      </a>
+                    ) : (
                       <T en={item.en} zh={item.zh} />
-                      {external && (
-                        <span className="ml-1 text-[10px] text-ink-faint">&#8599;</span>
-                      )}
-                    </a>
+                    )}
                   </p>
                 </li>
               );
