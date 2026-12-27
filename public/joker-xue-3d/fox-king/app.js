@@ -11,6 +11,9 @@
   var PREVIEW_BYTES = 6101459;
   var VIDEO_W = 786;
   var VIDEO_H = 1048;
+  var HEAD_MEAN_Y = 185.5;
+  var HEAD_DX_96 = [-0.8, -0.7, 0.3, 2.2, 3.6, 2.9, 0.8, 0.1, 1.0, 1.7, 1.6, 1.2, 1.3, 1.9, 3.0, 4.3, 5.6, 6.3, 6.6, 7.0, 7.4, 7.7, 8.0, 8.0, 7.6, 7.1, 6.6, 5.8, 4.8, 3.9, 3.2, 2.6, 2.2, 2.0, 2.3, 2.9, 3.6, 4.2, 4.4, 4.3, 4.3, 4.7, 5.3, 5.6, 5.5, 4.7, 3.6, 2.7, 1.8, 0.5, -0.9, -1.9, -2.4, -3.0, -3.8, -4.7, -5.5, -6.1, -6.4, -6.4, -6.1, -5.7, -5.5, -5.4, -5.5, -5.6, -5.8, -6.1, -6.2, -6.0, -5.4, -4.8, -4.8, -5.5, -6.3, -6.4, -5.9, -5.2, -4.5, -4.3, -4.3, -4.2, -4.2, -4.0, -3.3, -2.5, -1.8, -1.3, -1.1, -1.1, -1.2, -1.3, -1.5, -1.5, -1.1, -0.8];
+  var HEAD_DY_96 = [3.5, 3.0, 2.9, 3.0, 3.1, 2.9, 2.8, 2.7, 2.4, 1.7, 1.0, 0.4, 0.0, -0.4, -0.9, -1.6, -2.5, -3.3, -4.1, -4.7, -5.5, -6.2, -6.9, -7.3, -7.4, -7.3, -6.9, -6.3, -5.6, -4.9, -4.2, -3.5, -2.6, -1.6, -0.6, 0.5, 1.4, 2.2, 2.8, 3.3, 3.8, 4.5, 5.0, 5.4, 5.5, 5.5, 5.5, 5.5, 5.3, 5.2, 5.2, 5.4, 5.4, 5.3, 5.2, 5.0, 4.6, 4.1, 3.3, 2.5, 1.7, 0.9, 0.1, -0.7, -1.3, -1.9, -2.3, -2.8, -3.4, -4.0, -4.6, -5.1, -5.6, -5.8, -5.4, -4.9, -4.7, -4.7, -4.2, -3.3, -2.7, -2.1, -1.5, -0.9, -0.3, 0.2, 0.4, 1.0, 1.8, 2.7, 3.3, 3.5, 3.4, 3.4, 3.5, 3.6];
 
   var $ = function (s) { return document.querySelector(s); };
   var app = $("#app");
@@ -131,13 +134,37 @@
     return fitScale() * (isMobile() ? 2.15 : 2.45);
   }
 
+  function lerpHeadTable(table, f) {
+    var wrapped = wrapFrame(f);
+    var pos = wrapped / 4;
+    var i0 = Math.floor(pos) % 96;
+    var i1 = (i0 + 1) % 96;
+    var t = pos - Math.floor(pos);
+    return table[i0] + (table[i1] - table[i0]) * t;
+  }
+
+  function headOffset(f) {
+    return {
+      x: lerpHeadTable(HEAD_DX_96, f),
+      y: lerpHeadTable(HEAD_DY_96, f),
+    };
+  }
+
+  function zoomWeight() {
+    return clamp((scale / fitScale() - 1.0) / 0.8, 0, 1);
+  }
+
+  function shownFrame() {
+    return drawnFrame >= 0 ? drawnFrame : frame;
+  }
+
   function defaultPanForScale(nextScale, face) {
     if (!face) {
       var yBias = isMobile() ? -viewH * 0.012 : -viewH * 0.018;
       return { x: 0, y: yBias };
     }
-    var faceY = VIDEO_H * 0.155;
-    var screenY = viewH * (isMobile() ? 0.40 : 0.42);
+    var faceY = HEAD_MEAN_Y;
+    var screenY = viewH * (isMobile() ? 0.33 : 0.40);
     return {
       x: 0,
       y: screenY - viewH / 2 - (faceY - VIDEO_H / 2) * nextScale,
@@ -359,8 +386,10 @@
     if (!keyedReady) return;
     var dw = VIDEO_W * scale;
     var dh = VIDEO_H * scale;
-    var dx = (viewW - dw) / 2 + panX;
-    var dy = (viewH - dh) / 2 + panY;
+    var w = zoomWeight();
+    var head = headOffset(shownFrame());
+    var dx = (viewW - dw) / 2 + panX - w * head.x * scale;
+    var dy = (viewH - dh) / 2 + panY - w * head.y * scale;
     ctx.drawImage(keyCanvas, dx, dy, dw, dh);
   }
 
@@ -399,9 +428,11 @@
         seekTimer = 0;
       }
       seekBusy = false;
-      frame = next;
-      drawKeyedFrame();
-      drawScene();
+      if (Math.abs(video.currentTime - t) < 0.05 || currentVideoFrame() === next) {
+        frame = next;
+        drawKeyedFrame();
+        drawScene();
+      }
       if (pendingSeek != null) pumpSeek();
     };
     video.addEventListener("seeked", done);
@@ -414,7 +445,7 @@
     seekTimer = window.setTimeout(function () {
       if (!seekBusy) return;
       done();
-    }, 180);
+    }, 420);
   }
 
   function stopAuto() {
@@ -554,8 +585,68 @@
     } catch (err) {
       /* iOS may reject play() until a gesture; seeking can still work after loadeddata */
     }
-    video.currentTime = frameTime(0);
-    if (video.readyState < 2) await waitForEvent(video, "seeked", 8000);
+    var startAt = frameTime(0);
+    if (Math.abs(video.currentTime - startAt) >= 0.008 || video.readyState < 2) {
+      var startSeek = waitForEvent(video, "seeked", 8000);
+      video.currentTime = startAt;
+      try {
+        await startSeek;
+      } catch (err) {
+        if (video.readyState < 2) throw err;
+      }
+    }
+    if (video.readyState < 2) await waitForEvent(video, "loadeddata", 8000);
+  }
+
+  function videoSeekWorks() {
+    var target = frameTime(12);
+    return new Promise(function (resolve) {
+      var finished = false;
+      var timer = window.setTimeout(function () {
+        if (finished) return;
+        finished = true;
+        video.removeEventListener("seeked", onSeeked);
+        resolve(Math.abs(video.currentTime - target) < 0.08);
+      }, 1200);
+      function onSeeked() {
+        if (finished) return;
+        finished = true;
+        window.clearTimeout(timer);
+        resolve(Math.abs(video.currentTime - target) < 0.08);
+      }
+      video.addEventListener("seeked", onSeeked);
+      try {
+        video.currentTime = target;
+      } catch (err) {
+        finished = true;
+        window.clearTimeout(timer);
+        video.removeEventListener("seeked", onSeeked);
+        resolve(false);
+      }
+    });
+  }
+
+  async function seekVideoTo(f) {
+    var t = frameTime(f);
+    if (Math.abs(video.currentTime - t) < 0.008 && video.readyState >= 2) return;
+    var pending = waitForEvent(video, "seeked", 4000).catch(function () {});
+    video.currentTime = t;
+    await pending;
+  }
+
+  async function attachPlayableVideo(blob, url) {
+    try {
+      await attachVideo(blob);
+      if (await videoSeekWorks()) {
+        await seekVideoTo(0);
+        return;
+      }
+    } catch (blobErr) {
+      console.warn(blobErr);
+    }
+    console.warn("Blob 定位失败，改用原始影像地址");
+    await attachVideo(url);
+    await seekVideoTo(0);
   }
 
   async function load() {
@@ -576,13 +667,13 @@
       try {
         blob = await fetchVideoBytes(SCRUB_URL, SCRUB_BYTES, setProgress);
         setDecoding();
-        await attachVideo(blob);
+        await attachPlayableVideo(blob, SCRUB_URL);
       } catch (scrubErr) {
         console.warn(scrubErr);
         setProgress(0, PREVIEW_BYTES);
         blob = await fetchVideoBytes(PREVIEW_URL, PREVIEW_BYTES, setProgress);
         setDecoding();
-        await attachVideo(blob);
+        await attachPlayableVideo(blob, PREVIEW_URL);
       }
 
       frame = 0;
@@ -644,6 +735,9 @@
   var pts = new Map();
   var dragMode = "rotate";
   var lastPinch = 0;
+  var lastMidX = 0;
+  var lastMidY = 0;
+  var hasLastMid = false;
   var moved = false;
 
   function distance() {
@@ -660,19 +754,54 @@
     };
   }
 
+  function resetPinchTrack() {
+    lastPinch = 0;
+    hasLastMid = false;
+    lastMidX = 0;
+    lastMidY = 0;
+  }
+
+  function wantsDesktopPan(p) {
+    if (!isZoomed()) return false;
+    if (p.pointerType === "touch") return false;
+    if (p.button === 2) return true;
+    return p.button === 0 && p.shiftKey;
+  }
+
+  function rotateBy(dx) {
+    var sensitivity = isZoomed() ? 0.28 : 0.42;
+    targetFrame = wrapFrame(targetFrame - dx * sensitivity);
+    requestSeek(targetFrame);
+  }
+
+  canvas.addEventListener("contextmenu", function (p) {
+    p.preventDefault();
+  });
+
   canvas.addEventListener("pointerdown", function (p) {
     stopAuto();
     dragHint.classList.add("is-hidden");
-    canvas.setPointerCapture(p.pointerId);
+    if (p.button === 2) p.preventDefault();
+    try {
+      canvas.setPointerCapture(p.pointerId);
+    } catch (err) {
+      /* Synthetic test events may not support capture. */
+    }
     pts.set(p.pointerId, p);
     moved = false;
     if (pts.size === 2) {
       dragMode = "pinch";
       lastPinch = distance();
-    } else if (isZoomed()) {
+      var mid = midpoint();
+      lastMidX = mid.x;
+      lastMidY = mid.y;
+      hasLastMid = true;
+    } else if (wantsDesktopPan(p)) {
       dragMode = "pan";
+      resetPinchTrack();
     } else {
       dragMode = "rotate";
+      resetPinchTrack();
     }
   });
 
@@ -689,31 +818,29 @@
       if (lastPinch > 0 && d > 0) zoomAt(d / lastPinch);
       lastPinch = d;
       var mid = midpoint();
-      if (isZoomed()) {
-        targetPanX += p.x - old.x;
-        targetPanY += p.y - old.y;
+      if (hasLastMid && isZoomed()) {
+        targetPanX += mid.x - lastMidX;
+        targetPanY += mid.y - lastMidY;
       }
+      lastMidX = mid.x;
+      lastMidY = mid.y;
+      hasLastMid = true;
       return;
     }
 
-    if (dragMode === "pan" || (isZoomed() && Math.abs(dy) > Math.abs(dx))) {
+    if (dragMode === "pan") {
       targetPanX += dx;
       targetPanY += dy;
-      if (Math.abs(dx) > 1.5) {
-        targetFrame = wrapFrame(targetFrame - dx * 0.28);
-        requestSeek(targetFrame);
-      }
     } else {
-      targetFrame = wrapFrame(targetFrame - dx * 0.42);
-      requestSeek(targetFrame);
+      rotateBy(dx);
     }
   });
 
   function endPointer(p) {
     pts.delete(p.pointerId);
-    if (pts.size < 2) lastPinch = 0;
+    if (pts.size < 2) resetPinchTrack();
     if (pts.size === 1) {
-      dragMode = isZoomed() ? "pan" : "rotate";
+      dragMode = "rotate";
     }
     if (pts.size === 0 && !moved) {
       var now = Date.now();
@@ -724,7 +851,9 @@
 
   canvas.addEventListener("pointerup", endPointer);
   canvas.addEventListener("pointercancel", endPointer);
-  canvas.addEventListener("lostpointercapture", function (p) { pts.delete(p.pointerId); });
+  canvas.addEventListener("lostpointercapture", function (p) {
+    if (pts.has(p.pointerId)) endPointer(p);
+  });
 
   canvas.addEventListener("keydown", function (ev) {
     var step = ev.shiftKey ? 8 : 3;
@@ -791,9 +920,14 @@
       scale: targetScale,
       panX: targetPanX,
       panY: targetPanY,
+      drawnPanX: panX,
+      drawnPanY: panY,
+      drawnScale: scale,
+      drawnFrame: drawnFrame,
       preset: presetIndex,
       theme: theme,
       ready: !!window.ready,
+      zoomWeight: zoomWeight(),
     };
   };
 
