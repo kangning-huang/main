@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="description" content="薛之谦 · 狐狸大王 2026 三维高斯泼溅预览。拖动旋转，捏合缩放。" />
+  <meta name="description" content="薛之谦 · 狐狸大王 2026 三百六十度环绕预览。拖动旋转，捏合缩放。" />
   <link rel="canonical" href="https://kangning-huang.com/joker-xue-3d/fox-king/" />
   <link rel="icon" href="data:," />
   <title>狐狸大王 · 万兽之王</title>
@@ -16,14 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+SC:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/joker-xue-3d/fox-king/styles.css" />
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "/joker-xue-3d/fox-king/lib/three.module.js",
-        "three/addons/postprocessing/Pass.js": "/joker-xue-3d/fox-king/lib/Pass.js"
-      }
-    }
-  </script>
+  <link rel="preload" href="/joker-xue-3d/fox-king/assets/fox_king_360_scrub.mp4" as="video" type="video/mp4" />
   <script>
     if (
       window.navigator.standalone === true ||
@@ -40,7 +33,21 @@
 
     <div class="stage-root">
       <div class="stage-canvas-wrap">
-        <canvas id="stage" tabindex="0" role="img" aria-label="狐狸大王三维模型，可拖动旋转、捏合或滚轮缩放"></canvas>
+        <video
+          id="orbit-video"
+          class="orbit-video"
+          muted
+          playsinline
+          webkit-playsinline
+          preload="auto"
+          loop
+          disablepictureinpicture
+          disableremoteplayback
+          width="786"
+          height="1048"
+          aria-hidden="true"
+        ></video>
+        <canvas id="stage" tabindex="0" role="img" aria-label="狐狸大王三百六十度环绕影像，可拖动旋转、捏合或滚轮缩放"></canvas>
       </div>
       <div class="stage-vignette" aria-hidden="true"></div>
       <div class="stage-poster" id="loader" role="status" aria-live="polite" aria-busy="true">
@@ -50,11 +57,11 @@
           <div class="loader-track">
             <div class="loader-fill" id="loader-fill"></div>
           </div>
-          <div class="loader-meta" id="loader-meta">0% · 0.0 MB</div>
+          <div class="loader-meta" id="loader-meta">正在载入</div>
         </div>
       </div>
       <div class="stage-error" id="stage-error" hidden>
-        <span id="stage-error-title">模型加载失败</span>
+        <span id="stage-error-title">影像加载失败</span>
         <small id="stage-error-detail">请重试</small>
         <button type="button" class="retry-btn" id="retry">重新加载</button>
       </div>
@@ -90,7 +97,7 @@
         <button type="button" class="popover-close" id="help-close" aria-label="关闭说明">×</button>
       </div>
       <p class="help-copy">拖动旋转 · 双指或滚轮缩放 · 双击归位</p>
-      <p class="help-copy">全景 / 近颜 / 背面 可切换机位。右上角可开关微转、切换黑曜石或暖灰白背景。</p>
+      <p class="help-copy">全景 / 近颜 / 背面 可切换机位。放大后可拖动平移。右上角可开关微转、切换黑曜石或暖灰白背景。</p>
     </div>
 
     <div class="drag-hint" id="drag-hint">
@@ -116,6 +123,21 @@
       <div class="footer-spacer" aria-hidden="true"></div>
     </footer>
   </div>
-  <script type="module" src="/joker-xue-3d/fox-king/app.js"></script>
+  <script src="/joker-xue-3d/fox-king/app.js"></script>
+  <script>
+    window.setTimeout(function () {
+      if (window.ready || window.__foxKingFailed || window.__foxKingStarted) return;
+      var loader = document.getElementById("loader");
+      var err = document.getElementById("stage-error");
+      var detail = document.getElementById("stage-error-detail");
+      if (loader) {
+        loader.classList.add("is-hidden");
+        loader.setAttribute("aria-busy", "false");
+      }
+      if (err) err.hidden = false;
+      if (detail) detail.textContent = "页面脚本未能启动，请重试";
+      window.__foxKingFailed = true;
+    }, 12000);
+  </script>
 </body>
 </html>
