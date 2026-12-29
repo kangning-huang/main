@@ -794,7 +794,7 @@
     if (splatPromise) return splatPromise;
     splatFailed = false;
     splatProgress = 0;
-    splatPromise = import("/joker-xue-3d/fox-king/viewer-3d.js?v=7.3")
+    splatPromise = import("/joker-xue-3d/fox-king/viewer-3d.js?v=8")
       .then(function (m) {
         return m.createViewer({
           onProgress: function (p) { splatProgress = p; syncControls(); },
