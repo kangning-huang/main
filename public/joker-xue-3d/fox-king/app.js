@@ -5,19 +5,46 @@ const looks=[
 ]
 const $=s=>document.querySelector(s),canvas=$('canvas'),renderer=new T.WebGLRenderer({canvas,alpha:true}),scene=new T.Scene(),camera=new T.PerspectiveCamera(26,1,.02,60)
 const spark=new SparkRenderer({renderer});scene.add(spark)
-let mesh,auto=false,a=0,e=.02,r=3.85,y=.98,A=a,E=e,R=r,Y=y,busy=false
+let mesh,auto=false,a=0,e=.02,r=5.4,y=.93,A=a,E=e,R=r,Y=y,busy=false
+const minDistance=1.6,maxDistance=30
+let activePreset=0,userZoomed=false
+function wideDistance(){
+ const aspect=Math.max(.1,innerWidth/Math.max(1,innerHeight))
+ const tan=Math.tan(T.MathUtils.degToRad(camera.fov/2))
+ // Fit the full bust, including both shoulders and the ears, with room around it.
+ const vertical=.86/(tan*.70)
+ const horizontal=.86/(tan*aspect*.86)
+ return Math.max(5.4,vertical+.3,horizontal+.3)
+}
+function faceDistance(){
+ const aspect=Math.max(.1,innerWidth/Math.max(1,innerHeight))
+ const tan=Math.tan(T.MathUtils.degToRad(camera.fov/2))
+ return Math.max(2.15,.29/(tan*aspect*.86)+.2)
+}
+function presetDistance(i){return i===1?faceDistance():wideDistance()}
+function zoomLimits(){return [minDistance,Math.min(maxDistance,Math.max(12,wideDistance()*1.4))]}
+let previousWide=0
 function resize(){
  renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight)
  camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()
+ const wide=wideDistance()
+ if(!userZoomed){
+  R=presetDistance(activePreset)
+ }else{
+  const [lo,hi]=zoomLimits()
+  R=T.MathUtils.clamp(R*(previousWide?wide/previousWide:1),lo,hi)
+ }
+ previousWide=wide
+ if(!mesh)r=R
 }
 resize();onresize=resize
 function stop(){auto=false;$('#play').textContent='▶'}
 function preset(i){
- stop();const mob=innerWidth<=960
+ stop();activePreset=i;userZoomed=false
  A=Math.round(a/(2*Math.PI))*2*Math.PI+(i===2?Math.PI:0)
  E=i===1?.03:(i===2?.01:.02)
- R=i===1?2.15:(mob?4.35:3.85)
- Y=i===1?1.24:(i===2?.96:.98)
+ R=presetDistance(i)
+ Y=i===1?1.28:.93
  document.querySelectorAll('section button').forEach((b,j)=>b.classList.toggle('active',i===j))
 }
 document.querySelectorAll('section button').forEach((b,j)=>b.onclick=()=>preset(j))
@@ -50,7 +77,11 @@ renderer.setAnimationLoop(ms=>{
  renderer.render(scene,camera)
 })
 const pts=new Map(),distance=()=>{const [p,q]=pts.values();return Math.hypot(p.x-q.x,p.y-q.y)}
-function zoom(k){R=T.MathUtils.clamp(R*k,1.6,6.5)}
+function zoom(k){
+ const [lo,hi]=zoomLimits()
+ R=T.MathUtils.clamp(R*k,lo,hi);userZoomed=true
+ document.querySelectorAll('section button').forEach(b=>b.classList.remove('active'))
+}
 canvas.onwheel=p=>{p.preventDefault();zoom(Math.exp(p.deltaY*.001))}
 canvas.onpointerdown=p=>{stop();canvas.setPointerCapture(p.pointerId);pts.set(p.pointerId,p)}
 canvas.onpointermove=p=>{
