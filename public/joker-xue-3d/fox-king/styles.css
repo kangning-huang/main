@@ -13,3 +13,4 @@ aside {display:none}
 
 .ios-status-bar-fix{display:none}
 html.is-standalone .ios-status-bar-fix{display:block;position:fixed;top:0;left:0;width:100%;height:10px;background:#0b0b0d;z-index:99999;pointer-events:none}
+@media(max-width:960px){footer section{display:flex;flex-wrap:nowrap;align-items:center;gap:2px}footer section button{flex:0 0 auto;width:64px;height:38px;font-size:13px;white-space:nowrap;padding:0}}
