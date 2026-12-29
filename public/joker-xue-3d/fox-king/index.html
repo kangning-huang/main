@@ -12,10 +12,11 @@
   <link rel="icon" href="data:," />
   <title>狐狸大王 · 万兽之王</title>
   <base href="/joker-xue-3d/fox-king/" />
+  <script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/postprocessing/Pass.js":"./lib/Pass.js"}}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+SC:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/joker-xue-3d/fox-king/styles.css?v=7.1" />
+  <link rel="stylesheet" href="/joker-xue-3d/fox-king/styles.css?v=7.3" />
   <script>
     if (
       window.navigator.standalone === true ||
@@ -24,14 +25,129 @@
       document.documentElement.classList.add("is-standalone");
     }
   </script>
-  <script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/postprocessing/Pass.js":"./lib/Pass.js"}}</script>
 </head>
-<body><div class="ios-status-bar-fix" aria-hidden="true"></div>
-<div id="floor"></div><canvas></canvas>
-<header>JOKER XUE · 万兽之王 <small>LOOK 01</small></header>
-<nav><button id="play" title="自动旋转">▶</button><button id="light" title="切换背景">☼</button><button id="reset" title="重置视角">↺</button></nav>
-<article><b></b><h1></h1><div id="desc"></div></article>
-<footer><p>拖动旋转 · 滚轮 / 捏合缩放 · 双击复位</p><section aria-label="相机预设"><button class="active" data-preset="0">全景</button><button data-preset="1">近颜</button><button data-preset="2">背面</button></section></footer>
-<aside></aside><main><span></span><progress max="1"></progress></main>
-<script type="module" src="/joker-xue-3d/fox-king/app.js?v=7.1"></script></body></html>
+<body>
+  <div class="ios-status-bar-fix" aria-hidden="true"></div>
+  <div class="atelier-app theme-obsidian" id="app" data-mode="splat">
+    <div class="top-progress" id="top-progress" aria-hidden="true"></div>
 
+    <div class="stage-root">
+      <div class="full-layer" id="full-layer" aria-hidden="true" inert>
+      <div class="stage-canvas-wrap">
+        <video
+          id="orbit-video"
+          class="orbit-video"
+          muted
+          playsinline
+          webkit-playsinline
+          preload="none"
+          loop
+          disablepictureinpicture
+          disableremoteplayback
+          width="786"
+          height="1048"
+          aria-hidden="true"
+        ></video>
+        <canvas id="stage" tabindex="0" role="img" aria-label="狐狸大王三百六十度环绕影像，可拖动原地旋转、捏合或滚轮缩放"></canvas>
+      </div>
+      </div>
+      <div class="splat-layer" id="splat-layer" aria-hidden="false">
+        <div id="floor" aria-hidden="true"></div>
+        <canvas id="splat-stage" tabindex="0" role="img" aria-label="狐狸大王三维半身，可拖动旋转、捏合或滚轮缩放"></canvas>
+      </div>
+      <div class="stage-vignette" aria-hidden="true"></div>
+      <div class="stage-poster" id="loader" role="status" aria-live="polite" aria-busy="true">
+        <div class="stage-loader">
+          <div class="loader-kicker" id="loader-kicker">LOOK 01</div>
+          <div class="loader-title">狐狸大王</div>
+          <div class="loader-track">
+            <div class="loader-fill" id="loader-fill"></div>
+          </div>
+          <div class="loader-meta" id="loader-meta">正在载入</div>
+        </div>
+      </div>
+      <div class="splat-status" id="splat-status" role="status" aria-live="polite" hidden>
+        <span id="splat-status-text"></span>
+        <button type="button" class="retry-btn" id="splat-retry" hidden>重试</button>
+      </div>
+      <div class="stage-error" id="stage-error" hidden>
+        <span id="stage-error-title">影像加载失败</span>
+        <small id="stage-error-detail">请重试</small>
+        <button type="button" class="retry-btn" id="retry">重新加载</button>
+      </div>
+    </div>
+
+    <header class="atelier-header">
+      <div class="header-left">
+        <span class="brand-wordmark">JOKER XUE · 万兽之王</span>
+        <span class="header-divider" aria-hidden="true"></span>
+        <span class="look-counter">LOOK 01 <em>/ 01</em></span>
+      </div>
+      <div class="header-right">
+        <button type="button" class="icon-pill" id="play" aria-pressed="false" aria-label="开启自动旋转" title="开启优雅微转">
+          <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19.06 12 8 5.14z"/></svg>
+          <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.2v14H7V5zm6.8 0H17v14h-3.2V5z"/></svg>
+        </button>
+        <button type="button" class="icon-pill" id="theme" aria-pressed="false" aria-label="切换画廊暖灰白背景" title="切换画廊暖灰白背景">
+          <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v1.6M12 19.4V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.6M19.4 12H21M4.9 19.1 6 18M18 6l1.1-1.1"/></svg>
+          <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M16.5 13.2A6.4 6.4 0 0 1 10.8 7a6.5 6.5 0 1 0 5.7 6.2z"/></svg>
+        </button>
+        <button type="button" class="icon-pill" id="reset" aria-label="重置视角" title="重置视角">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4.8 12a7.2 7.2 0 1 0 2.1-5.1"/><path d="M4.5 4.8v4.4h4.4"/></svg>
+        </button>
+        <button type="button" class="icon-pill" id="help" aria-expanded="false" aria-controls="help-popover" aria-label="查看操控说明" title="操控说明">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 10.6V16"/><circle cx="12" cy="7.8" r=".7" fill="currentColor" stroke="none"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="controls-popover" id="help-popover" hidden>
+      <div class="popover-head">
+        <span class="popover-title">操控说明</span>
+        <button type="button" class="popover-close" id="help-close" aria-label="关闭说明">×</button>
+      </div>
+      <p class="help-copy">单指或左键拖动原地旋转 · 双指或滚轮缩放 · 双击归位</p>
+      <p class="help-copy">全身 / 半身 / 背面 可切换机位。全身展示完整服装，半身和背面展示三维细节。在全身视图放大后可用双指拖动平移；电脑上也可右键或 Shift+左键拖动平移。右上角可开关微转、切换黑曜石或暖灰白背景。</p>
+    </div>
+
+    <div class="drag-hint" id="drag-hint">
+      <span class="drag-hint-desktop">拖动原地旋转 · 双指/滚轮缩放 · <em>双击归位</em></span>
+      <span class="drag-hint-mobile">单指原地旋转 · 双指缩放 · <em>双击归位</em></span>
+    </div>
+
+    <footer class="atelier-footer">
+      <div class="look-caption">
+        <div class="caption-meta">
+          <span>兽王</span>
+          <span class="dot">·</span>
+          <span>ROYAL VELVET</span>
+        </div>
+        <h1 class="caption-title">狐狸大王<span class="caption-en">The Fox King</span></h1>
+        <p class="caption-sub">酒红丝绒毛领长外套 · 古金巴洛克刺绣 · 狐狸兽耳</p>
+      </div>
+      <div class="camera-presets" role="group" aria-label="相机预设">
+        <button type="button" class="preset-btn" data-preset="0" aria-pressed="false">全身</button>
+        <button type="button" class="preset-btn is-active" data-preset="1" aria-pressed="true">半身</button>
+        <button type="button" class="preset-btn" data-preset="2" aria-pressed="false">背面</button>
+      </div>
+      <div class="footer-spacer" aria-hidden="true"></div>
+    </footer>
+  </div>
+  <script src="/joker-xue-3d/fox-king/app.js?v=7.3"></script>
+  <script>
+    window.setTimeout(function () {
+      if (window.ready || window.__foxKingFailed || window.__foxKingStarted) return;
+      var loader = document.getElementById("loader");
+      var err = document.getElementById("stage-error");
+      var detail = document.getElementById("stage-error-detail");
+      if (loader) {
+        loader.classList.add("is-hidden");
+        loader.setAttribute("aria-busy", "false");
+      }
+      if (err) err.hidden = false;
+      if (detail) detail.textContent = "页面脚本未能启动，请重试";
+      window.__foxKingFailed = true;
+    }, 12000);
+  </script>
+</body>
+</html>
