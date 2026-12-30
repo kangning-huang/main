@@ -443,7 +443,7 @@ const THEMES: Theme[] = [
         venue: "Ecological Indicators",
         year: "2026",
         href: pubHref("Beyond land exposure: multidimensional assessment of future built-environment and material-stock impacts under coastal inundation"),
-        status: { en: "submitted; ongoing co-authored work", zh: "已投稿；合作研究进行中" },
+        status: { en: "accepted", zh: "已接收" },
       }
     ],
     apps: [
