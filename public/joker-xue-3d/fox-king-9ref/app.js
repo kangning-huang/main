@@ -1,7 +1,7 @@
 import * as T from 'three'
 import {SparkRenderer,SplatMesh} from './lib/spark.module.min.js'
 const looks=[
- ['fox9ref_v9r2','9图直喂 · 3DGS v9 r2','狐狸大王','The Fox King · 9-Ref 3DGS v9 r2','MiniMax H3 9张彩色高清直喂 · 时间定格 360° 镜头环绕 · Brush 40k 步 1080×1440 SH2 精修版'],
+ ['fox9ref_v9r3','9图直喂 · 3DGS v9 r3','狐狸大王','The Fox King · 9-Ref 3DGS v9 r3','MiniMax H3 9张彩色高清直喂 · 时间定格 360° 镜头环绕 · Brush 40k 步 1080×1440 SH2 精修版'],
 ]
 const $=s=>document.querySelector(s),canvas=$('canvas'),renderer=new T.WebGLRenderer({canvas,alpha:true}),scene=new T.Scene(),camera=new T.PerspectiveCamera(26,1,.02,60)
 const spark=new SparkRenderer({renderer});scene.add(spark)
@@ -36,7 +36,7 @@ async function load(i){
  await next.initialized;bar.value=.8
  if(mesh){scene.remove(mesh);mesh.dispose()}
  mesh=next;mesh.position.y=.94;scene.add(mesh);window.model=mesh
- $('small').textContent='9-REF 3DGS v9 r2';$('b').textContent=category;$('h1').innerHTML=title+'<i>'+en+'</i>';$('#desc').textContent=desc
+ $('small').textContent='9-REF 3DGS v9 r3';$('b').textContent=category;$('h1').innerHTML=title+'<i>'+en+'</i>';$('#desc').textContent=desc
  preset(0);a=A;e=E;r=R;y=Y;bar.value=1;box.hidden=true;window.ready=true
  }catch(err){next?.dispose();$('span').textContent='加载失败 · 请重试';console.error(err)}
  finally{busy=false}
