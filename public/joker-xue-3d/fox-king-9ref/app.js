@@ -1,7 +1,7 @@
 import * as T from 'three'
 import {SparkRenderer,SplatMesh} from './lib/spark.module.min.js'
 const looks=[
- ['fox9ref_v8','9图直喂 · 3DGS v8','狐狸大王','The Fox King · 9-Ref 3DGS v8','MiniMax H3 9张彩色高清直喂 · 时间定格 360° 镜头环绕 · Brush 40k 步 1080×1440 SH2 精修版'],
+ ['fox9ref_v8_r2','9图直喂 · 3DGS v8','狐狸大王','The Fox King · 9-Ref 3DGS v8','MiniMax H3 9张彩色高清直喂 · 时间定格 360° 镜头环绕 · Brush 40k 步 1080×1440 SH2 精修版'],
 ]
 const $=s=>document.querySelector(s),canvas=$('canvas'),renderer=new T.WebGLRenderer({canvas,alpha:true}),scene=new T.Scene(),camera=new T.PerspectiveCamera(26,1,.02,60)
 const spark=new SparkRenderer({renderer});scene.add(spark)
