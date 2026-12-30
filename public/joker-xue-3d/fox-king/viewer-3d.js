@@ -113,8 +113,8 @@ export async function createViewer(callbacks){
  })
 
  const next=new SplatMesh({
-  url:'assets/models/fox9ref_v8_r2.spz',
-  onProgress:p=>callbacks.onProgress(p.total?p.loaded/p.total:Math.min(1,(p.loaded||0)/9735405))
+  url:'assets/models/fox9ref_v9r2.spz',
+  onProgress:p=>callbacks.onProgress(p.total?p.loaded/p.total:Math.min(1,(p.loaded||0)/12786701))
  })
  try{
   await next.initialized
