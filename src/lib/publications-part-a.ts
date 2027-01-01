@@ -317,8 +317,8 @@ export const PUBLICATIONS_A = [
   },
 {
     title: "Beyond land exposure: multidimensional assessment of future built-environment and material-stock impacts under coastal inundation",
-    authors: "Yupeng Liu, Lin Feng, Zhiqiang Wen, Kangning Huang, Song Xu, Yongze Song, Faith Ka Shun Chan, Wei-Qiang Chen",
-    venue: "submitted to Ecological Indicators",
+    authors: "Lin Feng, Yupeng Liu, Zhiqiang Wen, Kangning Huang, Xu Song, Yongze Song, Faith Ka Shun Chan, Wei-Qiang Chen",
+    venue: "Ecological Indicators (accepted)",
     year: 2026,
     citationCount: 0,
     isLeadAuthor: false,
